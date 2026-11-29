@@ -21,7 +21,8 @@
 .mimoria-presse p{margin:0 0 12px}
 .mimoria-presse .mp-entete{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:center}
 .mimoria-presse .mp-entete img.mp-keyart{width:auto;max-width:100%;max-height:520px;height:auto;justify-self:center;border-radius:10px;box-shadow:0 6px 20px rgba(74,52,35,.25)}
-.mimoria-presse .mp-logo{height:96px;width:auto;margin-bottom:8px}
+.mimoria-presse .mp-titre{text-align:center}
+.mimoria-presse .mp-logo{display:block;height:96px;width:auto;margin:0 auto 8px}
 .mimoria-presse .mp-sortie{display:inline-block;background:var(--bleu);color:#fff;font-weight:600;border-radius:999px;padding:4px 14px;margin:4px 0 14px}
 .mimoria-presse .mp-badges{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .mimoria-presse .mp-badges img{height:48px;width:auto}
@@ -52,9 +53,11 @@
 <section class="mimoria-presse" id="presse">
   <div class="mp-entete">
     <div>
-      <img class="mp-logo" src="logos/logo-mimoria.png" alt="Mimoria">
-      <h2>Espace presse</h2>
-      <span class="mp-sortie">Sortie le 8 décembre 2026</span>
+      <div class="mp-titre">
+        <img class="mp-logo" src="logos/logo-mimoria.png" alt="Mimoria">
+        <h2>Espace presse</h2>
+        <span class="mp-sortie">Sortie le 8 décembre 2026</span>
+      </div>
       <p>Mimoria est un jeu éducatif pour les 8-12 ans qui fait découvrir la langue, l'histoire et la culture corses, de la Préhistoire à aujourd'hui.</p>
       <div class="mp-badges">
         <a href="https://play.google.com/store/apps/details?id=corsica.leia.mimoria"><img src="logos/badge-google-play.png" alt="Disponible sur Google Play"></a>

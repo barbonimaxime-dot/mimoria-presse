@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mimoria — Espace presse</title>
+<meta name="description" content="Espace presse de Mimoria, jeu éducatif sur la langue, l'histoire et la culture corses. Dossier de presse, bandes-annonces et captures.">
+<meta property="og:title" content="Mimoria — Espace presse">
+<meta property="og:description" content="Dossier de presse, bandes-annonces et captures du jeu. Sortie le 8 décembre 2026.">
+<meta property="og:image" content="https://leia-corsica.gitlab.io/mimoria-presse/visuels/vignette-partage.jpg">
+<link rel="icon" href="logos/logo-mimoria.png">
+</head>
+<body style="margin:0;background:#f6ecd2">
+<style>
+.mimoria-presse{--parchemin:#f6ecd2;--parchemin-fonce:#e8d9b5;--brun:#4a3423;--brun-moyen:#7a5a3a;--bleu:#1f5fa8;--bleu-fonce:#174a85;
+  background:var(--parchemin);color:var(--brun);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.5;
+  max-width:1100px;margin:0 auto;padding:32px 16px 48px;box-sizing:border-box}
+.mimoria-presse *{box-sizing:border-box}
+.mimoria-presse h2{font-size:clamp(1.6rem,4vw,2.2rem);margin:0 0 4px}
+.mimoria-presse h3{font-size:1.25rem;margin:40px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--parchemin-fonce)}
+.mimoria-presse p{margin:0 0 12px}
+.mimoria-presse .mp-entete{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:center}
+.mimoria-presse .mp-entete img.mp-keyart{width:auto;max-width:100%;max-height:520px;height:auto;justify-self:center;border-radius:10px;box-shadow:0 6px 20px rgba(74,52,35,.25)}
+.mimoria-presse .mp-logo{height:96px;width:auto;margin-bottom:8px}
+.mimoria-presse .mp-sortie{display:inline-block;background:var(--bleu);color:#fff;font-weight:600;border-radius:999px;padding:4px 14px;margin:4px 0 14px}
+.mimoria-presse .mp-badges{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.mimoria-presse .mp-badges img{height:48px;width:auto}
+.mimoria-presse .mp-telechargements{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.mimoria-presse .mp-dl{display:flex;flex-direction:column;gap:2px;text-decoration:none;color:var(--brun);background:#fffaf0;
+  border:1px solid var(--parchemin-fonce);border-radius:10px;padding:14px 16px;transition:border-color .15s,transform .15s}
+.mimoria-presse .mp-dl:hover{border-color:var(--bleu);transform:translateY(-1px)}
+.mimoria-presse .mp-dl strong{color:var(--bleu-fonce)}
+.mimoria-presse .mp-dl span{font-size:.85rem;color:var(--brun-moyen)}
+.mimoria-presse .mp-dl.mp-principal{background:var(--bleu);border-color:var(--bleu)}
+.mimoria-presse .mp-dl.mp-principal strong,.mimoria-presse .mp-dl.mp-principal span{color:#fff}
+.mimoria-presse .mp-videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.mimoria-presse .mp-videos.mp-verticales{grid-template-columns:repeat(2,minmax(0,280px));justify-content:start}
+.mimoria-presse figure{margin:0}
+.mimoria-presse video{width:100%;height:auto;border-radius:10px;background:#000;display:block}
+.mimoria-presse figcaption{font-size:.85rem;color:var(--brun-moyen);margin-top:6px}
+.mimoria-presse .mp-galerie{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}
+.mimoria-presse .mp-galerie img{width:100%;height:auto;border-radius:8px;display:block;box-shadow:0 2px 8px rgba(74,52,35,.2);transition:transform .15s}
+.mimoria-presse .mp-galerie a:hover img{transform:scale(1.03)}
+.mimoria-presse .mp-note{font-size:.85rem;color:var(--brun-moyen)}
+@media (max-width:700px){
+  .mimoria-presse .mp-entete{grid-template-columns:1fr}
+  .mimoria-presse .mp-videos,.mimoria-presse .mp-videos.mp-verticales{grid-template-columns:1fr}
+  .mimoria-presse .mp-galerie{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+</style>
+
+<section class="mimoria-presse" id="presse">
+  <div class="mp-entete">
+    <div>
+      <img class="mp-logo" src="logos/logo-mimoria.png" alt="Mimoria">
+      <h2>Espace presse</h2>
+      <span class="mp-sortie">Sortie le 8 décembre 2026</span>
+      <p>Mimoria est un jeu éducatif pour les 8-12 ans qui fait découvrir la langue, l'histoire et la culture corses, de la Préhistoire à aujourd'hui.</p>
+      <div class="mp-badges">
+        <a href="https://play.google.com/store/apps/details?id=corsica.leia.mimoria"><img src="logos/badge-google-play.png" alt="Disponible sur Google Play"></a>
+        <a href="https://apps.apple.com/fr/app/mimoria/id6832595404"><img src="logos/badge-app-store.png" alt="Télécharger dans l'App Store"></a>
+      </div>
+    </div>
+    <img class="mp-keyart" src="visuels/mimoria-affiche-key-art.png" alt="Affiche de Mimoria">
+  </div>
+
+  <h3>Télécharger</h3>
+  <div class="mp-telechargements">
+    <a class="mp-dl mp-principal" href="dossier/mimoria-dossier-de-presse.pdf" target="_blank" rel="noopener"><strong>Dossier de presse (PDF)</strong><span>Version écran · 19 Mo</span></a>
+    <a class="mp-dl" href="dossier/mimoria-dossier-de-presse-impression-cmjn.pdf" download><strong>Dossier de presse — impression</strong><span>PDF CMJN · 22 Mo</span></a>
+    <a class="mp-dl" href="telechargements/mimoria-captures-du-jeu.zip" download><strong>Toutes les captures</strong><span>37 images haute définition · ZIP 62 Mo</span></a>
+    <a class="mp-dl" href="#logos"><strong>Logos, badges et affiches</strong><span>Fichiers individuels, plus bas</span></a>
+  </div>
+
+  <h3>Bandes-annonces</h3>
+  <div class="mp-videos">
+    <figure><video controls preload="none" playsinline poster="vignettes/apercu-video-16x9.jpg" src="videos/mimoria-bande-annonce-fr-16x9.mp4"></video><figcaption>Français · 16:9 · <a href="videos/mimoria-bande-annonce-fr-16x9.mp4" download>Télécharger (MP4, 25 Mo)</a></figcaption></figure>
+    <figure><video controls preload="none" playsinline poster="vignettes/apercu-video-16x9.jpg" src="videos/mimoria-bande-annonce-corse-16x9.mp4"></video><figcaption>Corse · 16:9 · <a href="videos/mimoria-bande-annonce-corse-16x9.mp4" download>Télécharger (MP4, 25 Mo)</a></figcaption></figure>
+  </div>
+  <p class="mp-note" style="margin-top:14px">Formats verticaux pour les réseaux sociaux :</p>
+  <div class="mp-videos mp-verticales">
+    <figure><video controls preload="none" playsinline poster="vignettes/apercu-video-9x16.jpg" src="videos/mimoria-bande-annonce-fr-9x16.mp4"></video><figcaption>Français · 9:16 · <a href="videos/mimoria-bande-annonce-fr-9x16.mp4" download>Télécharger (MP4, 36 Mo)</a></figcaption></figure>
+    <figure><video controls preload="none" playsinline poster="vignettes/apercu-video-9x16.jpg" src="videos/mimoria-bande-annonce-corse-9x16.mp4"></video><figcaption>Corse · 9:16 · <a href="videos/mimoria-bande-annonce-corse-9x16.mp4" download>Télécharger (MP4, 36 Mo)</a></figcaption></figure>
+  </div>
+
+  <h3>Captures du jeu</h3>
+  <p class="mp-note">Cliquez sur une capture pour l'ouvrir en haute définition.</p>
+  <div class="mp-galerie">
+      <figure><a href="captures/mimoria-01-le-corsicadex-rempli.png" target="_blank" rel="noopener"><img src="vignettes/01.jpg" alt="Mimoria — Le Corsicadex rempli" loading="lazy" width="480" height="713"></a><figcaption>Le Corsicadex rempli</figcaption></figure>
+      <figure><a href="captures/mimoria-02-une-rencontre-de-personnage.png" target="_blank" rel="noopener"><img src="vignettes/02.jpg" alt="Mimoria — Une rencontre de personnage" loading="lazy" width="480" height="935"></a><figcaption>Une rencontre de personnage</figcaption></figure>
+      <figure><a href="captures/mimoria-03-un-defi-de-langue.png" target="_blank" rel="noopener"><img src="vignettes/03.jpg" alt="Mimoria — Un d&#233;fi de langue" loading="lazy" width="480" height="935"></a><figcaption>Un d&#233;fi de langue</figcaption></figure>
+      <figure><a href="captures/mimoria-04-la-carte-des-regions.png" target="_blank" rel="noopener"><img src="vignettes/04.jpg" alt="Mimoria — La carte des r&#233;gions" loading="lazy" width="480" height="935"></a><figcaption>La carte des r&#233;gions</figcaption></figure>
+      <figure><a href="captures/mimoria-05-le-jeu-de-cartes.png" target="_blank" rel="noopener"><img src="vignettes/05.jpg" alt="Mimoria — Le jeu de cartes" loading="lazy" width="480" height="935"></a><figcaption>Le jeu de cartes</figcaption></figure>
+      <figure><a href="captures/mimoria-06-l-arrivee-dans-une-epoque.png" target="_blank" rel="noopener"><img src="vignettes/06.jpg" alt="Mimoria — L&#39;arriv&#233;e dans une &#233;poque" loading="lazy" width="480" height="935"></a><figcaption>L&#39;arriv&#233;e dans une &#233;poque</figcaption></figure>
+      <figure><a href="captures/mimoria-07-une-lecture-historique.png" target="_blank" rel="noopener"><img src="vignettes/07.jpg" alt="Mimoria — Une lecture historique" loading="lazy" width="480" height="935"></a><figcaption>Une lecture historique</figcaption></figure>
+      <figure><a href="captures/mimoria-08-un-tresor-exhume.png" target="_blank" rel="noopener"><img src="vignettes/08.jpg" alt="Mimoria — Un tr&#233;sor exhum&#233;" loading="lazy" width="480" height="935"></a><figcaption>Un tr&#233;sor exhum&#233;</figcaption></figure>
+      <figure><a href="captures/mimoria-09-le-champ-de-fouille.png" target="_blank" rel="noopener"><img src="vignettes/09.jpg" alt="Mimoria — Le champ de fouille" loading="lazy" width="480" height="1012"></a><figcaption>Le champ de fouille</figcaption></figure>
+      <figure><a href="captures/mimoria-10-le-recrutement-d-une-equipe.png" target="_blank" rel="noopener"><img src="vignettes/10.jpg" alt="Mimoria — Le recrutement d&#39;une &#233;quipe" loading="lazy" width="480" height="935"></a><figcaption>Le recrutement d&#39;une &#233;quipe</figcaption></figure>
+      <figure><a href="captures/mimoria-11-une-question-de-culture.png" target="_blank" rel="noopener"><img src="vignettes/11.jpg" alt="Mimoria — Une question de culture" loading="lazy" width="480" height="935"></a><figcaption>Une question de culture</figcaption></figure>
+      <figure><a href="captures/mimoria-12-trois-etoiles-sur-trois.png" target="_blank" rel="noopener"><img src="vignettes/12.jpg" alt="Mimoria — Trois &#233;toiles sur trois" loading="lazy" width="480" height="935"></a><figcaption>Trois &#233;toiles sur trois</figcaption></figure>
+      <figure><a href="captures/mimoria-13-la-carte-gagnee.png" target="_blank" rel="noopener"><img src="vignettes/13.jpg" alt="Mimoria — La carte gagn&#233;e" loading="lazy" width="480" height="935"></a><figcaption>La carte gagn&#233;e</figcaption></figure>
+      <figure><a href="captures/mimoria-14-le-corsicadex-par-categories.png" target="_blank" rel="noopener"><img src="vignettes/14.jpg" alt="Mimoria — Le Corsicadex par cat&#233;gories" loading="lazy" width="480" height="935"></a><figcaption>Le Corsicadex par cat&#233;gories</figcaption></figure>
+      <figure><a href="captures/mimoria-15-le-vocabulaire-explique.png" target="_blank" rel="noopener"><img src="vignettes/15.jpg" alt="Mimoria — Le vocabulaire expliqu&#233;" loading="lazy" width="480" height="935"></a><figcaption>Le vocabulaire expliqu&#233;</figcaption></figure>
+      <figure><a href="captures/mimoria-16-une-lecture-agrandie.png" target="_blank" rel="noopener"><img src="vignettes/16.jpg" alt="Mimoria — Une lecture agrandie" loading="lazy" width="480" height="935"></a><figcaption>Une lecture agrandie</figcaption></figure>
+      <figure><a href="captures/mimoria-17-la-dame-de-bonifaziu.png" target="_blank" rel="noopener"><img src="vignettes/17.jpg" alt="Mimoria — La Dame de Bonifaziu" loading="lazy" width="480" height="935"></a><figcaption>La Dame de Bonifaziu</figcaption></figure>
+      <figure><a href="captures/mimoria-18-la-fiche-d-identite.png" target="_blank" rel="noopener"><img src="vignettes/18.jpg" alt="Mimoria — La fiche d&#39;identit&#233;" loading="lazy" width="480" height="935"></a><figcaption>La fiche d&#39;identit&#233;</figcaption></figure>
+      <figure><a href="captures/mimoria-19-la-carte-d-un-defi-de-langue.png" target="_blank" rel="noopener"><img src="vignettes/19.jpg" alt="Mimoria — La carte d&#39;un d&#233;fi de langue" loading="lazy" width="480" height="935"></a><figcaption>La carte d&#39;un d&#233;fi de langue</figcaption></figure>
+      <figure><a href="captures/mimoria-20-une-seconde-tournure.png" target="_blank" rel="noopener"><img src="vignettes/20.jpg" alt="Mimoria — Une seconde tournure" loading="lazy" width="480" height="935"></a><figcaption>Une seconde tournure</figcaption></figure>
+      <figure><a href="captures/mimoria-21-une-expedition-en-cours.png" target="_blank" rel="noopener"><img src="vignettes/21.jpg" alt="Mimoria — Une exp&#233;dition en cours" loading="lazy" width="480" height="935"></a><figcaption>Une exp&#233;dition en cours</figcaption></figure>
+      <figure><a href="captures/mimoria-22-un-piege-tendu.png" target="_blank" rel="noopener"><img src="vignettes/22.jpg" alt="Mimoria — Un pi&#232;ge tendu" loading="lazy" width="480" height="935"></a><figcaption>Un pi&#232;ge tendu</figcaption></figure>
+      <figure><a href="captures/mimoria-23-l-orcu.png" target="_blank" rel="noopener"><img src="vignettes/23.jpg" alt="Mimoria — L&#39;Orcu" loading="lazy" width="480" height="935"></a><figcaption>L&#39;Orcu</figcaption></figure>
+      <figure><a href="captures/mimoria-24-le-micro-ecoute.png" target="_blank" rel="noopener"><img src="vignettes/24.jpg" alt="Mimoria — Le micro &#233;coute" loading="lazy" width="480" height="935"></a><figcaption>Le micro &#233;coute</figcaption></figure>
+      <figure><a href="captures/mimoria-25-la-reponse-validee.png" target="_blank" rel="noopener"><img src="vignettes/25.jpg" alt="Mimoria — La r&#233;ponse valid&#233;e" loading="lazy" width="480" height="935"></a><figcaption>La r&#233;ponse valid&#233;e</figcaption></figure>
+      <figure><a href="captures/mimoria-26-la-morra.png" target="_blank" rel="noopener"><img src="vignettes/26.jpg" alt="Mimoria — La Morra" loading="lazy" width="480" height="935"></a><figcaption>La Morra</figcaption></figure>
+      <figure><a href="captures/mimoria-27-une-pochette-ouverte.png" target="_blank" rel="noopener"><img src="vignettes/27.jpg" alt="Mimoria — Une pochette ouverte" loading="lazy" width="480" height="935"></a><figcaption>Une pochette ouverte</figcaption></figure>
+      <figure><a href="captures/mimoria-28-la-collection-du-trema.png" target="_blank" rel="noopener"><img src="vignettes/28.jpg" alt="Mimoria — La collection du Trema" loading="lazy" width="480" height="935"></a><figcaption>La collection du Trema</figcaption></figure>
+      <figure><a href="captures/mimoria-29-un-duelliste-du-trema.png" target="_blank" rel="noopener"><img src="vignettes/29.jpg" alt="Mimoria — Un duelliste du Trema" loading="lazy" width="480" height="935"></a><figcaption>Un duelliste du Trema</figcaption></figure>
+      <figure><a href="captures/mimoria-30-le-lion-de-roccapina.png" target="_blank" rel="noopener"><img src="vignettes/30.jpg" alt="Mimoria — Le lion de Roccapina" loading="lazy" width="480" height="935"></a><figcaption>Le lion de Roccapina</figcaption></figure>
+      <figure><a href="captures/mimoria-31-on-se-donne-un-nom.png" target="_blank" rel="noopener"><img src="vignettes/31.jpg" alt="Mimoria — On se donne un nom" loading="lazy" width="480" height="935"></a><figcaption>On se donne un nom</figcaption></figure>
+      <figure><a href="captures/mimoria-32-la-boutique-du-trema.png" target="_blank" rel="noopener"><img src="vignettes/32.jpg" alt="Mimoria — La boutique du Trema" loading="lazy" width="480" height="935"></a><figcaption>La boutique du Trema</figcaption></figure>
+      <figure><a href="captures/mimoria-33-une-lecture-revelee.png" target="_blank" rel="noopener"><img src="vignettes/33.jpg" alt="Mimoria — Une lecture r&#233;v&#233;l&#233;e" loading="lazy" width="480" height="935"></a><figcaption>Une lecture r&#233;v&#233;l&#233;e</figcaption></figure>
+      <figure><a href="captures/mimoria-34-le-champ-de-fouille-prehistoire.jpg" target="_blank" rel="noopener"><img src="vignettes/34.jpg" alt="Mimoria — Le champ de fouille, Pr&#233;histoire" loading="lazy" width="480" height="480"></a><figcaption>Le champ de fouille, Pr&#233;histoire</figcaption></figure>
+      <figure><a href="captures/mimoria-35-le-champ-de-fouille-antiquite.jpg" target="_blank" rel="noopener"><img src="vignettes/35.jpg" alt="Mimoria — Le champ de fouille, Antiquit&#233;" loading="lazy" width="480" height="480"></a><figcaption>Le champ de fouille, Antiquit&#233;</figcaption></figure>
+      <figure><a href="captures/mimoria-36-le-champ-de-fouille-moyen-age.jpg" target="_blank" rel="noopener"><img src="vignettes/36.jpg" alt="Mimoria — Le champ de fouille, Moyen &#194;ge" loading="lazy" width="480" height="480"></a><figcaption>Le champ de fouille, Moyen &#194;ge</figcaption></figure>
+      <figure><a href="captures/mimoria-37-les-dix-epoques.png" target="_blank" rel="noopener"><img src="vignettes/37.jpg" alt="Mimoria — Les dix &#233;poques" loading="lazy" width="480" height="276"></a><figcaption>Les dix &#233;poques</figcaption></figure>
+  </div>
+
+  <h3 id="logos">Logos, badges et affiches</h3>
+  <div class="mp-telechargements">
+    <a class="mp-dl" href="logos/logo-mimoria.png" download><strong>Logo Mimoria</strong><span>PNG · 306 Ko</span></a>
+    <a class="mp-dl" href="logos/logo-leia.png" download><strong>Logo LEIA</strong><span>PNG · 19 Ko</span></a>
+    <a class="mp-dl" href="logos/badge-google-play.png" download><strong>Badge Google Play</strong><span>PNG · 45 Ko</span></a>
+    <a class="mp-dl" href="logos/badge-app-store.png" download><strong>Badge App Store</strong><span>PNG · 21 Ko</span></a>
+    <a class="mp-dl" href="logos/badge-pegi-3.png" download><strong>Badge PEGI 3</strong><span>PNG · 50 Ko</span></a>
+    <a class="mp-dl" href="visuels/mimoria-affiche-key-art.png" download><strong>Affiche (key art)</strong><span>PNG · 3 Mo</span></a>
+    <a class="mp-dl" href="visuels/mimoria-affiche-premiere-8-decembre.png" download><strong>Affiche de la premi&#232;re</strong><span>PNG · 9 Mo</span></a>
+    <a class="mp-dl" href="visuels/mimoria-affiche-premiere-4x5.png" download><strong>Affiche de la premi&#232;re &#183; 4:5</strong><span>PNG · 2 Mo</span></a>
+    <a class="mp-dl" href="visuels/mimoria-affiche-premiere-story.png" download><strong>Affiche de la premi&#232;re &#183; story 9:16</strong><span>PNG · 3 Mo</span></a>
+    <a class="mp-dl" href="visuels/mimoria-affiche-a4.png" download><strong>Affiche A4</strong><span>PNG · 10 Mo</span></a>
+  </div>
+
+  <p class="mp-note" style="margin-top:40px">© LEIA · Mimoria est une marque déposée.</p>
+</section>
+
+</body>
+</html>

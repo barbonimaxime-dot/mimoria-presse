@@ -20,6 +20,7 @@
 .mimoria-presse h3{font-size:1.25rem;margin:40px 0 12px;padding-bottom:6px;border-bottom:2px solid var(--parchemin-fonce)}
 .mimoria-presse p{margin:0 0 12px}
 .mimoria-presse .mp-entete{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;align-items:center}
+.mimoria-presse .mp-droite{justify-self:center;display:flex;flex-direction:column;align-items:flex-end;max-width:100%}
 .mimoria-presse .mp-entete img.mp-keyart{width:auto;max-width:100%;max-height:520px;height:auto;justify-self:center;border-radius:10px;box-shadow:0 6px 20px rgba(74,52,35,.25)}
 .mimoria-presse .mp-titre{text-align:center}
 .mimoria-presse .mp-logo{display:block;height:96px;width:auto;margin:0 auto 8px}
@@ -44,7 +45,7 @@
 .mimoria-presse .mp-galerie img{width:100%;height:auto;border-radius:8px;display:block;box-shadow:0 2px 8px rgba(74,52,35,.2);transition:transform .15s}
 .mimoria-presse .mp-galerie a:hover img{transform:scale(1.03)}
 .mimoria-presse .mp-note{font-size:.85rem;color:var(--brun-moyen)}
-.mimoria-presse .mp-langues{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;margin:0 0 18px}
+.mimoria-presse .mp-langues{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;margin:0 0 10px}
 .mimoria-presse .mp-langues button{background:none;border:2px solid transparent;border-radius:6px;padding:2px;cursor:pointer;line-height:0;opacity:.55;transition:opacity .15s}
 .mimoria-presse .mp-langues button img{width:40px;height:auto;display:block;border-radius:3px;box-shadow:0 1px 3px rgba(0,0,0,.25)}
 .mimoria-presse .mp-langues button:hover{opacity:1}
@@ -56,20 +57,13 @@
 .mimoria-presse a{color:var(--bleu-fonce)}
 @media (max-width:700px){
   .mimoria-presse .mp-entete{grid-template-columns:1fr}
+  .mimoria-presse .mp-droite{order:-1}
   .mimoria-presse .mp-videos,.mimoria-presse .mp-videos.mp-verticales{grid-template-columns:1fr}
   .mimoria-presse .mp-galerie{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 </style>
 
 <section class="mimoria-presse" id="presse">
-  <nav class="mp-langues" aria-label="Langue / Language">
-    <button type="button" data-lang="fr" title="Français" aria-label="Français"><img src="drapeaux/fr.png" alt=""></button>
-    <button type="button" data-lang="co" title="Corsu" aria-label="Corsu"><img src="drapeaux/co.png" alt=""></button>
-    <button type="button" data-lang="en" title="English" aria-label="English"><img src="drapeaux/en.png" alt=""></button>
-    <button type="button" data-lang="it" title="Italiano" aria-label="Italiano"><img src="drapeaux/it.png" alt=""></button>
-    <button type="button" data-lang="es" title="Español" aria-label="Español"><img src="drapeaux/es.png" alt=""></button>
-    <button type="button" data-lang="de" title="Deutsch" aria-label="Deutsch"><img src="drapeaux/de.png" alt=""></button>
-  </nav>
   <div class="mp-entete">
     <div>
       <div class="mp-titre">
@@ -84,7 +78,17 @@
         <img src="logos/badge-steam.png" alt="Bientôt sur Steam (début 2027)" data-alt="steamAlt">
       </div>
     </div>
-    <img class="mp-keyart" src="visuels/mimoria-illustration-principale.png" alt="Affiche de Mimoria" data-alt="keyartAlt">
+    <div class="mp-droite">
+    <nav class="mp-langues" aria-label="Langue / Language">
+      <button type="button" data-lang="fr" title="Français" aria-label="Français"><img src="drapeaux/fr.png" alt=""></button>
+      <button type="button" data-lang="co" title="Corsu" aria-label="Corsu"><img src="drapeaux/co.png" alt=""></button>
+      <button type="button" data-lang="en" title="English" aria-label="English"><img src="drapeaux/en.png" alt=""></button>
+      <button type="button" data-lang="it" title="Italiano" aria-label="Italiano"><img src="drapeaux/it.png" alt=""></button>
+      <button type="button" data-lang="es" title="Español" aria-label="Español"><img src="drapeaux/es.png" alt=""></button>
+      <button type="button" data-lang="de" title="Deutsch" aria-label="Deutsch"><img src="drapeaux/de.png" alt=""></button>
+    </nav>
+      <img class="mp-keyart" src="visuels/mimoria-illustration-principale.png" alt="Affiche de Mimoria" data-alt="keyartAlt">
+    </div>
   </div>
 
   <h3 data-t="telecharger">Télécharger</h3>

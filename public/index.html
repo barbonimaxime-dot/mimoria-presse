@@ -45,9 +45,10 @@
 .mimoria-presse .mp-galerie a:hover img{transform:scale(1.03)}
 .mimoria-presse .mp-note{font-size:.85rem;color:var(--brun-moyen)}
 .mimoria-presse .mp-langues{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px;margin:0 0 18px}
-.mimoria-presse .mp-langues button{font:inherit;font-size:.85rem;font-weight:600;color:var(--brun);background:#fffaf0;border:1px solid var(--parchemin-fonce);border-radius:999px;padding:4px 12px;cursor:pointer}
-.mimoria-presse .mp-langues button:hover{border-color:var(--bleu)}
-.mimoria-presse .mp-langues button.actif{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.mimoria-presse .mp-langues button{background:none;border:2px solid transparent;border-radius:6px;padding:2px;cursor:pointer;line-height:0;opacity:.55;transition:opacity .15s}
+.mimoria-presse .mp-langues button img{width:40px;height:auto;display:block;border-radius:3px;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.mimoria-presse .mp-langues button:hover{opacity:1}
+.mimoria-presse .mp-langues button.actif{opacity:1;border-color:var(--bleu)}
 .mimoria-presse .mp-videos.mp-un{grid-template-columns:minmax(0,760px)}
 .mimoria-presse .mp-videos.mp-verticales.mp-un{grid-template-columns:minmax(0,320px)}
 .mimoria-presse .mp-autres{margin:0;padding-left:18px;font-size:.9rem}
@@ -62,12 +63,12 @@
 
 <section class="mimoria-presse" id="presse">
   <nav class="mp-langues" aria-label="Langue / Language">
-    <button type="button" data-lang="fr">Français</button>
-    <button type="button" data-lang="co">Corsu</button>
-    <button type="button" data-lang="en">English</button>
-    <button type="button" data-lang="it">Italiano</button>
-    <button type="button" data-lang="es">Español</button>
-    <button type="button" data-lang="de">Deutsch</button>
+    <button type="button" data-lang="fr" title="Français" aria-label="Français"><img src="drapeaux/fr.png" alt=""></button>
+    <button type="button" data-lang="co" title="Corsu" aria-label="Corsu"><img src="drapeaux/co.png" alt=""></button>
+    <button type="button" data-lang="en" title="English" aria-label="English"><img src="drapeaux/en.png" alt=""></button>
+    <button type="button" data-lang="it" title="Italiano" aria-label="Italiano"><img src="drapeaux/it.png" alt=""></button>
+    <button type="button" data-lang="es" title="Español" aria-label="Español"><img src="drapeaux/es.png" alt=""></button>
+    <button type="button" data-lang="de" title="Deutsch" aria-label="Deutsch"><img src="drapeaux/de.png" alt=""></button>
   </nav>
   <div class="mp-entete">
     <div>

@@ -14,7 +14,14 @@
   // Nom de fichier des vidéos (le corse garde « corse » : liens déjà envoyés).
   var SLUG = { fr: "fr", co: "corse", en: "en", it: "it", es: "es", de: "de" };
   // PDF disponibles par langue ; les autres retombent sur le français.
-  var PDF = { fr: "dossier/mimoria-dossier-de-presse.pdf" };
+  var PDF = {
+    fr: "dossier/mimoria-dossier-de-presse.pdf",
+    co: "dossier/mimoria-dossier-de-presse-co.pdf",
+    it: "dossier/mimoria-dossier-de-presse-it.pdf",
+    en: "dossier/mimoria-dossier-de-presse-en.pdf",
+    es: "dossier/mimoria-dossier-de-presse-es.pdf",
+    de: "dossier/mimoria-dossier-de-presse-de.pdf"
+  };
 
   var T = {
     fr: {
@@ -50,7 +57,7 @@
       h2: "Spaziu stampa", sortie: "Esce l'8 di dicembre di u 2026",
       intro: "Mimoria hè un ghjocu educativu per i zitelli da 8 à 12 anni chì face scopre a lingua, a storia è a cultura corse, da a Preistoria à oghje.",
       gpAlt: "Dispunibule nant'à Google Play", asAlt: "Scaricà nant'à l'App Store", steamAlt: "Prestu nant'à Steam (principiu di u 2027)", keyartAlt: "Affissu di Mimoria",
-      telecharger: "Scaricà", pdf: "Cartulare di stampa (PDF)", pdfInfo: "Versione schermu · 19 Mo", pdfInfoFr: "Versione francese · 19 Mo",
+      telecharger: "Scaricà", pdf: "Cartulare di stampa (PDF)", pdfInfo: "Versione schermu · 14 Mo", pdfInfoFr: "Versione francese · 19 Mo",
       captures: "Tutte e catture", capturesInfo: "37 maghjine in alta definizione · ZIP 62 Mo",
       logosLien: "Loghi, badge è affissi", logosLienInfo: "Schedarii unu per unu, più in giò",
       pc: "Versione stampa per PC (Windows)", pcInfo: "Installatore · 294 Mo · s'attiva cù a vostra chjave stampa persunale",
@@ -76,7 +83,7 @@
       h2: "Press kit", sortie: "Out on 8 December 2026",
       intro: "Mimoria is an educational game for 8 to 12-year-olds that introduces the Corsican language, history and culture, from Prehistory to the present day.",
       gpAlt: "Get it on Google Play", asAlt: "Download on the App Store", steamAlt: "Coming soon to Steam (early 2027)", keyartAlt: "Mimoria poster",
-      telecharger: "Downloads", pdf: "Press dossier (PDF)", pdfInfo: "Screen version · 19 MB", pdfInfoFr: "French version · 19 MB",
+      telecharger: "Downloads", pdf: "Press dossier (PDF)", pdfInfo: "Screen version · 14 MB", pdfInfoFr: "French version · 19 MB",
       captures: "All screenshots", capturesInfo: "37 high-definition images · ZIP 62 MB",
       logosLien: "Logos, badges and posters", logosLienInfo: "Individual files, below",
       pc: "Press version for PC (Windows)", pcInfo: "Installer · 294 MB · activates with your personal press key",
@@ -102,7 +109,7 @@
       h2: "Area stampa", sortie: "In uscita l'8 dicembre 2026",
       intro: "Mimoria è un gioco educativo per bambini dagli 8 ai 12 anni che fa scoprire la lingua, la storia e la cultura corse, dalla Preistoria a oggi.",
       gpAlt: "Disponibile su Google Play", asAlt: "Scarica su App Store", steamAlt: "Presto su Steam (inizio 2027)", keyartAlt: "Locandina di Mimoria",
-      telecharger: "Download", pdf: "Cartella stampa (PDF)", pdfInfo: "Versione per schermo · 19 MB", pdfInfoFr: "Versione francese · 19 MB",
+      telecharger: "Download", pdf: "Cartella stampa (PDF)", pdfInfo: "Versione per schermo · 14 MB", pdfInfoFr: "Versione francese · 19 MB",
       captures: "Tutte le schermate", capturesInfo: "37 immagini ad alta definizione · ZIP 62 MB",
       logosLien: "Loghi, badge e locandine", logosLienInfo: "File singoli, più in basso",
       pc: "Versione stampa per PC (Windows)", pcInfo: "Programma di installazione · 294 MB · si attiva con la vostra chiave stampa personale",
@@ -128,7 +135,7 @@
       h2: "Sala de prensa", sortie: "Lanzamiento el 8 de diciembre de 2026",
       intro: "Mimoria es un juego educativo para niños de 8 a 12 años que da a conocer la lengua, la historia y la cultura corsas, desde la Prehistoria hasta hoy.",
       gpAlt: "Disponible en Google Play", asAlt: "Descárgalo en el App Store", steamAlt: "Próximamente en Steam (principios de 2027)", keyartAlt: "Cartel de Mimoria",
-      telecharger: "Descargas", pdf: "Dosier de prensa (PDF)", pdfInfo: "Versión para pantalla · 19 MB", pdfInfoFr: "Versión en francés · 19 MB",
+      telecharger: "Descargas", pdf: "Dosier de prensa (PDF)", pdfInfo: "Versión para pantalla · 14 MB", pdfInfoFr: "Versión en francés · 19 MB",
       captures: "Todas las capturas", capturesInfo: "37 imágenes en alta definición · ZIP 62 MB",
       logosLien: "Logotipos, insignias y carteles", logosLienInfo: "Archivos individuales, más abajo",
       pc: "Versión de prensa para PC (Windows)", pcInfo: "Instalador · 294 MB · se activa con su clave de prensa personal",
@@ -154,7 +161,7 @@
       h2: "Pressebereich", sortie: "Erscheint am 8. Dezember 2026",
       intro: "Mimoria ist ein Lernspiel für 8- bis 12-Jährige, das die korsische Sprache, Geschichte und Kultur von der Vorgeschichte bis heute entdecken lässt.",
       gpAlt: "Jetzt bei Google Play", asAlt: "Laden im App Store", steamAlt: "Bald auf Steam (Anfang 2027)", keyartAlt: "Mimoria-Plakat",
-      telecharger: "Downloads", pdf: "Pressemappe (PDF)", pdfInfo: "Bildschirmversion · 19 MB", pdfInfoFr: "Französische Fassung · 19 MB",
+      telecharger: "Downloads", pdf: "Pressemappe (PDF)", pdfInfo: "Bildschirmversion · 14 MB", pdfInfoFr: "Französische Fassung · 19 MB",
       captures: "Alle Screenshots", capturesInfo: "37 Bilder in hoher Auflösung · ZIP 62 MB",
       logosLien: "Logos, Badges und Plakate", logosLienInfo: "Einzeldateien, weiter unten",
       pc: "Presseversion für PC (Windows)", pcInfo: "Installationsprogramm · 294 MB · wird mit Ihrem persönlichen Presseschlüssel aktiviert",

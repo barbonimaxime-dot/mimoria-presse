@@ -55,7 +55,17 @@
 .mimoria-presse .mp-autres{margin:0;padding-left:18px;font-size:.9rem}
 .mimoria-presse .mp-autres li{margin:2px 0}
 .mimoria-presse a{color:var(--bleu-fonce)}
+/* Essai jouable intégré (iframe chargée au clic, ou d'office via #essai) */
+.mimoria-presse .mp-essai{position:relative;width:100%;aspect-ratio:16/10;max-height:85vh;border-radius:10px;overflow:hidden;background:#000 center/cover no-repeat;box-shadow:0 6px 20px rgba(74,52,35,.25)}
+.mimoria-presse .mp-essai iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+.mimoria-presse .mp-essai-lancer{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(20,14,8,.45);border:0;cursor:pointer;width:100%}
+.mimoria-presse .mp-essai-lancer span{background:var(--bleu);color:#fff;font-weight:700;font-size:1.25rem;border-radius:999px;padding:14px 30px;box-shadow:0 4px 14px rgba(0,0,0,.35);transition:transform .15s}
+.mimoria-presse .mp-essai-lancer:hover span{transform:scale(1.05)}
+.mimoria-presse .mp-essai-outils{display:flex;flex-wrap:wrap;gap:16px;align-items:center;margin:10px 0 0;font-size:.9rem}
+.mimoria-presse .mp-essai-outils button{background:none;border:0;padding:0;color:var(--bleu-fonce);text-decoration:underline;cursor:pointer;font:inherit}
+.mimoria-presse .mp-essai:fullscreen{aspect-ratio:auto;max-height:none;border-radius:0}
 @media (max-width:700px){
+  .mimoria-presse .mp-essai{aspect-ratio:3/4}
   .mimoria-presse .mp-entete{grid-template-columns:1fr}
   .mimoria-presse .mp-droite{order:-1}
   .mimoria-presse .mp-videos,.mimoria-presse .mp-videos.mp-verticales{grid-template-columns:1fr}
@@ -98,6 +108,17 @@
     <a class="mp-dl" href="#logos"><strong data-t="logosLien">Logos, badges et affiches</strong><span data-t="logosLienInfo">Fichiers individuels, plus bas</span></a>
     <a class="mp-dl" href="https://github.com/barbonimaxime-dot/mimoria-presse/releases/download/presse-desktop-1.0.0/Mimoria-presse-1.0.0.exe"><strong data-t="pc">Version presse PC (Windows)</strong><span data-t="pcInfo">Installateur · 294 Mo · s'active avec votre clé presse personnelle</span></a>
   </div>
+
+  <h3 id="essai" data-t="essaiTitre">Essayer le jeu</h3>
+  <p data-t="essaiIntro">Jouez à la Préhistoire de Mimoria directement dans votre navigateur, sans rien installer.</p>
+  <div class="mp-essai" id="mp-essai" style="background-image:url(vignettes/apercu-video-16x9.jpg)">
+    <button type="button" class="mp-essai-lancer" id="mp-essai-lancer"><span data-t="essaiLancer">▶ Lancer l'essai</span></button>
+  </div>
+  <div class="mp-essai-outils">
+    <button type="button" id="mp-essai-plein" data-t="essaiPleinEcran">Plein écran</button>
+    <a href="essai/" target="_blank" rel="noopener" data-t="essaiOnglet">Ouvrir dans un nouvel onglet</a>
+  </div>
+  <p class="mp-note" style="margin-top:8px" data-t="essaiNote">La partie d'essai n'est pas conservée et s'arrête à la fin de la Préhistoire. Premier chargement : environ 20 Mo.</p>
 
   <h3 data-t="bandes">Bandes-annonces</h3>
   <div class="mp-videos mp-un">
@@ -168,5 +189,36 @@
 </section>
 
 <script src="langues.js"></script>
+<script>
+/* Essai jouable : l'iframe n'est chargée qu'au clic (20 Mo épargnés aux
+ * simples visiteurs), ou d'office quand on arrive par le lien direct
+ * …/mimoria-presse/#essai (lien posé sur le site de Mimoria). */
+(function () {
+  var cadre = document.getElementById("mp-essai");
+  function lancer() {
+    if (cadre.querySelector("iframe")) return;
+    var f = document.createElement("iframe");
+    f.src = "essai/";
+    f.title = "Mimoria — essai";
+    f.setAttribute("allow", "autoplay; fullscreen");
+    f.setAttribute("allowfullscreen", "");
+    cadre.innerHTML = "";
+    cadre.style.backgroundImage = "none";
+    cadre.appendChild(f);
+    f.focus();
+  }
+  document.getElementById("mp-essai-lancer").addEventListener("click", lancer);
+  document.getElementById("mp-essai-plein").addEventListener("click", function () {
+    lancer();
+    var fs = cadre.requestFullscreen || cadre.webkitRequestFullscreen;
+    if (fs) fs.call(cadre);
+  });
+  function depuisLien() {
+    if (location.hash === "#essai") { lancer(); cadre.scrollIntoView({ block: "center" }); }
+  }
+  window.addEventListener("hashchange", depuisLien);
+  depuisLien();
+})();
+</script>
 </body>
 </html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mimoria</title>
+    <style>
+        html, body { margin: 0; padding: 0; width: 100%; height: 100%; overflow: hidden; background: #000; }
+        #chargement { position: fixed; inset: 0; display: flex; align-items: center; justify-content: center;
+                      color: #e8d9b5; font: 20px Georgia, serif; }
+    </style>
+    <script>
+        // S49-994 — Un navigateur refuse tout son avant le premier geste :
+        // les sons refusés attendent ici (AudioWeb.kt) et repartent au
+        // premier clic ou à la première touche, sauf s'ils ont été arrêtés.
+        function mimoriaDebloquerAudio() {
+            const enAttente = window.__mimoriaEnAttente || [];
+            window.__mimoriaEnAttente = [];
+            enAttente.forEach(a => { if (!a.__arrete) a.play().catch(() => {}); });
+        }
+        window.addEventListener('pointerdown', mimoriaDebloquerAudio, true);
+        window.addEventListener('keydown', mimoriaDebloquerAudio, true);
+    </script>
+    <script type="application/javascript" src="mimoria.js"></script>
+</head>
+<body>
+    <div id="chargement">Mimoria — chargement…</div>
+</body>
+</html>

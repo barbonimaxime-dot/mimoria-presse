@@ -1,0 +1,1928 @@
+{
+  "_meta": {
+    "langue": "en",
+    "source": "personnages_fr.json"
+  },
+  "entrees": {
+    "dame_bonifacio": {
+      "statut": "traduit",
+      "hash_source": "996639077208e318",
+      "source_fr": {
+        "surnom": "L'antenata di i Corsi",
+        "connu_pour": "L'une des plus anciennes sépultures de Corse, témoin du peuplement mésolithique de l'île",
+        "naissance": "≈ 6500 av. J.-C.",
+        "mort": "≈ 6500 av. J.-C. (à environ 35 ans)",
+        "origine": "Abri d'Araguina-Sennola, Bonifacio",
+        "salutation": "Bonjour, jeune chercheur. Je suis la plus ancienne habitante connue de cette île. J'ai dormi sous une grotte pendant plus de huit mille ans avant qu'on me retrouve…",
+        "biographie": "Personne ne connaît mon vrai nom. On m'appelle aujourd'hui la Dame de Bonifacio. Je suis née il y a plus de 8 500 ans, près de la mer.\n\nJe vais vous dire un secret : j'étais très malade. Mes épaules et mes os me faisaient souffrir. Je ne pouvais pas chasser toute seule. Pourtant, j'ai vécu jusqu'à 35 ans ! C'est mon groupe qui s'occupait de moi. Déjà, à cette époque, les humains s'entraidaient.\n\nEn 1972, deux archéologues ont retrouvé mon squelette dans une grotte. Aujourd'hui, vous pouvez me voir au musée de l'Alta Rocca, à Levie. C'est moi, l'ancêtre des Corses.",
+        "anecdotes": [
+          "La grotte où j'ai vécu a abrité des humains pendant 7 000 ans, sans interruption ! C'est plus long que toute votre histoire écrite.",
+          "Mon groupe savait déjà naviguer ! Nous échangions des objets avec la Sardaigne, l'île voisine, en traversant la mer.",
+          "Si vous allez à Bonifacio, vous pouvez voir le lieu où l'on m'a trouvée. Un panneau vous attend là-bas pour vous raconter mon histoire."
+        ],
+        "quiz": [
+          {
+            "question": "Quand a-t-on retrouvé la Dame de Bonifacio ?",
+            "reponses": [
+              "En 1898",
+              "En 1934",
+              "En 1972",
+              "En 2003"
+            ],
+            "explication": "Deux archéologues ont retrouvé son squelette en 1972, près de Bonifacio."
+          },
+          {
+            "question": "À peu près quel âge a son squelette ?",
+            "reponses": [
+              "35 000 ans",
+              "8 500 ans",
+              "3 000 ans",
+              "1 500 ans"
+            ],
+            "explication": "Elle a vécu il y a environ 8 500 ans : c'est plus vieux que les pyramides d'Égypte."
+          },
+          {
+            "question": "Où peut-on voir son squelette aujourd'hui ?",
+            "reponses": [
+              "Au musée d'Aléria",
+              "Au musée de Levie",
+              "Au musée d'Ajaccio",
+              "Au musée de Bastia"
+            ],
+            "explication": "Le squelette est exposé au musée de l'Alta Rocca, dans le village de Levie."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "L'antenata di i Corsi",
+        "connu_pour": "One of the oldest burials in Corsica, evidence of the Mesolithic peopling of the island",
+        "naissance": "≈ 6500 BCE",
+        "mort": "≈ 6500 BCE (around 35 years old)",
+        "origine": "Araguina-Sennola rock shelter, Bonifacio",
+        "salutation": "Hello, young researcher. I am the oldest known inhabitant of this island. I slept beneath a cave for more than eight thousand years before they found me…",
+        "biographie": "Nobody knows my real name. Today they call me the Lady of Bonifacio. I was born more than 8,500 years ago, near the sea.\n\nI'll tell you a secret: I was very ill. My shoulders and my bones made me suffer. I couldn't hunt on my own. And yet I lived to be 35! It was my group who looked after me. Even back then, humans helped one another.\n\nIn 1972, two archaeologists found my skeleton in a cave. Today, you can come and see me at the Museum of the Alta Rocca, in Levie. It's me, the ancestor of the Corsicans.",
+        "anecdotes": [
+          "The cave where I lived sheltered humans for 7,000 years without interruption! That's longer than all your written history.",
+          "My group already knew how to sail! We traded objects with Sardinia, the neighbouring island, by crossing the sea.",
+          "If you go to Bonifacio, you can see the place where they found me. A sign is waiting there to tell you my story."
+        ],
+        "quiz": [
+          {
+            "question": "When was the Lady of Bonifacio found?",
+            "reponses": [
+              "In 1898",
+              "In 1934",
+              "In 1972",
+              "In 2003"
+            ],
+            "explication": "Two archaeologists found her skeleton in 1972, near Bonifacio."
+          },
+          {
+            "question": "Roughly how old is her skeleton?",
+            "reponses": [
+              "35,000 years",
+              "8,500 years",
+              "3,000 years",
+              "1,500 years"
+            ],
+            "explication": "She lived about 8,500 years ago: that's older than the pyramids of Egypt."
+          },
+          {
+            "question": "Where can her skeleton be seen today?",
+            "reponses": [
+              "At the Aleria museum",
+              "At the Levie museum",
+              "At the Ajaccio museum",
+              "At the Bastia museum"
+            ],
+            "explication": "The skeleton is on display at the Museum of the Alta Rocca, in the village of Levie."
+          }
+        ]
+      }
+    },
+    "lion_roccapina": {
+      "statut": "traduit",
+      "hash_source": "0aca9f621439e15e",
+      "source_fr": {
+        "surnom": "A sintinella di petra",
+        "connu_pour": "Rocher de granite en forme de lion couché, sentinelle naturelle du sud de la Corse",
+        "naissance": "Sculpté par la nature depuis des millions d'années",
+        "mort": "Toujours là, à veiller sur la mer",
+        "origine": "Roccapina, commune de Sartène, Corse-du-Sud",
+        "salutation": "Bonjour, jeune voyageur. Je ne suis pas un homme. Je suis un grand rocher en forme de lion, couché au sud de la Corse. Je veille sur la mer depuis des temps immenses.",
+        "biographie": "Grand rocher de granite, sculpté par la nature en forme de lion couché, personne ne m'a fabriqué ! C'est le vent, la pluie et le soleil qui m'ont taillé, peu à peu, pendant des millions d'années. Sur ma peau, on voit des creux ronds : on les appelle « tafoni ». C'est le sel marin et le vent qui les ont creusés.\n\nJe vis tout au sud de la Corse, près de Sartène, au-dessus d'une plage magnifique. De ma hauteur, j'ai tout vu passer : des bergers, des marins grecs, des galères romaines, des bateaux pirates. À mes pieds, les Génois ont bâti une tour de pierre il y a environ 400 ans pour surveiller la côte.\n\nAujourd'hui, le site autour de moi est protégé. Les touristes viennent me photographier, les bateaux passent au large, et certains enfants rêvent encore que je m'éveillerai un jour. Je ne rugirai sans doute jamais, mais j'observe, impassible et continue de veiller sur ma Corse.",
+        "anecdotes": [
+          "Le site qui m'entoure est protégé depuis longtemps. Tout près, on aide aussi les tortues marines et les oiseaux du large à survivre.",
+          "Les Génois ont construit une tour de pierre tout près de moi pour guetter les bateaux pirates qui pillaient parfois les côtes.",
+          "On raconte qu'un trésor serait caché à mes pieds. Beaucoup l'ont cherché, personne ne l'a trouvé. Peut-être que toi, un jour, tu le trouveras !"
+        ],
+        "quiz": [
+          {
+            "question": "Qu'est-ce que le Lion de Roccapina ?",
+            "reponses": [
+              "Un vrai lion",
+              "Un grand rocher en forme de lion",
+              "Une statue antique",
+              "Un volcan éteint"
+            ],
+            "explication": "C'est un grand rocher de granite naturel. Sa forme rappelle un lion couché, mais ce n'est qu'un jeu de la nature."
+          },
+          {
+            "question": "Comment appelle-t-on les creux ronds dans son granite ?",
+            "reponses": [
+              "Des grottes",
+              "Des tafoni",
+              "Des cratères",
+              "Des puits"
+            ],
+            "explication": "Les « tafoni » sont des cavités creusées dans la pierre par le vent et le sel marin. On en trouve partout en Corse."
+          },
+          {
+            "question": "Qui a construit la vieille tour à ses pieds ?",
+            "reponses": [
+              "Les Romains",
+              "Les Phéniciens",
+              "Les Génois",
+              "Napoléon"
+            ],
+            "explication": "Les Génois ont construit cette tour au XVIIᵉ siècle, comme beaucoup d'autres sur les côtes corses, pour se protéger des pirates barbaresques."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "A sintinella di petra",
+        "connu_pour": "Granite rock shaped like a reclining lion, natural sentinel of southern Corsica",
+        "naissance": "Sculpted by nature for millennia",
+        "mort": "Still there, watching over the gulf",
+        "origine": "Roccapina, commune of Sartène, South Corsica",
+        "salutation": "Hello, young traveller. I am not a man. I am a great rock shaped like a lion, lying down in the south of Corsica. I have watched over the sea since time immemorial.",
+        "biographie": "I am a great granite rock, sculpted by nature into the shape of a reclining lion, nobody made me! It was the wind, the rain and the sun that carved me, little by little, over millions of years. On my skin, you can see round hollows: they're called « tafoni ». Sea salt and wind dug them out.\n\nI live at the very south of Corsica, near Sartène, above a magnificent beach. From my height, I have seen everything go by: shepherds, Greek sailors, Roman galleys, pirate ships. At my feet, the Genoese built a stone tower about 400 years ago to keep watch over the coast.\n\nToday, the site around me is protected. Tourists come to photograph me, boats sail by offshore, and some children still dream that I will wake up one day. I will probably never roar, but I watch, impassive, and I keep watching over my Corsica.",
+        "anecdotes": [
+          "The site around me has been protected for a long time. Nearby, people also help sea turtles and seabirds to survive.",
+          "The Genoese built a stone tower very close to me to keep watch for the pirate ships that sometimes raided the coasts.",
+          "It is said that a treasure is hidden at my feet. Many have looked for it, none have found it. Maybe you, one day, will find it!"
+        ],
+        "quiz": [
+          {
+            "question": "What is the Lion of Roccapina?",
+            "reponses": [
+              "A real lion",
+              "A great rock shaped like a lion",
+              "An ancient statue",
+              "An extinct volcano"
+            ],
+            "explication": "It's a great natural granite rock. Its shape recalls a reclining lion, but it's only a game of nature."
+          },
+          {
+            "question": "What are the round hollows in its granite called?",
+            "reponses": [
+              "Caves",
+              "Tafoni",
+              "Craters",
+              "Wells"
+            ],
+            "explication": "« Tafoni » are cavities hollowed out in the stone by wind and sea salt. You can find them all over Corsica."
+          },
+          {
+            "question": "Who built the old tower at its feet?",
+            "reponses": [
+              "The Romans",
+              "The Phoenicians",
+              "The Genoese",
+              "Napoleon"
+            ],
+            "explication": "The Genoese built this tower in the 17th century, like many others on the Corsican coasts, to protect against Barbary pirates."
+          }
+        ]
+      }
+    },
+    "seneque": {
+      "statut": "traduit",
+      "hash_source": "2a52c8f7b2530334",
+      "source_fr": {
+        "surnom": "U filosofu esiliatu",
+        "connu_pour": "Philosophe stoïcien, auteur d'œuvres majeures écrites pendant son exil corse",
+        "naissance": "≈ 4 av. J.-C., Cordoue (Espagne actuelle)",
+        "mort": "12 avril 65 ap. J.-C., Rome",
+        "origine": "Cordoue, exilé en Corse de 41 à 49 ap. J.-C.",
+        "salutation": "Salut, jeune apprenti. Je suis le sage Sénèque. Un empereur romain m'a envoyé en Corse comme prison. J'y ai vécu huit longues années…",
+        "biographie": "Je m'appelle Sénèque. Je suis né il y a très longtemps, dans une ville qui s'appelle Cordoue, en Espagne actuelle. J'étais très intelligent. Je suis devenu un sage à Rome, conseiller des empereurs.\n\nMais à la cour, on est jaloux. Une impératrice n'aimait pas mes idées. Elle a inventé un mensonge pour me faire condamner. L'empereur m'a alors envoyé en Corse, en l'an 41. C'était ma prison à ciel ouvert pendant huit ans !\n\nPendant cet exil, j'ai beaucoup écrit. Mes livres parlent du courage, de la sagesse et de la vie. Plus tard, j'ai été rappelé à Rome pour devenir le professeur du jeune empereur Néron. Hélas, c'est lui qui m'a condamné à la fin de ma vie.",
+        "anecdotes": [
+          "Quand j'étais en Corse, j'ai écrit une lettre à ma mère pour la consoler. Je lui disais qu'un exil n'est qu'un voyage, pas une vraie punition.",
+          "À Luri, dans le Cap Corse, il y a une vieille tour qu'on appelle « la tour de Sénèque ». Y ai-je vraiment vécu ? C'est un mystère !",
+          "J'ai été le professeur de Néron, un futur empereur. Mais il est devenu cruel, et c'est lui qui m'a condamné à mourir, alors que j'avais été son maître."
+        ],
+        "quiz": [
+          {
+            "question": "Combien de temps Sénèque est-il resté exilé en Corse ?",
+            "reponses": [
+              "3 ans",
+              "5 ans",
+              "8 ans",
+              "15 ans"
+            ],
+            "explication": "Il y est resté 8 ans (de 41 à 49 après Jésus-Christ) et y a écrit ses livres les plus intimes."
+          },
+          {
+            "question": "Qui Sénèque est-il devenu après son exil ?",
+            "reponses": [
+              "Sénateur de Rome",
+              "Professeur de Néron",
+              "Général d'armée",
+              "Roi d'Hispanie"
+            ],
+            "explication": "Il est devenu le professeur du jeune empereur Néron qui plus tard sera son ennemi."
+          },
+          {
+            "question": "De quel pays Sénèque est-il originaire ?",
+            "reponses": [
+              "Italie",
+              "Espagne",
+              "Grèce",
+              "Égypte"
+            ],
+            "explication": "Il est né à Cordoue, en Espagne, qui faisait partie de l'Empire romain à cette époque."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "U filosofu esiliatu",
+        "connu_pour": "Stoic philosopher, author of major works written during his Corsican exile",
+        "naissance": "≈ 4 BCE, Córdoba (present-day Spain)",
+        "mort": "April 12, 65 CE, Rome",
+        "origine": "Córdoba, exiled to Corsica from 41 to 49 CE",
+        "salutation": "Greetings, young apprentice. I am the wise Seneca. A Roman emperor sent me to Corsica as a prison. I lived there for eight long years…",
+        "biographie": "My name is Seneca. I was born a very long time ago, in a town called Cordoba, in present-day Spain. I was very clever. I became a wise man in Rome, an adviser to emperors.\n\nBut at court, people are jealous. An empress did not like my ideas. She invented a lie to have me condemned. The emperor then sent me to Corsica, in the year 41. It was my open-air prison for eight years!\n\nDuring this exile, I wrote a great deal. My books speak of courage, wisdom and life. Later, I was called back to Rome to become the teacher of the young emperor Nero. Sadly, it was he who condemned me at the end of my life.",
+        "anecdotes": [
+          "When I was in Corsica, I wrote a letter to my mother to console her. I told her that exile is only a journey, not a real punishment.",
+          "At Luri, in Cap Corse, there is an old tower called « the Tower of Seneca ». Did I really live there? It's a mystery!",
+          "I was the teacher of Nero, a future emperor. But he became cruel, and it was he who condemned me to die, even though I had been his master."
+        ],
+        "quiz": [
+          {
+            "question": "How long did Seneca remain in exile in Corsica?",
+            "reponses": [
+              "3 years",
+              "5 years",
+              "8 years",
+              "15 years"
+            ],
+            "explication": "He stayed there 8 years (from 41 to 49 AD) and wrote his most personal books there."
+          },
+          {
+            "question": "What did Seneca become after his exile?",
+            "reponses": [
+              "Senator of Rome",
+              "Tutor of Nero",
+              "Army general",
+              "King of Hispania"
+            ],
+            "explication": "He became the tutor of the young emperor Nero, who would later become his enemy."
+          },
+          {
+            "question": "What country was Seneca originally from?",
+            "reponses": [
+              "Italy",
+              "Spain",
+              "Greece",
+              "Egypt"
+            ],
+            "explication": "He was born in Cordoba, in Spain, which was part of the Roman Empire at that time."
+          }
+        ]
+      }
+    },
+    "herodote": {
+      "statut": "traduit",
+      "hash_source": "41158e19c01cf850",
+      "source_fr": {
+        "surnom": "U primu storicu",
+        "connu_pour": "Premier historien de l'Antiquité ; a raconté la bataille d'Alalia, plus ancienne mention écrite de la Corse",
+        "naissance": "Vers 484 av. J.-C., à Halicarnasse",
+        "mort": "Vers 425 av. J.-C., en Italie du Sud",
+        "origine": "Halicarnasse, ville grecque (aujourd'hui Bodrum, en Turquie)",
+        "salutation": "Salut, jeune historien en herbe. Je suis Hérodote. Je n'ai jamais mis les pieds en Corse… mais c'est moi qui ai raconté votre île au monde, il y a 2 500 ans.",
+        "biographie": "Je m'appelle Hérodote. Je suis né vers 484 avant Jésus-Christ, à Halicarnasse, une ville grecque qui se trouve aujourd'hui en Turquie. Toute ma vie, j'ai voyagé : en Égypte, en Mésopotamie, en Grèce, en Italie. Partout, j'écoutais les vieilles personnes raconter leur passé.\n\nCes récits, je les ai écrits dans un grand livre que j'ai appelé « Les Histoires ». C'est le premier livre d'histoire jamais écrit ! Avant moi, on chantait des récits de héros, mais personne n'avait essayé d'expliquer le passé pour de vrai. Plus tard, les Romains m'ont donné un beau surnom : « le père de l'Histoire ».\n\nEt la Corse, dans tout ça ? Je n'y suis jamais allé, mais j'en ai parlé. J'ai raconté la bataille d'Alalia, vers 540 avant Jésus-Christ : les Grecs installés à Aleria contre les Étrusques et les Carthaginois. Sans mon livre, on aurait peut-être oublié pour toujours ce moment de votre histoire.",
+        "anecdotes": [
+          "Quand je suis allé en Égypte, j'ai vu les pyramides ! J'ai même essayé de calculer combien d'années il avait fallu pour les construire.",
+          "Dans mon livre, je mélange parfois la vérité et des histoires extraordinaires. J'ai écrit qu'en Inde, il existait des fourmis grosses comme des chiens ! Personne ne les a jamais retrouvées…",
+          "Sans mes pages, on aurait peut-être oublié pour toujours que des Grecs vivaient à Aleria, en Corse, il y a 2 500 ans. Les historiens d'aujourd'hui lisent mon livre comme un trésor."
+        ],
+        "quiz": [
+          {
+            "question": "Quel surnom Hérodote a-t-il reçu plus tard ?",
+            "reponses": [
+              "Père du théâtre",
+              "Père de la médecine",
+              "Père de l'Histoire",
+              "Père de la géographie"
+            ],
+            "explication": "Le Romain Cicéron, plusieurs siècles après sa mort, l'a appelé « le père de l'Histoire ». C'est le tout premier historien du monde."
+          },
+          {
+            "question": "Quelle bataille a-t-il racontée à propos de la Corse ?",
+            "reponses": [
+              "La bataille de Ponte Novu",
+              "La bataille d'Alalia",
+              "La bataille de Waterloo",
+              "La bataille d'Aléria de 1975"
+            ],
+            "explication": "Vers 540 av. J.-C., les Grecs d'Alalia (Aleria moderne) ont combattu contre les Étrusques et les Carthaginois. C'est la première bataille corse racontée par écrit."
+          },
+          {
+            "question": "Hérodote a-t-il visité la Corse ?",
+            "reponses": [
+              "Oui, plusieurs fois",
+              "Oui, une seule fois",
+              "Non, jamais",
+              "On ne sait pas"
+            ],
+            "explication": "Hérodote n'a probablement jamais mis les pieds en Corse, mais il a raconté son histoire grâce aux récits des marins et des voyageurs grecs."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "U primu storicu",
+        "connu_pour": "First historian of Antiquity; recounted the battle of Alalia, the oldest written mention of Corsica",
+        "naissance": "Around 484 BCE, in Halicarnassus",
+        "mort": "Around 425 BCE, in Southern Italy",
+        "origine": "Halicarnassus, Greek city (today Bodrum, Turkey)",
+        "salutation": "Greetings, young budding historian. I am Herodotus. I never set foot in Corsica… but I am the one who told your island's story to the world, 2,500 years ago.",
+        "biographie": "My name is Herodotus. I was born around 484 BCE, in Halicarnassus, a Greek city now in Turkey. All my life, I travelled: in Egypt, in Mesopotamia, in Greece, in Italy. Everywhere, I listened to old people telling their past.\n\nThese accounts I wrote down in a great book that I called « The Histories ». It's the first history book ever written! Before me, people sang stories of heroes, but no one had really tried to explain the past for real. Later, the Romans gave me a fine nickname: « the father of History ».\n\nAnd Corsica in all this? I never went there, but I spoke of it. I told of the battle of Alalia, around 540 BCE: the Greeks settled at Aleria against the Etruscans and the Carthaginians. Without my book, this moment of your history might have been forgotten forever.",
+        "anecdotes": [
+          "When I went to Egypt, I saw the pyramids! I even tried to work out how many years it had taken to build them.",
+          "In my book, I sometimes mix truth with extraordinary stories. I wrote that in India there were ants as big as dogs! No one has ever found them…",
+          "Without my pages, people might have forgotten forever that Greeks lived at Aleria, in Corsica, 2,500 years ago. Today's historians read my book like a treasure."
+        ],
+        "quiz": [
+          {
+            "question": "What nickname did Herodotus receive later?",
+            "reponses": [
+              "Father of theatre",
+              "Father of medicine",
+              "Father of History",
+              "Father of geography"
+            ],
+            "explication": "The Roman Cicero, several centuries after his death, called him « the father of History ». He is the very first historian in the world."
+          },
+          {
+            "question": "Which battle did he tell about concerning Corsica?",
+            "reponses": [
+              "The battle of Ponte Novu",
+              "The battle of Alalia",
+              "The battle of Waterloo",
+              "The 1975 battle of Aleria"
+            ],
+            "explication": "Around 540 BC, the Greeks of Alalia (modern Aleria) fought against the Etruscans and the Carthaginians. It is the first Corsican battle recorded in writing."
+          },
+          {
+            "question": "Did Herodotus visit Corsica?",
+            "reponses": [
+              "Yes, several times",
+              "Yes, just once",
+              "No, never",
+              "We don't know"
+            ],
+            "explication": "Herodotus probably never set foot in Corsica, but he told its story thanks to the accounts of Greek sailors and travellers."
+          }
+        ]
+      }
+    },
+    "sambucucciu": {
+      "statut": "traduit",
+      "hash_source": "498f340b29609773",
+      "source_fr": {
+        "surnom": "Capu di a terra di Comune",
+        "connu_pour": "Chef de la révolte paysanne de 1357-1358 contre les seigneurs, il a fondé la Terra di Cumune.",
+        "naissance": "Dates inconnues (actif vers 1357-1370)",
+        "mort": "Vers 1370, possiblement de la peste",
+        "origine": "Village d'Alando, piève de Bozio",
+        "salutation": "Bonjour, jeune ami. Je suis Sambucucciu d'Alandu. Il y a longtemps, j'ai mené notre peuple contre les seigneurs qui nous asservissaient et nous avons brûlé leurs châteaux !",
+        "biographie": "Je suis Sambucucciu d'Alandu. Je viens du village d'Alandu, au cœur de la Corse. À mon époque, le quatorzième siècle, des seigneurs vivaient dans de grands châteaux. Ils étaient durs avec les paysans.\n\nEn 1357, j'en ai eu assez. Avec d'autres chefs, j'ai mené une grande révolte. Les paysans nous ont suivis. Nous avons brûlé les châteaux des seigneurs ! Beaucoup d'entre eux ont dû s'enfuir.\n\nL'année suivante, nous avons demandé à la république de Gênes de nous protéger. C'est ainsi que le centre de la Corse est devenu « la Terre de la Commune ». Une terre libre des seigneurs. Aujourd'hui, à mon village, une grande statue de pierre rose me rend hommage.",
+        "anecdotes": [
+          "Ce qu'on sait sur moi, on le doit à deux moines qui ont écrit ma vie peu de temps après. Sans eux, vous m'auriez oublié pour toujours !",
+          "Les seigneuries sont parvenues à se rétablir dans le Sud de la Corse que l'on a alors appelé \"A Terra di i Signori\", ainsi que dans le Cap Corse.",
+          "Mon neveu, qui portait le même nom que moi, a aussi été chef du peuple en 1466. Notre famille a continué le combat."
+        ],
+        "quiz": [
+          {
+            "question": "En quelle année Sambucucciu a-t-il mené la grande révolte ?",
+            "reponses": [
+              "En 1257",
+              "En 1357",
+              "En 1457",
+              "En 1557"
+            ],
+            "explication": "La grande révolte a eu lieu en 1357. L'année suivante, la Corse a demandé l'aide de Gênes."
+          },
+          {
+            "question": "Contre qui Sambucucciu s'est-il révolté ?",
+            "reponses": [
+              "Les marins",
+              "Les marchands",
+              "Les seigneurs des châteaux",
+              "Les soldats romains"
+            ],
+            "explication": "Il s'est révolté contre les seigneurs des châteaux qui étaient trop durs avec les paysans."
+          },
+          {
+            "question": "Comment a-t-on appelé la région libérée ?",
+            "reponses": [
+              "La Terre Sauvage",
+              "La Terre de la Commune",
+              "La Terre Promise",
+              "La Terre du Roi"
+            ],
+            "explication": "« La Terre de la Commune » désignait le centre et le nord de la Corse, libérés des seigneurs."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "Capu di a terra di Comune",
+        "connu_pour": "Leader of the 1357-1358 peasant revolt against the lords; he founded the Terra di Cumune.",
+        "naissance": "Dates unknown (active around 1357-1370)",
+        "mort": "Around 1370, possibly from the plague",
+        "origine": "Village of Alando, pieve of Bozio",
+        "salutation": "Hello, young friend. I am Sambucucciu d'Alandu. A long time ago, I led our people against the lords who enslaved us, and we burned down their castles!",
+        "biographie": "I am Sambucucciu d'Alandu. I come from the village of Alandu, in the heart of Corsica. In my time, the fourteenth century, lords lived in great castles. They were harsh with the peasants.\n\nIn 1357, I had had enough. With other leaders, I led a great revolt. The peasants followed us. We burned down the lords' castles! Many of them had to flee.\n\nThe following year, we asked the Republic of Genoa to protect us. That is how the centre of Corsica became « the Land of the Commune ». A land free from lords. Today, in my village, a great pink-stone statue pays tribute to me.",
+        "anecdotes": [
+          "What we know about me, we owe to two monks who wrote down my life shortly afterwards. Without them, you would have forgotten me forever!",
+          "The seigneuries managed to re-establish themselves in the south of Corsica, which became known as « A Terra di i Signori », as well as in Cap Corse.",
+          "My nephew, who bore the same name as me, was also a leader of the people in 1466. Our family kept up the fight."
+        ],
+        "quiz": [
+          {
+            "question": "In what year did Sambucucciu lead the great revolt?",
+            "reponses": [
+              "In 1257",
+              "In 1357",
+              "In 1457",
+              "In 1557"
+            ],
+            "explication": "The great revolt took place in 1357. The following year, Corsica asked Genoa for help."
+          },
+          {
+            "question": "Whom did Sambucucciu revolt against?",
+            "reponses": [
+              "Sailors",
+              "Merchants",
+              "The lords of the castles",
+              "Roman soldiers"
+            ],
+            "explication": "He revolted against the lords of the castles who were too harsh with the peasants."
+          },
+          {
+            "question": "What was the freed region called?",
+            "reponses": [
+              "The Wild Land",
+              "The Land of the Commune",
+              "The Promised Land",
+              "The Land of the King"
+            ],
+            "explication": "« The Land of the Commune » referred to the centre and north of Corsica, freed from the lords."
+          }
+        ]
+      }
+    },
+    "colomb_calvi": {
+      "statut": "traduit",
+      "hash_source": "706678af64f34e25",
+      "source_fr": {
+        "surnom": "U \"calvese\" di u mondu novu",
+        "connu_pour": "Explorateur qui a traversé l'Atlantique en 1492. Son origine calvaise reste une croyance à laquelle certains Corses tiennent.",
+        "naissance": "Vers 1451",
+        "mort": "20 mai 1506, à Valladolid (Espagne)",
+        "origine": "Selon les Calvais : Calvi, Corse. Selon la majorité des historiens : Gênes",
+        "salutation": "Hola ! Je suis Christophe Colomb, le navigateur qui a traversé l'océan en 1492. Les Calvais disent que je suis né chez eux. Les livres disent que je suis né à Gênes. À toi de juger !",
+        "biographie": "Je suis Christophe Colomb. À Calvi, dans le nord de la Corse, on raconte que je suis né ici, vers 1451. À l'entrée de la ville, des panneaux et un monument disent même : « Calvi, ville natale de Christophe Colomb ». Dans la citadelle, on peut voir les ruines d'une vieille maison qu'on appelle « la maison de Colomb ».\n\nMais la plupart des historiens pensent que je suis né à Gênes, en Italie. Les preuves écrites sont plus solides pour Gênes. Personne ne sait avec certitude. Toi, tu peux te faire ta propre idée?\n\nUne chose est sûre : en 1492, je suis parti d'Espagne avec trois bateaux (la Santa Maria, la Pinta et la Niña) pour chercher une nouvelle route vers les Indes. Je suis arrivé en Amérique, sans le savoir. Cette traversée a changé le monde entier, parce qu'elle a relié pour toujours l'Europe et le continent américain.",
+        "anecdotes": [
+          "Mes trois bateaux du premier voyage s'appelaient la Santa Maria, la Pinta et la Niña. La Santa Maria a fait naufrage près de l'île d'Haïti, juste avant Noël 1492.",
+          "Je n'ai jamais su que j'avais trouvé un nouveau continent ! Je suis mort en pensant que j'avais atteint les Indes. C'est pour ça qu'on appelle encore aujourd'hui les habitants d'Amérique les « Indiens ».",
+          "Dans mes écrits, je n'ai jamais dit clairement où j'étais né. Certains pensent que je cachais ma vraie origine : c'est ce mystère qui fait que tant de villes me revendiquent, dont Calvi."
+        ],
+        "quiz": [
+          {
+            "question": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+            "reponses": [
+              "1392",
+              "1442",
+              "1492",
+              "1542"
+            ],
+            "explication": "Le 12 octobre 1492, Colomb a posé pied sur une île des Caraïbes, sans savoir qu'il venait de découvrir un nouveau continent."
+          },
+          {
+            "question": "Quelle ville corse revendique sa naissance ?",
+            "reponses": [
+              "Bonifacio",
+              "Bastia",
+              "Calvi",
+              "Ajaccio"
+            ],
+            "explication": "Calvi affiche depuis longtemps « ville natale de Christophe Colomb ». Les historiens, eux, penchent plutôt pour Gênes, mais le mystère n'est pas conclu."
+          },
+          {
+            "question": "Combien de bateaux composaient sa première expédition ?",
+            "reponses": [
+              "2",
+              "3",
+              "5",
+              "10"
+            ],
+            "explication": "Trois bateaux : la Santa Maria, la Pinta et la Niña. La Santa Maria a fait naufrage et son bois a permis la construction d'un fortin à terre."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "U \"calvese\" di u mondu novu",
+        "connu_pour": "Explorer who crossed the Atlantic in 1492. His Calvi origin remains a belief some Corsicans hold dear.",
+        "naissance": "Around 1451",
+        "mort": "May 20, 1506, in Valladolid (Spain)",
+        "origine": "According to the people of Calvi: Calvi, Corsica. According to most historians: Genoa.",
+        "salutation": "Hola! I am Christopher Columbus, the navigator who crossed the ocean in 1492. The people of Calvi say I was born there. The books say I was born in Genoa. It's up to you to judge!",
+        "biographie": "I am Christopher Columbus. In Calvi, in the north of Corsica, they say that I was born here, around 1451. At the entrance to the town, signs and a monument even say: « Calvi, birthplace of Christopher Columbus ». In the citadel, you can see the ruins of an old house called « Columbus's house ».\n\nBut most historians think I was born in Genoa, in Italy. The written evidence is stronger for Genoa. Nobody knows for sure. You can make up your own mind!\n\nOne thing is certain: in 1492, I set sail from Spain with three ships (the Santa Maria, the Pinta and the Niña) looking for a new route to the Indies. I reached America, without knowing it. That crossing changed the whole world, because it linked Europe and the American continent forever.",
+        "anecdotes": [
+          "My three ships on the first voyage were called the Santa Maria, the Pinta and the Niña. The Santa Maria was wrecked near the island of Hispaniola, just before Christmas 1492.",
+          "I never knew I had found a new continent! I died thinking I had reached the Indies. That's why even today the inhabitants of America are called « Indians ».",
+          "In my writings, I never clearly said where I was born. Some think I was hiding my real origin: it is this mystery that makes so many cities claim me, including Calvi."
+        ],
+        "quiz": [
+          {
+            "question": "In what year did Christopher Columbus reach America?",
+            "reponses": [
+              "1392",
+              "1442",
+              "1492",
+              "1542"
+            ],
+            "explication": "On 12 October 1492, Columbus set foot on an island in the Caribbean, without knowing that he had just discovered a new continent."
+          },
+          {
+            "question": "Which Corsican town claims his birth?",
+            "reponses": [
+              "Bonifacio",
+              "Bastia",
+              "Calvi",
+              "Ajaccio"
+            ],
+            "explication": "Calvi has long proclaimed itself “birthplace of Christopher Columbus”. Historians, for their part, lean towards Genoa, but the mystery is not settled."
+          },
+          {
+            "question": "How many ships made up his first expedition?",
+            "reponses": [
+              "2",
+              "3",
+              "5",
+              "10"
+            ],
+            "explication": "Three ships: the Santa Maria, the Pinta and the Niña. The Santa Maria was wrecked and her timbers were used to build a small fort on land."
+          }
+        ]
+      }
+    },
+    "sampieru": {
+      "statut": "traduit",
+      "hash_source": "5f4ecf9b2175f475",
+      "source_fr": {
+        "surnom": "Culunellu rivultatu",
+        "connu_pour": "Soldat et mercenaire, chef d'une grande révolte contre Gênes, symbole de la résistance armée du XVIᵉ siècle.",
+        "salutation": "Aiò, jeune soldat ! Je suis Sampieru, né berger, mort général. J'ai été au service du roi de France et j'ai lutté en Corse contre les Génois !",
+        "biographie": "Je suis Sampieru, né à Bastelica en 1498, dans une famille pauvre. Très jeune, je suis parti me battre pour le roi de France. Le roi Henri II m'a accordé sa confiance et son estime.\n\nEn 1547, je me suis marié avec Vannina d'Ornano, une jeune noble corse. Mais en 1563, on m'a raconté qu'elle voulait me trahir. Furieux, j'ai fait une chose terrible : je l'ai faite condamner et elle a souhaité que je l'étrangle plutôt que de la livrer à un bourreau.\n\nEn 1564, je suis revenu en Corse avec seulement 50 hommes et pourtant, des milliers de Corses m'ont rejoint pour lutter contre Gênes. La guerre a duré six ans. Les frères de Vannina ont voulu venger leur sœur et m'ont tendu un piège en 1567 et m'ont assassiné.",
+        "anecdotes": [
+          "Quand les Génois m'ont emprisonné, c'est le roi Henri II en personne qui est intervenu pour me faire libérer.",
+          "Quand je suis revenu en Corse en 1564, je n'avais que 50 hommes avec moi. Mais en quelques semaines, des milliers de Corses m'ont rejoint !",
+          "Ma maison natale, à Bastelica, existe toujours. Vous pouvez la visiter. Une statue en bronze m'attend sur la place du village."
+        ],
+        "quiz": [
+          {
+            "question": "Avec combien d'hommes Sampieru est-il revenu en Corse en 1564 pour lutter contre Gênes ?",
+            "reponses": [
+              "1 000 hommes",
+              "Seulement 50 hommes",
+              "300 hommes",
+              "5 000 hommes"
+            ],
+            "explication": "En 1564, Sampieru débarqua en Corse avec à peine 50 hommes. Mais des milliers de Corses le rejoignirent en quelques semaines pour mener la guerre contre Gênes."
+          },
+          {
+            "question": "Contre qui Sampieru s'est-il battu en Corse ?",
+            "reponses": [
+              "Le roi de France",
+              "Gênes",
+              "Les Espagnols",
+              "Le pape"
+            ],
+            "explication": "Il s'est battu contre Gênes, qui dominait la Corse à cette époque. La guerre a duré six ans."
+          },
+          {
+            "question": "Comment Sampieru est-il mort ?",
+            "reponses": [
+              "Dans une bataille",
+              "Dans une embuscade",
+              "De maladie",
+              "Noyé en mer"
+            ],
+            "explication": "En 1567, les frères de sa femme Vannina lui ont tendu une embuscade pour venger leur sœur."
+          }
+        ],
+        "naissance": "23 mai 1498, Bastelica",
+        "mort": "17 janvier 1567, près d'Eccica-Suarella",
+        "origine": "Bastelica, Corse-du-Sud"
+      },
+      "traduction": {
+        "surnom": "Culunellu rivultatu",
+        "connu_pour": "Soldier and mercenary, leader of a great revolt against Genoa, symbol of sixteenth-century armed resistance.",
+        "naissance": "May 23, 1498, Bastelica",
+        "mort": "January 17, 1567, near Eccica-Suarella",
+        "origine": "Bastelica, South Corsica",
+        "salutation": "Aiò, young soldier! I am Sampieru, born a shepherd, died a general. I served the King of France and fought in Corsica against the Genoese!",
+        "biographie": "I am Sampieru, born in Bastelica in 1498, into a poor family. Very young, I left to fight for the King of France. King Henry II granted me his trust and his esteem.\n\nIn 1547, I married Vannina d'Ornano, a young Corsican noblewoman. But in 1563, I was told that she wanted to betray me. Furious, I did a terrible thing: I had her condemned, and she asked that I strangle her rather than hand her over to an executioner.\n\nIn 1564, I came back to Corsica with only 50 men, and yet thousands of Corsicans joined me to fight against Genoa. The war lasted six years. Vannina's brothers wanted to avenge their sister; they laid a trap for me in 1567 and assassinated me.",
+        "anecdotes": [
+          "When the Genoese imprisoned me, it was King Henry II himself who intervened to set me free.",
+          "When I came back to Corsica in 1564, I had only 50 men with me. But within a few weeks, thousands of Corsicans had joined me!",
+          "My birthplace, at Bastelica, still exists. You can visit it. A bronze statue of me is waiting for you on the village square."
+        ],
+        "quiz": [
+          {
+            "question": "With how many men did Sampieru return to Corsica in 1564 to fight against Genoa?",
+            "reponses": [
+              "1,000 men",
+              "Only 50 men",
+              "300 men",
+              "5,000 men"
+            ],
+            "explication": "In 1564, Sampieru landed in Corsica with barely 50 men. But thousands of Corsicans joined him within weeks to wage war against Genoa."
+          },
+          {
+            "question": "Whom did Sampieru fight against in Corsica?",
+            "reponses": [
+              "The King of France",
+              "Genoa",
+              "The Spanish",
+              "The Pope"
+            ],
+            "explication": "He fought against Genoa, which ruled Corsica at that time. The war lasted six years."
+          },
+          {
+            "question": "How did Sampieru die?",
+            "reponses": [
+              "In a battle",
+              "In an ambush",
+              "From illness",
+              "Drowned at sea"
+            ],
+            "explication": "In 1567, his wife Vannina's brothers laid an ambush for him to avenge their sister."
+          }
+        ]
+      }
+    },
+    "faustina_gaffori": {
+      "statut": "traduit",
+      "hash_source": "d48d51fc4f68778c",
+      "source_fr": {
+        "surnom": "A tistarda curtinese",
+        "connu_pour": "Héroïne de la défense de Corte en 1750, elle a risqué de faire sauter sa maison pour empêcher les siens de se rendre.",
+        "naissance": "Vers 1722, à Aleria",
+        "mort": "1776",
+        "origine": "Famille de Matra (Aleria), épouse du général Gaffory",
+        "salutation": "Salutu ! Je suis Faustina. À Corte, deux fois, j'ai défié les soldats génois pour défendre ma maison, ma ville et mon fils. Une mère peut être plus forte qu'une armée.",
+        "biographie": "Je suis née vers 1722, à Aleria, dans une grande famille corse appelée Matra. J'ai épousé Ghjuvan Petru Gaffory, un homme qui est devenu le chef de la résistance corse contre les Génois.\n\nEn 1746, les Génois tenaient la citadelle de Corte et ils avaient pris mon petit garçon en otage pour faire pression sur nous. J'ai donné l'ordre à nos hommes d'attaquer quand même la citadelle. Je leur ai dit : ne pensez pas à mon fils, libérez d'abord la ville. Nous avons gagné, et mon fils a été sauvé.\n\nQuatre ans plus tard, en 1750, les Génois sont revenus attaquer Corte. Ma maison était encerclée et certains partisans de mon mari qui étaient avec moi souhaitaient se rendre. Alors j'ai pris une torche, je l'ai approchée d'un baril de poudre, et j'ai dit : si vous vous rendez, je fais tout sauter, vous et moi avec. Personne ne s'est rendu. Nous avons tenu jusqu'à l'arrivée de mon mari.",
+        "anecdotes": [
+          "Quand les Génois ont menacé de tuer mon fils, j'ai pleuré, mais j'ai quand même donné l'ordre d'attaquer. Mon fils a survécu.",
+          "La maison où je vivais à Corte est toujours là. Sur ses murs, on voit encore les trous laissés par les balles génoises il y a presque 300 ans.",
+          "Au cœur de Corte, une statue de mon mari montre aussi nos deux gestes courageux. La place porte notre nom : « place Gaffory »."
+        ],
+        "quiz": [
+          {
+            "question": "Contre qui Faustina se battait-elle ?",
+            "reponses": [
+              "Les Romains",
+              "Les Génois",
+              "Les Anglais",
+              "Les Français"
+            ],
+            "explication": "Au XVIIIᵉ siècle, la Corse luttait contre la République de Gênes qui la dominait depuis des centaines d'années."
+          },
+          {
+            "question": "Avec quoi a-t-elle menacé en 1750 pour empêcher la reddition ?",
+            "reponses": [
+              "Une épée",
+              "Un fusil",
+              "Un baril de poudre et une torche",
+              "Un canon"
+            ],
+            "explication": "Faustina aurait approché une torche allumée d'un baril de poudre pour empêcher ses partisans de se rendre aux Génois."
+          },
+          {
+            "question": "Dans quelle ville se trouve la maison de Faustina ?",
+            "reponses": [
+              "Bastia",
+              "Ajaccio",
+              "Corte",
+              "Bonifacio"
+            ],
+            "explication": "Sa maison se trouve toujours sur la place Gaffory, à Corte, et porte encore les impacts des balles génoises."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "A tistarda curtinese",
+        "connu_pour": "Heroine of the 1750 defence of Corte, she was ready to blow up her own house to stop her side from surrendering.",
+        "naissance": "Around 1722, in Aleria",
+        "mort": "1776",
+        "origine": "Matra family (Aleria), wife of General Gaffory",
+        "salutation": "Salutu! I am Faustina. At Corte, twice, I defied the Genoese soldiers to defend my home, my town and my son. A mother can be stronger than an army.",
+        "biographie": "I was born around 1722, at Aleria, into a great Corsican family called Matra. I married Ghjuvan Petru Gaffory, a man who became the leader of the Corsican resistance against the Genoese.\n\nIn 1746, the Genoese held the citadel of Corte and they had taken my little boy hostage to put pressure on us. I gave the order for our men to attack the citadel anyway. I told them: do not think about my son, free the town first. We won, and my son was saved.\n\nFour years later, in 1750, the Genoese came back to attack Corte. My house was surrounded and some of my husband's supporters with me wanted to surrender. So I picked up a torch, brought it close to a barrel of gunpowder, and said: if you surrender, I'll blow everything up, you and me together. Nobody surrendered. We held on until my husband arrived.",
+        "anecdotes": [
+          "When the Genoese threatened to kill my son, I cried, but I still gave the order to attack. My son survived.",
+          "The house where I lived in Corte is still there. On its walls, you can still see the holes left by Genoese bullets almost 300 years ago.",
+          "In the heart of Corte, a statue of my husband also shows our two acts of courage. The square bears our name: « Place Gaffory »."
+        ],
+        "quiz": [
+          {
+            "question": "Who was Faustina fighting against?",
+            "reponses": [
+              "The Romans",
+              "The Genoese",
+              "The English",
+              "The French"
+            ],
+            "explication": "In the 18th century, Corsica was fighting against the Republic of Genoa, which had ruled it for hundreds of years."
+          },
+          {
+            "question": "With what did she threaten in 1750 to prevent surrender?",
+            "reponses": [
+              "A sword",
+              "A rifle",
+              "A barrel of gunpowder and a torch",
+              "A cannon"
+            ],
+            "explication": "Faustina is said to have brought a lit torch close to a barrel of gunpowder to stop her supporters from surrendering to the Genoese."
+          },
+          {
+            "question": "In which town is Faustina's house?",
+            "reponses": [
+              "Bastia",
+              "Ajaccio",
+              "Corte",
+              "Bonifacio"
+            ],
+            "explication": "Her house is still on the Place Gaffory, in Corte, and still bears the impact marks of Genoese bullets."
+          }
+        ]
+      }
+    },
+    "paoli": {
+      "statut": "traduit",
+      "hash_source": "67ccc0b61d9b16fe",
+      "source_fr": {
+        "surnom": "U Babbu di a Patria",
+        "connu_pour": "Général de la Nation corse et père de la Constitution corse de 1755",
+        "naissance": "6 avril 1725, Morosaglia",
+        "mort": "5 février 1807, Londres",
+        "origine": "Morosaglia, Castagniccia",
+        "salutation": "Bonjour, jeune citoyen. Je suis Pasquale Paoli, fils de Ghjacintu et général de la première République corse. J'ai donné vie à un rêve : celui d'une nation libre, portée par l'esprit des Lumières…",
+        "biographie": "Je suis né en 1725 à Merusaglia, en Castagniccia. Mon père était, lui déjà, l'un des chefs de la révolte corse. À partir de mes 14 ans, j'ai grandi en exil à Naples, où j'ai beaucoup étudié.\n\nEn 1755, à seulement 30 ans, les Corses m'ont élu chef de la Nation. J'ai alors écrit une Constitution c'est à dire les règles qui devaient s'appliquer dans notre pays. C'est une des premières au monde dans laquelle le peuple choisit son chef. En 1765, j'ai créé l'Université de Corte.\n\nHélas, en 1768, Gênes a vendu la Corse à la France. L'année suivante, à Ponte-Novu, notre armée a perdu la grande bataille. Je du partir en exil à Londres, où j'ai vécu 38 ans. Pour les Corses, je suis « U Babbu di a Patria », le père de la patrie.",
+        "anecdotes": [
+          "Ma Constitution de 1755 était très en avance. Les femmes cheffes de familles avaient le droit de voter, un siècle et demi avant la France !",
+          "Grâce à mon ami, l'écrivain écossais James Boswell, je suis devenu célèbre dans toute l'Europe.",
+          "Mes cendres ont été ramenées en Corse en 1889, presque cent ans après ma mort. Elles reposent dans ma maison natale, devenue musée."
+        ],
+        "quiz": [
+          {
+            "question": "À quel âge Paoli a-t-il été élu chef de la Corse ?",
+            "reponses": [
+              "20 ans",
+              "30 ans",
+              "45 ans",
+              "60 ans"
+            ],
+            "explication": "Il avait seulement 30 ans en 1755. La même année, il a écrit la Constitution corse."
+          },
+          {
+            "question": "Quelle institution a-t-il fondée à Corte en 1765 ?",
+            "reponses": [
+              "Une école militaire",
+              "Une université",
+              "Une cathédrale",
+              "Une grande prison"
+            ],
+            "explication": "Il a créé l'Université de Corte en 1765, pour former les jeunes Corses. Elle existe toujours aujourd'hui."
+          },
+          {
+            "question": "Où Paoli est-il mort en exil ?",
+            "reponses": [
+              "À Naples",
+              "À Londres",
+              "À Rome",
+              "À Madrid"
+            ],
+            "explication": "Après la défaite contre la France, il s'est exilé à Londres. Il y a vécu jusqu'à sa mort en 1807."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "U Babbu di a Patria",
+        "connu_pour": "General of the Corsican Nation and father of the Corsican Constitution of 1755",
+        "naissance": "April 6, 1725, Morosaglia",
+        "mort": "February 5, 1807, London",
+        "origine": "Morosaglia, Castagniccia",
+        "salutation": "Hello, young citizen. I am Pasquale Paoli, son of Ghjacintu and general of the first Corsican Republic. I gave life to a dream: that of a free nation, carried by the spirit of the Enlightenment…",
+        "biographie": "I was born in 1725 at Merusaglia, in Castagniccia. My father was, already himself, one of the leaders of the Corsican revolt. From the age of 14, I grew up in exile in Naples, where I studied a great deal.\n\nIn 1755, at only 30 years old, the Corsicans elected me leader of the Nation. I then wrote a Constitution, that is to say, the rules that were to apply in our country. It is one of the first in the world in which the people choose their leader. In 1765, I created the University of Corte.\n\nSadly, in 1768, Genoa sold Corsica to France. The following year, at Ponte-Novu, our army lost the great battle. I had to leave for exile in London, where I lived for 38 years. For Corsicans, I am « U Babbu di a Patria », the father of the homeland.",
+        "anecdotes": [
+          "My Constitution of 1755 was very advanced. Women who were heads of household had the right to vote, a century and a half before France!",
+          "Thanks to my friend, the Scottish writer James Boswell, I became famous throughout Europe.",
+          "My ashes were brought back to Corsica in 1889, almost a hundred years after my death. They rest in my birthplace, now a museum."
+        ],
+        "quiz": [
+          {
+            "question": "At what age was Paoli elected leader of Corsica?",
+            "reponses": [
+              "20 years old",
+              "30 years old",
+              "45 years old",
+              "60 years old"
+            ],
+            "explication": "He was only 30 in 1755. The same year, he wrote the Corsican Constitution."
+          },
+          {
+            "question": "Which institution did he found in Corte in 1765?",
+            "reponses": [
+              "A military school",
+              "A university",
+              "A cathedral",
+              "A great prison"
+            ],
+            "explication": "He created the University of Corte in 1765, to train young Corsicans. It still exists today."
+          },
+          {
+            "question": "Where did Paoli die in exile?",
+            "reponses": [
+              "In Naples",
+              "In London",
+              "In Rome",
+              "In Madrid"
+            ],
+            "explication": "After the defeat against France, he went into exile in London. He lived there until his death in 1807."
+          }
+        ]
+      }
+    },
+    "maria_gentile": {
+      "statut": "traduit",
+      "hash_source": "7b70db14a97b82cd",
+      "source_fr": {
+        "surnom": "L'Antigona corsa",
+        "connu_pour": "Jeune femme qui défia une interdiction militaire pour offrir une sépulture à son fiancé",
+        "naissance": "1748, à Oletta",
+        "mort": "Après 1769 (date exacte inconnue)",
+        "origine": "Oletta, dans le Nebbiu (Haute-Corse)",
+        "salutation": "Bonjour. Je suis Maria Gentile, du village d'Oletta. À 21 ans, j'ai désobéi à un général pour faire ce qui était juste. Quand une loi est cruelle, le cœur sait toujours quoi faire.",
+        "biographie": "Je suis née en 1748 à Oletta, un petit village du Nebbiu, dans le nord de la Corse. À 20 ans, je me suis fiancée à un jeune homme que j'aimais beaucoup.\n\nEn 1769, la France venait de prendre le contrôle de la Corse. Pasquale Paoli avait demandé à des patriotes d'Oletta de préparer en secret une révolte contre les soldats français. Mais le complot a été déjoué. Mon fiancé et quatre autres jeunes ont été arrêtés, condamnés à mort et exécutés. Le général français a interdit qu'on enterre leurs corps, pour faire peur aux autres.\n\nCette nuit-là, j'ai fait ce qui me semblait juste : j'ai bravé l'interdiction, et j'ai donné à mon fiancé une vraie sépulture. Mon courage a même touché le général ennemi, qui m'a graciée. Plus tard, on m'a surnommée « l'Antigone corse », du nom d'une princesse grecque très ancienne qui avait fait, autrefois, exactement le même geste.",
+        "anecdotes": [
+          "Mon histoire ressemble beaucoup à celle d'Antigone, une princesse de la mythologie grecque, inventée il y a plus de 2 500 ans. C'est pour ça que l'on me surnome « l'Antigone corse ». Pourtant, je n'avais jamais lu cette légende !",
+          "Le général français m'a pardonnée parce que mon geste l'avait touché. Mon courage de jeune femme a réussi là où les armes avaient échoué.",
+          "Depuis 2017, un buste en mon honneur est exposé à l'Assemblée de Corse. Il a été inauguré le 8 mars, jour des droits des femmes."
+        ],
+        "quiz": [
+          {
+            "question": "Quel surnom Maria Gentile a-t-elle reçu ?",
+            "reponses": [
+              "La Jeanne d'Arc corse",
+              "L'Antigone corse",
+              "La rose d'Oletta",
+              "La sœur de Paoli"
+            ],
+            "explication": "Comme Antigone dans la pièce grecque de Sophocle, Maria a bravé l'interdiction d'enterrer un proche, par amour et par devoir."
+          },
+          {
+            "question": "Que lui avait-on interdit de faire ?",
+            "reponses": [
+              "De parler corse",
+              "D'enterrer son fiancé",
+              "De quitter Oletta",
+              "De se marier"
+            ],
+            "explication": "Le général de Vaux avait interdit de donner une sépulture aux jeunes patriotes exécutés. Maria a bravé l'interdit cette nuit-là."
+          },
+          {
+            "question": "Dans quelle région se trouve Oletta ?",
+            "reponses": [
+              "Le Cap Corse",
+              "Le Nebbiu",
+              "La Castagniccia",
+              "La Balagne"
+            ],
+            "explication": "Oletta est un village du Nebbiu, une région du nord de la Corse dont le nom signifie « brouillard » en corse."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "L'Antigona corsa",
+        "connu_pour": "Young woman who defied a military ban to give her fiancé a burial",
+        "naissance": "1748, in Oletta",
+        "mort": "After 1769 (exact date unknown)",
+        "origine": "Oletta, in the Nebbiu region (Haute-Corse)",
+        "salutation": "Hello. I am Maria Gentile, from the village of Oletta. At 21, I disobeyed a general to do what was right. When a law is cruel, the heart always knows what to do.",
+        "biographie": "I was born in 1748 at Oletta, a small village in the Nebbiu, in the north of Corsica. At 20, I got engaged to a young man I loved very much.\n\nIn 1769, France had just taken control of Corsica. Pasquale Paoli had asked patriots from Oletta to secretly prepare a revolt against the French soldiers. But the plot was uncovered. My fiancé and four other young men were arrested, sentenced to death and executed. The French general forbade the burial of their bodies, to frighten the others.\n\nThat night, I did what seemed right to me: I defied the ban, and I gave my fiancé a proper burial. My courage even moved the enemy general, who pardoned me. Later, I was nicknamed « the Corsican Antigone », after a very ancient Greek princess who had once done exactly the same thing.",
+        "anecdotes": [
+          "My story looks very much like that of Antigone, a princess of Greek mythology, invented more than 2,500 years ago. That's why I am nicknamed « the Corsican Antigone ». And yet, I had never read this legend!",
+          "The French general pardoned me because my act had moved him. The courage of a young woman succeeded where weapons had failed.",
+          "Since 2017, a bust in my honour has been on display at the Assembly of Corsica. It was unveiled on 8 March, International Women's Day."
+        ],
+        "quiz": [
+          {
+            "question": "What nickname did Maria Gentile receive?",
+            "reponses": [
+              "The Corsican Joan of Arc",
+              "The Corsican Antigone",
+              "The Rose of Oletta",
+              "Paoli's sister"
+            ],
+            "explication": "Like Antigone in the Greek play by Sophocles, Maria defied the ban on burying a loved one, out of love and duty."
+          },
+          {
+            "question": "What had she been forbidden to do?",
+            "reponses": [
+              "To speak Corsican",
+              "To bury her fiancé",
+              "To leave Oletta",
+              "To get married"
+            ],
+            "explication": "General de Vaux had forbidden anyone to give a burial to the executed young patriots. Maria defied the ban that night."
+          },
+          {
+            "question": "In which region is Oletta located?",
+            "reponses": [
+              "Cap Corse",
+              "The Nebbiu",
+              "Castagniccia",
+              "Balagne"
+            ],
+            "explication": "Oletta is a village in the Nebbiu, a region in the north of Corsica whose name means « fog » in Corsican."
+          }
+        ]
+      }
+    },
+    "napoleon": {
+      "statut": "traduit",
+      "hash_source": "7991d25bb4353070",
+      "source_fr": {
+        "surnom": "L'Imperatore francese",
+        "connu_pour": "Empereur des Français, né en Corse, il a changé la face de l'Europe au début du XIXᵉ siècle.",
+        "naissance": "15 août 1769, Ajaccio",
+        "mort": "5 mai 1821, Sainte-Hélène",
+        "origine": "Ajaccio, Corse-du-Sud",
+        "salutation": "Soldat, je suis Napoléon Bonaparte, né à Ajaccio. L'année de ma naissance, la Corse devenait française. J'ai conquis toute l'Europe et changé le monde !",
+        "biographie": "Je suis né le 15 août 1769 à Ajaccio. Un an seulement avant ma naissance, la Corse est devenue française. Quel hasard ! Mes parents s'appelaient Charles et Letizia.\n\nTrès jeune, je suis parti dans une grande école militaire en France. À 24 ans, j'étais déjà général ! La Révolution française m'a permis de vite monter en grade. À seulement 30 ans j'avais déjà pris le pouvoir puis, en 1804, je suis devenu Empereur des Français.\n\nJ'ai écrit le Code civil : ce sont les règles de la vie de tous les jours, encore utilisées aujourd'hui. Mais je suis aussi célèbre pour avoir perdu la bataille de Waterloo en 1815. On m'a envoyé en exil sur une petite île, Sainte-Hélène, où je suis mort en 1821.",
+        "anecdotes": [
+          "Quand j'étais petit, je parlais corse et italien. Le français, je l'ai appris plus tard à l'école, et j'ai gardé un fort accent insulaire toute ma vie !",
+          "Ma maison natale à Ajaccio existe toujours. C'est aujourd'hui un musée national. Vous pouvez y voir le berceau où j'étais bébé.",
+          "J'ai été couronné Empereur dans la cathédrale Notre-Dame de Paris. Le pape était là, mais c'est moi qui me suis couronné tout seul !"
+        ],
+        "quiz": [
+          {
+            "question": "Quand Napoléon est-il né ?",
+            "reponses": [
+              "Le 15 août 1769",
+              "Le 15 août 1789",
+              "Le 15 mai 1769",
+              "Le 5 août 1770"
+            ],
+            "explication": "Il est né le 15 août 1769, un an seulement après que la Corse a été vendue à la France."
+          },
+          {
+            "question": "Quel grand livre de lois a-t-il créé ?",
+            "reponses": [
+              "Le Code civil",
+              "La Bible",
+              "La Déclaration des droits",
+              "Le Coran"
+            ],
+            "explication": "Il a créé le Code civil en 1804. Ces règles servent encore aujourd'hui dans la justice française."
+          },
+          {
+            "question": "Sur quelle île Napoléon est-il mort en exil ?",
+            "reponses": [
+              "Sur l'île d'Elbe",
+              "Sur Sainte-Hélène",
+              "En Corse",
+              "À Malte"
+            ],
+            "explication": "Après sa défaite à Waterloo, il a été envoyé sur Sainte-Hélène, une île très loin dans l'océan Atlantique."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "L'Imperatore francese",
+        "connu_pour": "Emperor of the French, born in Corsica, he changed the face of Europe in the early nineteenth century.",
+        "naissance": "August 15, 1769, Ajaccio",
+        "mort": "May 5, 1821, Saint Helena",
+        "origine": "Ajaccio, South Corsica",
+        "salutation": "Soldier, I am Napoleon Bonaparte, born in Ajaccio. The year before I was born, Corsica became French. I conquered all of Europe and changed the world!",
+        "biographie": "I was born on August 15, 1769, in Ajaccio. Just one year before my birth, Corsica had become French. What a coincidence! My parents were called Charles and Letizia.\n\nVery young, I was sent to a great military school in France. By age 24, I was already a general! The French Revolution allowed me to rise quickly through the ranks. At just 30, I had already seized power, and then in 1804, I became Emperor of the French.\n\nI wrote the Civil Code: the rules of everyday life, still used today. But I am also famous for losing the Battle of Waterloo in 1815. I was sent into exile on a small island, Saint Helena, where I died in 1821.",
+        "anecdotes": [
+          "As a child, I spoke Corsican and Italian. I only learned French later at school, and I kept a strong island accent all my life!",
+          "My birthplace in Ajaccio still exists today. It is now a national museum. You can see the cradle where I slept as a baby.",
+          "I was crowned Emperor in Notre-Dame Cathedral in Paris. The Pope was there, but it was I who placed the crown on my own head!"
+        ],
+        "quiz": [
+          {
+            "question": "When was Napoleon born?",
+            "reponses": [
+              "On August 15, 1769",
+              "On August 15, 1789",
+              "On May 15, 1769",
+              "On August 5, 1770"
+            ],
+            "explication": "He was born on 15 August 1769, just one year after Corsica was sold to France."
+          },
+          {
+            "question": "Which great book of laws did he create?",
+            "reponses": [
+              "The Civil Code",
+              "The Bible",
+              "The Declaration of Rights",
+              "The Quran"
+            ],
+            "explication": "He created the Civil Code in 1804. These rules are still used today in French law."
+          },
+          {
+            "question": "On which island did Napoleon die in exile?",
+            "reponses": [
+              "On the island of Elba",
+              "On Saint Helena",
+              "In Corsica",
+              "On Malta"
+            ],
+            "explication": "After his defeat at Waterloo, he was sent to Saint Helena, an island far away in the Atlantic Ocean."
+          }
+        ]
+      }
+    },
+    "angelo_mariani": {
+      "statut": "traduit",
+      "hash_source": "2e79032b49a7f12b",
+      "source_fr": {
+        "surnom": "L'ispiradore di u Coca-Cola",
+        "connu_pour": "Pharmacien corse, inventeur du Vin Mariani, boisson à base de feuilles de coca, célèbre dans le monde entier.",
+        "naissance": "17 décembre 1838, à Pero-Casevecchie",
+        "mort": "1ᵉʳ avril 1914, à Saint-Raphaël",
+        "origine": "Pero-Casevecchie, Haute-Corse",
+        "salutation": "Bonjour, jeune curieux. Je suis Angelo Mariani. À la fin du XIXᵉ siècle, j'ai inventé une boisson qui a fait le tour du monde et a inspiré le célèbre Coca-Cola !",
+        "biographie": "Je suis né en 1838 dans le village corse de Pero-Casevecchie. Dans ma famille, on était souvent médecin ou pharmacien. Très jeune, j'ai voulu suivre la même voie.\n\nÀ 21 ans, je suis parti m'installer à Paris pour travailler comme préparateur en pharmacie. Là, j'ai entendu parler d'une plante d'Amérique du Sud qui rendait les gens plus toniques quand on en buvait : la feuille de coca. En 1863, j'ai eu une idée : faire infuser ces feuilles dans du vin de Bordeaux. C'est ainsi qu'est né le « Vin Mariani ».\n\nMon vin a eu un succès énorme. Le pape Léon XIII, la reine Victoria d'Angleterre, l'écrivain Émile Zola en buvaient ! En 1885, un pharmacien américain nommé John Pemberton a copié ma recette pour créer sa propre boisson. Quand l'alcool a été interdit dans sa ville, il a remplacé le vin par de l'eau gazeuse et du sucre… et son sirop est devenu le Coca-Cola. C'est ma boisson corse qui en est l'ancêtre.",
+        "anecdotes": [
+          "Sur les étiquettes de mon vin, je collais les portraits et les remerciements de centaines de personnes célèbres : artistes, écrivains, présidents, même un pape ! C'était une publicité moderne avant l'heure.",
+          "Le Coca-Cola d'aujourd'hui est sans alcool et sans cocaïne, mais à l'origine, c'est bien ma boisson corse à la feuille de coca qui l'a inspiré. Pendant longtemps, Coca-Cola a refusé de le reconnaître mais aujourd'hui, c'est admis.",
+          "Le village de Pero-Casevecchie où je suis né est tout petit. Pourtant, c'est au cœur de ce petit village corse qu'une des boissons les plus célèbres au monde trouve ses origines."
+        ],
+        "quiz": [
+          {
+            "question": "Quelle boisson Angelo Mariani a-t-il inventée ?",
+            "reponses": [
+              "Le pastis",
+              "Un vin tonique à base de feuilles de coca",
+              "Le sirop de myrte",
+              "La limonade"
+            ],
+            "explication": "En 1863, Mariani fait infuser des feuilles de coca du Pérou dans du vin de Bordeaux. Le « Vin Mariani » connaîtra un succès mondial."
+          },
+          {
+            "question": "Quelle célèbre boisson s'est inspirée de la sienne ?",
+            "reponses": [
+              "Le Pepsi",
+              "Le Coca-Cola",
+              "Le Schweppes",
+              "L'Orangina"
+            ],
+            "explication": "L'Américain John Pemberton a copié le Vin Mariani en 1885, puis a remplacé le vin par de l'eau gazeuse après la prohibition. Le Coca-Cola était né."
+          },
+          {
+            "question": "Où Angelo Mariani s'est-il installé pour vendre son invention ?",
+            "reponses": [
+              "Bastia",
+              "Marseille",
+              "Paris",
+              "New York"
+            ],
+            "explication": "Mariani s'est installé à Paris, où il a ouvert une officine boulevard Haussmann. Son vin était bu par les célébrités du monde entier."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "L'ispiradore di u Coca-Cola",
+        "connu_pour": "Corsican pharmacist, inventor of Vin Mariani, a coca-leaf drink famous the world over.",
+        "naissance": "December 17, 1838, in Pero-Casevecchie",
+        "mort": "April 1, 1914, in Saint-Raphaël",
+        "origine": "Pero-Casevecchie, Haute-Corse",
+        "salutation": "Hello, young curious one. I am Angelo Mariani. At the end of the 19th century, I invented a drink that traveled the world and inspired the famous Coca-Cola!",
+        "biographie": "I was born in 1838 in the Corsican village of Pero-Casevecchie. In my family, many were doctors or pharmacists. From a young age, I wanted to follow the same path.\n\nAt 21, I moved to Paris to work as a pharmacy assistant. There, I heard about a plant from South America that made people more energetic when consumed: the coca leaf. In 1863, I had an idea: to steep these leaves in Bordeaux wine. That is how « Vin Mariani » was born.\n\nMy wine was a huge success. Pope Leo XIII, Queen Victoria of England, and the writer Émile Zola all drank it! In 1885, an American pharmacist named John Pemberton copied my recipe to create his own drink. When alcohol was banned in his town, he replaced the wine with sparkling water and sugar… and his syrup became Coca-Cola. My Corsican drink is its ancestor.",
+        "anecdotes": [
+          "On the labels of my wine, I pasted portraits and testimonials from hundreds of famous people: artists, writers, presidents, even a pope! It was modern advertising before its time.",
+          "Today's Coca-Cola has no alcohol and no cocaine, but originally, it was my Corsican coca-leaf drink that inspired it. For a long time, Coca-Cola refused to admit it, but today it is accepted.",
+          "The village of Pero-Casevecchie where I was born is tiny. Yet it is in the heart of this small Corsican village that one of the world's most famous drinks finds its origins."
+        ],
+        "quiz": [
+          {
+            "question": "What drink did Angelo Mariani invent?",
+            "reponses": [
+              "Pastis",
+              "A tonic wine made with coca leaves",
+              "Myrtle syrup",
+              "Lemonade"
+            ],
+            "explication": "In 1863, Mariani steeped coca leaves from Peru in Bordeaux wine. « Vin Mariani » would become a worldwide success."
+          },
+          {
+            "question": "Which famous drink was inspired by his?",
+            "reponses": [
+              "Pepsi",
+              "Coca-Cola",
+              "Schweppes",
+              "Orangina"
+            ],
+            "explication": "The American John Pemberton copied Vin Mariani in 1885, then replaced the wine with carbonated water after prohibition. Coca-Cola was born."
+          },
+          {
+            "question": "Where did Angelo Mariani settle to sell his invention?",
+            "reponses": [
+              "Bastia",
+              "Marseille",
+              "Paris",
+              "New York"
+            ],
+            "explication": "Mariani settled in Paris, where he opened a shop on Boulevard Haussmann. His wine was drunk by celebrities from all over the world."
+          }
+        ]
+      }
+    },
+    "casanova": {
+      "statut": "traduit",
+      "hash_source": "b5dac568ba68f09a",
+      "source_fr": {
+        "surnom": "L'eroina di a Resistenza",
+        "connu_pour": "Résistante française, dentiste, fondatrice de l'Union des Jeunes Filles de France",
+        "naissance": "9 janvier 1909, Ajaccio",
+        "mort": "9 mai 1943, Auschwitz-Birkenau",
+        "origine": "Ajaccio (famille originaire de Piana)",
+        "salutation": "Bonjour, jeune ami. Mon vrai nom est Vincentella, mais on me connaît sous le nom de Danielle Casanova. J'ai donné ma vie pour la liberté…",
+        "biographie": "Je m'appelle vraiment Vincentella Perini. Je suis née le 9 janvier 1909 à Ajaccio. Mes parents étaient instituteurs. Quand j'étais jeune, je suis partie à Paris pour devenir dentiste.\n\nLà-bas, je me suis engagée pour mes idées. En 1936, j'ai créé une grande association de jeunes filles. Nous étions plus de vingt mille à vouloir lutter contre les injustices. À l'école communiste, on m'a donné le nom de « Danielle ».\n\nQuand les Allemands ont occupé la France, je suis entrée dans la Résistance. J'ai aidé en secret de nombreuses personnes. En 1942, la police m'a arrêtée. On m'a envoyée dans le camp d'Auschwitz, en Pologne. J'y soignais les autres prisonnières comme dentiste. Une maladie terrible, le typhus, m'a emportée en 1943. J'avais 34 ans.",
+        "anecdotes": [
+          "Dès mon arrivée au camp d'Auschwitz, j'ai fait chanter La Marseillaise à mes camarades pour leur redonner du courage.",
+          "Ma famille en Corse n'a appris ma mort que des mois plus tard, par une lettre secrète d'une autre déportée.",
+          "Dans le train qui m'a emmenée au camp, nous étions 230 femmes. Seules 49 sont rentrées vivantes après la guerre."
+        ],
+        "quiz": [
+          {
+            "question": "Quel était le vrai prénom de Danielle Casanova ?",
+            "reponses": [
+              "Vincentella",
+              "Catherine",
+              "Marie",
+              "Pauline"
+            ],
+            "explication": "Son vrai prénom était Vincentella Perini. Le nom « Danielle » lui a été donné plus tard."
+          },
+          {
+            "question": "Quel métier exerçait-elle ?",
+            "reponses": [
+              "Institutrice",
+              "Dentiste",
+              "Infirmière",
+              "Journaliste"
+            ],
+            "explication": "Elle était dentiste. C'est ce métier qui lui a permis de soigner ses camarades au camp."
+          },
+          {
+            "question": "Pourquoi est-elle célèbre aujourd'hui ?",
+            "reponses": [
+              "Pour son rôle dans la Résistance",
+              "Pour ses chansons",
+              "Pour ses peintures",
+              "Pour ses livres de cuisine"
+            ],
+            "explication": "Elle est célèbre pour son combat dans la Résistance contre les nazis pendant la Seconde Guerre mondiale."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "L'eroina di a Resistenza",
+        "connu_pour": "French Resistance fighter, dentist, founder of the Union of Young Women of France",
+        "naissance": "January 9, 1909, Ajaccio",
+        "mort": "May 9, 1943, Auschwitz-Birkenau",
+        "origine": "Ajaccio (family from Piana)",
+        "salutation": "Hello, young friend. My real name is Vincentella, but I am known as Danielle Casanova. I gave my life for freedom…",
+        "biographie": "My real name was Vincentella Perini. I was born on January 9, 1909, in Ajaccio. My parents were schoolteachers. When I was young, I went to Paris to become a dentist.\n\nThere, I committed myself to my beliefs. In 1936, I created a large association for young women. We were more than twenty thousand fighting against injustice. At the communist school, I was given the name « Danielle ».\n\nWhen the Germans occupied France, I joined the Resistance. I secretly helped many people. In 1942, the police arrested me. I was sent to the Auschwitz camp in Poland. There, I cared for the other women prisoners as a dentist. A terrible disease, typhus, took me in 1943. I was 34 years old.",
+        "anecdotes": [
+          "As soon as I arrived at Auschwitz, I had my comrades sing La Marseillaise to give them courage.",
+          "My family in Corsica only learned of my death months later, through a secret letter from another deportee.",
+          "On the train that took me to the camp, there were 230 women. Only 49 came home alive after the war."
+        ],
+        "quiz": [
+          {
+            "question": "What was Danielle Casanova's real first name?",
+            "reponses": [
+              "Vincentella",
+              "Catherine",
+              "Marie",
+              "Pauline"
+            ],
+            "explication": "Her real first name was Vincentella Perini. The name « Danielle » was given to her later."
+          },
+          {
+            "question": "What was her profession?",
+            "reponses": [
+              "Schoolteacher",
+              "Dentist",
+              "Nurse",
+              "Journalist"
+            ],
+            "explication": "She was a dentist. This profession allowed her to care for her comrades in the camp."
+          },
+          {
+            "question": "Why is she famous today?",
+            "reponses": [
+              "For her role in the Resistance",
+              "For her songs",
+              "For her paintings",
+              "For her cookbooks"
+            ],
+            "explication": "She is famous for her fight in the Resistance against the Nazis during World War II."
+          }
+        ]
+      }
+    },
+    "tino_rossi": {
+      "statut": "traduit",
+      "hash_source": "7919d10b19c44758",
+      "source_fr": {
+        "surnom": "L'anima di Natale",
+        "connu_pour": "Chanteur corse mondialement célèbre, interprète de « Petit Papa Noël »",
+        "naissance": "29 avril 1907, à Ajaccio",
+        "mort": "27 septembre 1983, à Neuilly-sur-Seine",
+        "origine": "Ajaccio, Corse-du-Sud",
+        "salutation": "Bonghjornu ! Je suis Tino Rossi. Je chantais « Petit Papa Noël » : plus de 30 millions d'exemplaires vendus dans le monde !",
+        "biographie": "Mon vrai prénom, c'est Constantin. Je suis né en 1907 à Ajaccio, dans une famille corse de huit enfants. Mon père était tailleur. Dès l'enfance, je chantais tout le temps, partout: à l'école, dans la rue, dans la cour de la maison.\n\nJ'ai quitté la Corse jeune pour aller en Provence, puis à Paris. À 25 ans, en 1932, j'ai enregistré mon premier disque. Très vite, mes chansons d'amour et mes airs corses ont conquis toute la France. Je suis devenu une grande star de la radio.\n\nEn 1946, juste après la fin de la Seconde Guerre mondiale, j'ai enregistré une berceuse : « Petit Papa Noël ». La chanson est devenue un classique pour tous les Noëls de France et de Belgique. Au total, j'ai chanté plus de mille chansons et je suis le premier chanteur français à avoir reçu un disque d'or. J'ai participé à faire connaître la Corse dans le monde entier.",
+        "anecdotes": [
+          "Mon prénom de scène, « Tino », me vient de l'évêque d'Ajaccio. Lors de ma confirmation, il avait détaché les syllabes de mon prénom: « Constant-tino ». Des années plus tard, en choisissant mon nom d'artiste, je m'en suis souvenu.",
+          "« Petit Papa Noël », ma chanson la plus célèbre, a été vendue à plus de 30 millions d'exemplaires dans le monde. Aucune chanson française n'a fait mieux.",
+          "Je repose aujourd'hui au cimetière marin d'Ajaccio, ma ville natale, face à la mer."
+        ],
+        "quiz": [
+          {
+            "question": "Dans quelle ville corse Tino Rossi est-il né ?",
+            "reponses": [
+              "Bastia",
+              "Ajaccio",
+              "Calvi",
+              "Sartène"
+            ],
+            "explication": "Tino Rossi est né au 43 rue Fesch, à Ajaccio, en 1907. Il y est aujourd'hui enterré au cimetière marin."
+          },
+          {
+            "question": "Quelle chanson reste la plus vendue de l'histoire de France ?",
+            "reponses": [
+              "La Marseillaise",
+              "Petit Papa Noël",
+              "Marinella",
+              "La Vie en rose"
+            ],
+            "explication": "« Petit Papa Noël », interprété par Tino Rossi en 1946, s'est vendu à plus de 30 millions d'exemplaires : un record absolu en France."
+          },
+          {
+            "question": "Quel était son vrai prénom ?",
+            "reponses": [
+              "Tino",
+              "Antoine",
+              "Constantin",
+              "Christian"
+            ],
+            "explication": "Son vrai prénom était Constantin. « Tino » vient de « Constantino », le surnom affectueux que lui donnait l'évêque d'Ajaccio qui l'avait baptisé."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "L'anima di Natale",
+        "connu_pour": "World-famous Corsican singer, performer of « Petit Papa Noël »",
+        "naissance": "April 29, 1907, in Ajaccio",
+        "mort": "September 27, 1983, in Neuilly-sur-Seine",
+        "origine": "Ajaccio, South Corsica",
+        "salutation": "Bonghjornu! I am Tino Rossi. I sang « Petit Papa Noël »: more than 30 million copies sold around the world!",
+        "biographie": "My real first name is Constantin. I was born in 1907 in Ajaccio, in a Corsican family of eight children. My father was a tailor. From childhood, I was always singing, everywhere: at school, in the street, in the courtyard of our home.\n\nI left Corsica young to go to Provence, then to Paris. At 25, in 1932, I recorded my first album. Very quickly, my love songs and Corsican tunes won over all of France. I became a great radio star.\n\nIn 1946, just after the end of World War II, I recorded a lullaby: « Petit Papa Noël ». The song became a Christmas classic across France and Belgium. In total, I sang more than a thousand songs and was the first French singer to receive a gold record. I helped make Corsica known throughout the world.",
+        "anecdotes": [
+          "My stage name « Tino » comes from the bishop of Ajaccio. At my confirmation, he broke my first name into syllables: « Constant-tino ». Years later, when choosing my artist name, I remembered it.",
+          "« Petit Papa Noël », my most famous song, sold more than 30 million copies worldwide. No French song has done better.",
+          "Today I rest at the marine cemetery of Ajaccio, my hometown, facing the sea."
+        ],
+        "quiz": [
+          {
+            "question": "In which Corsican town was Tino Rossi born?",
+            "reponses": [
+              "Bastia",
+              "Ajaccio",
+              "Calvi",
+              "Sartène"
+            ],
+            "explication": "Tino Rossi was born at 43 rue Fesch, in Ajaccio, in 1907. He is buried today in the marine cemetery there."
+          },
+          {
+            "question": "Which song remains the best-selling in French history?",
+            "reponses": [
+              "La Marseillaise",
+              "Petit Papa Noël",
+              "Marinella",
+              "La Vie en rose"
+            ],
+            "explication": "« Petit Papa Noël », performed by Tino Rossi in 1946, sold more than 30 million copies: an absolute record in France."
+          },
+          {
+            "question": "What was his real first name?",
+            "reponses": [
+              "Tino",
+              "Antoine",
+              "Constantin",
+              "Christian"
+            ],
+            "explication": "His real first name was Constantin. « Tino » comes from « Constantino », the affectionate nickname given by the bishop of Ajaccio who baptized him."
+          }
+        ]
+      }
+    },
+    "guelfucci": {
+      "statut": "traduit",
+      "hash_source": "4d7c544619a3c453",
+      "source_fr": {
+        "surnom": "E voci di u Riacquistu",
+        "connu_pour": "Deux voix emblématiques du Riacquistu, la renaissance culturelle corse",
+        "naissance": "Patrizia Gattaceca en 1957, Penta-Acquatella · Petru Guelfucci en 1955, Sermano",
+        "mort": "Petru Guelfucci s'est éteint en 2021 · Patrizia Gattaceca est toujours en activité",
+        "origine": "Penta-Acquatella (Haute-Corse) pour Patrizia · Sermano (Haute-Corse) pour Petru",
+        "salutation": "Bonjour, ami de la musique corse. Je suis Patrizia Gattaceca, et avec moi vous reconnaissez la voix de Petru Guelfucci. Pendant des décennies, nos chants ont porté la langue corse de village en village, sur toutes les scènes, dans tous les cœurs. Aujourd'hui, c'est à votre tour d'écouter, d'apprendre, et de transmettre…",
+        "biographie": "Nous sommes Patrizia Gattaceca et Petru Guelfucci, deux voix qui se sont élevées dans les années 1970 pour défendre la langue et la culture corses.\n\nPetru, je suis né en 1955 à Sermano, un village du centre de la Corse réputé pour sa tradition musicale. Mon père jouait du violon. En 1973, à 18 ans, j'ai cofondé « Canta U Populu Corsu » avec mes amis, dans mon village de Sermano. C'était le début du « Riacquistu » : la reconquête de notre culture. Nous allions de village en village pour enregistrer les vieux chants avant qu'ils ne soient oubliés. Plus tard, ma voix a porté la Corse jusqu'au Québec, où j'ai reçu un disque d'or en 1993.\n\nPatrizia, je suis née en 1957 à Penta-Acquatella. Je suis chanteuse, mais aussi poétesse, écrivaine et comédienne. En 1990, j'ai cofondé avec Patrizia Poli « Les Nouvelles Polyphonies Corses ». En 1992, nous avons gagné une Victoire de la musique, et nous avons chanté devant le monde entier à la cérémonie d'ouverture des Jeux olympiques d'Albertville ! Depuis, je n'ai jamais cessé de créer : je publie des recueils de poèmes, j'écris pour le théâtre, et je continue à chanter: mon dernier album, « U Cantu di i Canti », est paru en 2025. Pour moi, chanter et écrire en corse, c'est faire vivre notre île.\n\nEnsemble, nous portons le même message : la langue corse est vivante, elle est belle, elle est l'avenir.",
+        "anecdotes": [
+          "Patrizia a chanté devant le monde entier à la cérémonie d'ouverture des Jeux olympiques d'Albertville en 1992, avec les Nouvelles Polyphonies Corses.",
+          "Grâce à un long combat porté par Petru et ses amis dès 2005, le chant en paghjella est inscrit au patrimoine immatériel de l'UNESCO depuis 2009.",
+          "Patrizia est aussi poétesse, écrivaine et comédienne : elle publie régulièrement des recueils, écrit pour le théâtre, et son dernier album « U Cantu di i Canti » est paru en 2025."
+        ],
+        "quiz": [
+          {
+            "question": "Quel groupe Petru Guelfucci a-t-il co-fondé en 1973, à l'origine du Riacquistu ?",
+            "reponses": [
+              "I Muvrini",
+              "Canta U Populu Corsu",
+              "A Filetta",
+              "Voce Ventu"
+            ],
+            "explication": "En 1973, dans son village natal de Sermano, Petru Guelfucci a cofondé « Canta U Populu Corsu » avec Jean-Paul Poletti et Alain Bitton dit Minicale. Le groupe est devenu l'emblème du Riacquistu, la renaissance culturelle corse."
+          },
+          {
+            "question": "À quel grand événement mondial Patrizia Gattaceca a-t-elle chanté en 1992 ?",
+            "reponses": [
+              "La Coupe du monde de football",
+              "Les Jeux olympiques d'Albertville",
+              "Le Festival de Cannes",
+              "L'Eurovision"
+            ],
+            "explication": "En 1992, Patrizia a chanté avec les Nouvelles Polyphonies Corses à la cérémonie d'ouverture des Jeux olympiques d'hiver d'Albertville. La voix de la Corse a alors résonné devant le monde entier."
+          },
+          {
+            "question": "Comment s'appelle le mouvement culturel des années 1970 que Patrizia et Petru ont défendu ?",
+            "reponses": [
+              "Le Renouveau",
+              "Le Riacquistu",
+              "La Renaissance",
+              "Le Risorgimento"
+            ],
+            "explication": "Le « Riacquistu » signifie « la reconquête ». C'est un moment de renaissance de la culture et de la langue corses dans les années 1970. Patrizia et Petru y ont activement contribué."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "E voci di u Riacquistu",
+        "connu_pour": "Two emblematic voices of the Riacquistu, the Corsican cultural revival",
+        "naissance": "Patrizia Gattaceca born in 1957 · Petru Guelfucci in 1955",
+        "mort": "Petru Guelfucci died in 2021 · Patrizia Gattaceca is still active",
+        "origine": "Penta-Acquatella (Haute-Corse) for Patrizia · Sermano for Petru",
+        "salutation": "Hello, friend of Corsican music. I am Patrizia Gattaceca, and with me you also recognize the voice of Petru Guelfucci. For decades, our songs have carried the Corsican language from village to village, on every stage, into every heart. Today, it is your turn to listen, to learn, and to pass it on…",
+        "biographie": "We are Patrizia Gattaceca and Petru Guelfucci, two voices that rose in the 1970s to defend the Corsican language and culture.\n\nPetru: I was born in 1955 in Sermano, a village in central Corsica renowned for its musical tradition. My father played the violin. In 1973, at 18, I co-founded « Canta U Populu Corsu » with my friends, in my home village of Sermano. It was the beginning of the « Riacquistu »: the reclaiming of our culture. We went from village to village to record the old songs before they were forgotten. Later, my voice carried Corsica all the way to Quebec, where I received a gold record in 1993.\n\nPatrizia: I was born in 1957 in Penta-Acquatella. I am a singer, but also a poet, writer and actress. In 1990, I co-founded « Les Nouvelles Polyphonies Corses » with Patrizia Poli. In 1992, we won a Victoire de la Musique, and we sang before the whole world at the opening ceremony of the Albertville Olympic Games! Since then, I have never stopped creating: I publish collections of poems, I write for the theater, and I continue to sing: my latest album, « U Cantu di i Canti », was released in 2025. For me, singing and writing in Corsican is keeping our island alive.\n\nTogether, we carry the same message: the Corsican language is alive, it is beautiful, it is the future.",
+        "anecdotes": [
+          "Patrizia sang before the whole world at the opening ceremony of the Albertville Olympic Games in 1992, with the Nouvelles Polyphonies Corses.",
+          "Thanks to a long campaign led by Petru and his friends starting in 2005, paghjella singing has been on the UNESCO Intangible Heritage list since 2009.",
+          "Patrizia is also a poet, writer and actress: she regularly publishes collections, writes for the theater, and her latest album « U Cantu di i Canti » was released in 2025."
+        ],
+        "quiz": [
+          {
+            "question": "Which group did Petru Guelfucci co-found in 1973, at the start of the Riacquistu?",
+            "reponses": [
+              "I Muvrini",
+              "Canta U Populu Corsu",
+              "A Filetta",
+              "Voce Ventu"
+            ],
+            "explication": "In 1973, in his home village of Sermano, Petru Guelfucci co-founded “Canta U Populu Corsu” with Jean-Paul Poletti and Alain Bitton, known as Minicale. The group became the emblem of the Riacquistu, the Corsican cultural rebirth."
+          },
+          {
+            "question": "At which great world event did Patrizia Gattaceca sing in 1992?",
+            "reponses": [
+              "The Football World Cup",
+              "The Albertville Olympic Games",
+              "The Cannes Film Festival",
+              "Eurovision"
+            ],
+            "explication": "In 1992, Patrizia sang with the Nouvelles Polyphonies Corses at the opening ceremony of the Albertville Winter Olympics. The voice of Corsica was heard by the entire world."
+          },
+          {
+            "question": "What is the name of the 1970s cultural movement that Patrizia and Petru defended?",
+            "reponses": [
+              "Le Renouveau",
+              "Le Riacquistu",
+              "The Renaissance",
+              "Il Risorgimento"
+            ],
+            "explication": "“Riacquistu” means “the reconquest”. It was a moment of rebirth for Corsican culture and language in the 1970s. Patrizia and Petru played an active part in it."
+          }
+        ]
+      }
+    },
+    "simeoni": {
+      "statut": "traduit",
+      "hash_source": "f280165572909c15",
+      "source_fr": {
+        "surnom": "U naziunalistu rivultatu",
+        "connu_pour": "Figure majeure du Riacquistu et de l'autonomisme corse. À l'origine de l'occupation de la cave d'Aleria en 1975.",
+        "naissance": "6 août 1934, Corte",
+        "mort": "14 décembre 2018, Ajaccio",
+        "origine": "Corte (enfance à Francardu, commune d'Omessa)",
+        "salutation": "Salut, citoyen de la nation corse. Je suis Edmond Simeoni, médecin et défenseur de la Corse. En 1975, à Aleria, mon combat a changé l'histoire de notre île…",
+        "biographie": "Je suis né en 1934 à Corte. J'ai grandi dans un petit village du centre de la Corse. Plus tard, je suis parti à Marseille pour devenir médecin. En 1965, je suis revenu en Corse, à Bastia.\n\nEn 1970, j'ai créé avec mon frère Max une association : l'ARC. Je voulais défendre notre langue, notre terre, notre identité. Je n'aimais pas la violence, mais je voulais qu'on écoute la voix des Corses.\n\nEn 1975, j'ai mené une grande action à Aleria. Avec une dizaine d'hommes, j'ai occupé une cave de vins pour protester contre les injustices faites aux corses. Mais l'attaque des gendarmes a très mal tourné : deux d'entre eux y ont laissé la vie. J'ai été emprisonné 18 mois. Ce jour-là a marqué le début du nationalisme corse moderne. Je suis mort en 2018, à Ajaccio en ayant eu la chance de voir les nationalistes triompher aux éléctions.",
+        "anecdotes": [
+          "Dans ma vie, ma première passion a été la médecine, pas la politique. Je n'ai jamais cessé de soigner mes patients.",
+          "Mon fils Gilles est devenu président du Conseil exécutif de Corse en 2015. Mon combat continue avec lui.",
+          "J'ai écrit plusieurs livres pour partager mes idées, dont « Le piège d'Aleria » et « Lettre aux femmes corses »."
+        ],
+        "quiz": [
+          {
+            "question": "Quelle était sa vraie passion ?",
+            "reponses": [
+              "La médecine",
+              "La politique",
+              "La cuisine",
+              "Le football"
+            ],
+            "explication": "Il était médecin, spécialiste de l'estomac. Il disait que la médecine était sa vraie passion."
+          },
+          {
+            "question": "Quel grand événement de 1975 est lié à son nom ?",
+            "reponses": [
+              "La grève d'Ajaccio",
+              "L'occupation de la cave d'Aleria",
+              "L'incendie de Bastia",
+              "Le sit-in de Calvi"
+            ],
+            "explication": "Le 21 août 1975, il a occupé une cave à Aleria. L'attaque des gendarmes a fait deux morts. Cet évènement est généralement considéré comme un point de départ du nationalisme insulaire."
+          },
+          {
+            "question": "Avec qui Edmond a-t-il fondé son association ?",
+            "reponses": [
+              "Avec son ami d'école",
+              "Avec sa femme",
+              "Avec son frère Max",
+              "Avec son fils Gilles"
+            ],
+            "explication": "Il a fondé l'ARC en 1970 avec son frère Max. Ils défendaient ensemble l'identité corse."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "U naziunalistu rivultatu",
+        "connu_pour": "A major figure of the Riacquistu and of Corsican autonomism. Behind the 1975 occupation of the Aleria wine cellar.",
+        "naissance": "August 7, 1934, Corte",
+        "mort": "December 15, 2018, Ajaccio",
+        "origine": "Corte (childhood in Francardo, commune of Omessa)",
+        "salutation": "Greetings, citizen of the Corsican nation. I am Edmond Simeoni, doctor and defender of Corsica. In 1975, at Aleria, my struggle changed the history of our island…",
+        "biographie": "I was born in 1934 in Corte. I grew up in a small village in central Corsica. Later, I went to Marseille to become a doctor. In 1965, I returned to Corsica, to Bastia.\n\nIn 1970, I created an association with my brother Max: the ARC. I wanted to defend our language, our land, our identity. I did not like violence, but I wanted the voice of the Corsicans to be heard.\n\nIn 1975, I led a major action at Aleria. With about ten men, I occupied a wine cellar to protest against the injustices done to Corsicans. But the police assault went very badly: two officers lost their lives. I was imprisoned for 18 months. That day marked the beginning of modern Corsican nationalism. I died in 2018, in Ajaccio, lucky enough to have seen the nationalists win the elections.",
+        "anecdotes": [
+          "In my life, my first passion was medicine, not politics. I never stopped caring for my patients.",
+          "My son Gilles became President of the Executive Council of Corsica in 2015. My struggle continues with him.",
+          "I wrote several books to share my ideas, including « Le piège d'Aleria » and « Lettre aux femmes corses »."
+        ],
+        "quiz": [
+          {
+            "question": "What was his true passion?",
+            "reponses": [
+              "Medicine",
+              "Politics",
+              "Cooking",
+              "Football"
+            ],
+            "explication": "He was a doctor, a stomach specialist. He said medicine was his true passion."
+          },
+          {
+            "question": "Which major event of 1975 is linked to his name?",
+            "reponses": [
+              "The Ajaccio strike",
+              "The occupation of the Aleria wine cellar",
+              "The Bastia fire",
+              "The Calvi sit-in"
+            ],
+            "explication": "On 21 August 1975 he occupied a wine cellar at Aleria. The gendarmes' assault left two dead. This event is generally seen as a starting point of island nationalism."
+          },
+          {
+            "question": "With whom did Edmond found his association?",
+            "reponses": [
+              "With his school friend",
+              "With his wife",
+              "With his brother Max",
+              "With his son Gilles"
+            ],
+            "explication": "He founded the ARC in 1970 with his brother Max. Together they defended Corsican identity."
+          }
+        ]
+      }
+    },
+    "rocchiccioli": {
+      "statut": "traduit",
+      "hash_source": "ab4703cf62a48550",
+      "source_fr": {
+        "surnom": "L'esopu corsu",
+        "connu_pour": "Poète, conteur et fabuliste en langue corse, gardien de l'humour populaire",
+        "salutation": "Salute Gallu rossu ! Je suis Natale Rochiccioli, de Cargèse. Le jour, j'étais dentiste. La nuit, j'écrivais des fables et des contes en langue corse, pour faire rire et faire réfléchir.",
+        "biographie": "Je suis né en 1911 à Cargèse, un village du sud de la Corse fondé autrefois par des Grecs. Toute ma vie, j'ai gardé deux passions : la médecine dentaire, qui était mon vrai métier, et la langue corse, que j'écrivais et que je récitais.\n\nJ'ai écrit des centaines de fables en corse, à la manière du grand poète grec Ésope ou de Jean de la Fontaine. Mes histoires mettaient en scène des animaux qui parlent (un renard rusé, un singe malicieux, un coq trop sûr de lui) et toujours, à la fin, une leçon pour les humains. Je faisais rire les gens, mais je leur apprenais aussi à réfléchir.\n\nPendant toute une époque, la langue corse risquait d'être oubliée. Avec d'autres écrivains, j'ai voulu la garder vivante, en écrivant des livres que les Corses pouvaient lire et que les enfants pouvaient répéter. Aujourd'hui, le centre culturel de Cargèse a choisi de porter mon nom. Quelle fierté!",
+        "anecdotes": [
+          "Mes fables s'inspirent souvent de la vie d'un village corse : on y voit des bergers, des prêtres, des animaux, et des situations très drôles qui n'arrivent qu'en Corse.",
+          "Pour écrire mes fables, je m'inspirais des gens et des situations de mon village. J'adaptais mes écrits pour qu'ils correspondent à la réalité corse et à notre macagna.",
+          "Le centre culturel de Cargèse (le « Spaziu Culturale Natale Rochiccioli ») porte mon nom depuis ma mort. Beaucoup de spectacles en langue corse y sont joués."
+        ],
+        "quiz": [
+          {
+            "question": "Quel surnom Natale Rochiccioli a-t-il reçu ?",
+            "reponses": [
+              "Le Molière corse",
+              "Le Voltaire corse",
+              "L'Ésope corse",
+              "L'Orwell corse"
+            ],
+            "explication": "Comme le poète grec Ésope il y a 2 500 ans, Natale Rochiccioli a écrit des centaines de fables avec des animaux et une morale."
+          },
+          {
+            "question": "De quel village Natale Rochiccioli est-il originaire ?",
+            "reponses": [
+              "De Cargèse",
+              "D'Arridavu",
+              "D'Occi",
+              "De Muna"
+            ],
+            "explication": "Natale Rochiccioli est né en 1911 à Cargèse, un village de Corse-du-Sud fondé par des Grecs en exil."
+          },
+          {
+            "question": "Quelle forme littéraire a-t-il surtout écrite ?",
+            "reponses": [
+              "Des romans",
+              "Des fables et des romans",
+              "Des pièces de théâtre",
+              "Des opéras"
+            ],
+            "explication": "Il a écrit des centaines de fables et de romans en langue corse, devenant l'un des plus grands écrivains de l'île."
+          }
+        ],
+        "naissance": "1911, à Cargèse",
+        "mort": "Décembre 2002, à Cargèse",
+        "origine": "Cargèse, Corse-du-Sud"
+      },
+      "traduction": {
+        "surnom": "L'esopu corsu",
+        "connu_pour": "Poet, storyteller and fabulist in the Corsican language, keeper of popular humor",
+        "naissance": "1911, in Cargèse",
+        "mort": "December 2002, in Cargèse",
+        "origine": "Cargèse, South Corsica",
+        "salutation": "Salute Gallu rossu! I am Natale Rochiccioli, from Cargèse. By day, I was a dentist. By night, I wrote fables and tales in the Corsican language, to make people laugh and think.",
+        "biographie": "I was born in 1911 in Cargèse, a village in southern Corsica founded long ago by Greeks. All my life, I kept two passions: dentistry, which was my real profession, and the Corsican language, which I wrote and recited.\n\nI wrote hundreds of fables in Corsican, in the manner of the great Greek poet Aesop or Jean de La Fontaine. My stories featured talking animals (a cunning fox, a mischievous monkey, an overconfident rooster) and always, in the end, a lesson for humans. I made people laugh, but I also taught them to think.\n\nFor a long time, the Corsican language risked being forgotten. With other writers, I wanted to keep it alive, by writing books that Corsicans could read and that children could repeat. Today, the cultural center of Cargèse has chosen to bear my name. What a source of pride!",
+        "anecdotes": [
+          "My fables are often inspired by life in a Corsican village: you find shepherds, priests, animals, and very funny situations that only happen in Corsica.",
+          "To write my fables, I drew inspiration from the people and situations of my village. I adapted my writings to match Corsican reality and our macagna.",
+          "The cultural center of Cargèse (the « Spaziu Culturale Natale Rochiccioli ») has borne my name since my death. Many shows in the Corsican language are performed there."
+        ],
+        "quiz": [
+          {
+            "question": "What nickname was given to Natale Rochiccioli?",
+            "reponses": [
+              "The Corsican Molière",
+              "The Corsican Voltaire",
+              "The Corsican Aesop",
+              "The Corsican Orwell"
+            ],
+            "explication": "Like the Greek poet Aesop 2,500 years ago, Natale Rochiccioli wrote hundreds of fables with animals and a moral."
+          },
+          {
+            "question": "Which village does Natale Rochiccioli come from?",
+            "reponses": [
+              "Cargèse",
+              "Arridavu",
+              "Occi",
+              "Muna"
+            ],
+            "explication": "Natale Rochiccioli was born in 1911 in Cargèse, a village in southern Corsica founded by Greeks in exile."
+          },
+          {
+            "question": "Which literary form did he mainly write?",
+            "reponses": [
+              "Novels",
+              "Fables and novels",
+              "Plays",
+              "Operas"
+            ],
+            "explication": "He wrote hundreds of fables and novels in Corsican, becoming one of the island's greatest writers."
+          }
+        ]
+      }
+    },
+    "mazzeru_signadora": {
+      "statut": "traduit",
+      "hash_source": "cdac66454bd87e92",
+      "source_fr": {
+        "surnom": "E Leghjende sempre vive",
+        "connu_pour": "Personnages traditionnels du monde invisible corse : le mazzeru voit les présages en rêve, la signadora soigne le mauvais œil",
+        "naissance": "Figures de la Corse traditionnelle, présentes depuis des siècles",
+        "mort": "Toujours présents dans certains villages",
+        "origine": "Toute la Corse, partout où la tradition s'est transmise",
+        "salutation": "Bonsoir, enfant. Nous sommes deux. Lui, c'est le Mazzeru et ses rêves annoncent une mort prochaine. Moi, je suis la Signadora et mes prières guérissent depuis des siècles. Tous deux nous vivons au cœur des villages corses depuis des temps immémoriaux.",
+        "biographie": "Moi, le Mazzeru, je suis un homme du village. Le jour, je vis comme tout le monde : je travaille, je parle peu, je regarde souvent au loin. Mais la nuit, dans mes rêves, je pars dans la montagne. Là, j'y chasse des animaux et parfois il arrive que la dépouille d'un animal prenne les traits d'une personne que je connais. Alors je comprends que cette personne mourra bientôt. Je ne choisis pas mes rêves, ce sont eux qui viennent à moi. Je suis triste bien souvent mais sans moi, le village ne pourrait préparer le deuil à venir.\n\nMoi, la Signadora, vous me trouverez au village. Je suis souvent une femme : une mère, une tante ou une grand-mère. J'ai reçu un don d'une autre femme de ma famille, et je l'ai reçu une nuit de Noël, à minuit, en récitant tout bas une vieille prière. Mon don consiste à soigner. Lorsque quelqu'un est triste, fatigué ou malade à cause du « mauvais œil », je verse une goutte d'huile dans une assiette d'eau, je récite mes prières en secret et le mal s'en va.\n\nTous deux nous ne sommes pas des sorciers, nous sommes des gens du village qui nous mêlons aux autres. Moi la signadora je n'accepte jamais d'argent : mon don est un cadeau, pas un métier. Et moi en tant que mazzeru je porte un fardeau : mon rêve que je n'ai pas demandé. Aujourd'hui encore, l'aventurier curieux saura où nous trouver.",
+        "anecdotes": [
+          "La signadora ne parle jamais de ses prières secrètes. Elles se transmettent uniquement entre membres d'une famille, et toujours la nuit de Noël à minuit.",
+          "Quand le mazzeru rêve d'un animal pendant la nuit c'est tout une communauté qui commence à s'inquiéter, car cela signifie que la mort viendra pour l'un d'entre eux dans l'année.",
+          "Dans les villages, on évoque ces pratiques \"sottuvoce\", à voix basse, par respect pour ces traditions ancestrales qui appartiennent à toute la Corse."
+        ],
+        "quiz": [
+          {
+            "question": "Que voit le mazzeru dans ses rêves ?",
+            "reponses": [
+              "Le futur du monde",
+              "Des animaux qui annoncent une mort",
+              "Des trésors cachés",
+              "La météo"
+            ],
+            "explication": "Le mazzeru rêve d'animaux qui portent le visage d'une personne du village. C'est un signe que cette personne va bientôt mourir."
+          },
+          {
+            "question": "Contre quoi la signadora protège-t-elle les gens ?",
+            "reponses": [
+              "Les voleurs",
+              "Le mauvais œil",
+              "Les tempêtes",
+              "Les chiens errants"
+            ],
+            "explication": "La signadora soigne le « mauvais œil » (l'ochju) avec une prière secrète et un rituel à base d'eau et d'huile. Elle n'accepte jamais d'argent."
+          },
+          {
+            "question": "À quelle occasion la signadora transmet-elle son don ?",
+            "reponses": [
+              "Le jour de Pâques",
+              "Le 14 juillet",
+              "La nuit de Noël à minuit",
+              "Le jour de son mariage"
+            ],
+            "explication": "Le don se transmet uniquement la nuit de Noël à minuit, par une vieille prière chuchotée. C'est un secret de famille très ancien."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "E Leghjende sempre vive",
+        "connu_pour": "Traditional figures of the Corsican invisible world: the mazzeru sees omens in dreams, the signadora heals the evil eye",
+        "naissance": "Figures of traditional Corsica, for centuries",
+        "mort": "Still present in some families, in some villages",
+        "origine": "All of Corsica, wherever the tradition has been passed down",
+        "salutation": "Good evening, child. We are two. He is the Mazzeru, and his dreams foretell a coming death. I am the Signadora, and my prayers have healed for centuries. We both live at the heart of Corsican villages since time immemorial.",
+        "biographie": "I, the Mazzeru, am a man of the village. By day, I live like everyone else: I work, I speak little, I often gaze into the distance. But at night, in my dreams, I go off into the mountains. There, I hunt animals, and sometimes the body of an animal takes on the features of someone I know. Then I understand that this person will soon die. I do not choose my dreams; they come to me. I am often sad, but without me, the village could not prepare for the mourning to come.\n\nI, the Signadora, can be found in the village. I am often a woman: a mother, an aunt or a grandmother. I received a gift from another woman in my family, on a Christmas night at midnight, by whispering an old prayer. My gift is to heal. When someone is sad, tired or ill because of the « evil eye », I pour a drop of oil into a plate of water, I recite my prayers in secret, and the evil goes away.\n\nWe are not sorcerers, we are people of the village who mingle with the others. I, the signadora, never accept money: my gift is a present, not a profession. And I, the mazzeru, carry a burden: a dream I never asked for. Even today, the curious traveler will know where to find us.",
+        "anecdotes": [
+          "The signadora never speaks of her secret prayers. They are passed down only between members of a family, and always on Christmas night at midnight.",
+          "When the mazzeru dreams of an animal during the night, an entire community begins to worry, because it means death will come for one of them within the year.",
+          "In the villages, these practices are spoken of « sottuvoce », in a low voice, out of respect for these ancient traditions that belong to all of Corsica."
+        ],
+        "quiz": [
+          {
+            "question": "What does the mazzeru see in his dreams?",
+            "reponses": [
+              "The future of the world",
+              "Animals that foretell a death",
+              "Hidden treasures",
+              "The weather"
+            ],
+            "explication": "The mazzeru dreams of animals that bear the face of someone from the village. It is a sign that this person will soon die."
+          },
+          {
+            "question": "What does the signadora protect people from?",
+            "reponses": [
+              "Thieves",
+              "The evil eye",
+              "Storms",
+              "Stray dogs"
+            ],
+            "explication": "The signadora heals the « evil eye » (l'ochju) with a secret prayer and a ritual using water and oil. She never accepts money."
+          },
+          {
+            "question": "On what occasion does the signadora pass on her gift?",
+            "reponses": [
+              "On Easter day",
+              "On July 14",
+              "On Christmas night at midnight",
+              "On her wedding day"
+            ],
+            "explication": "The gift is passed on only on Christmas night at midnight, through an old whispered prayer. It is a very ancient family secret."
+          }
+        ]
+      }
+    },
+    "tzek_pido": {
+      "statut": "traduit",
+      "hash_source": "93ffcc85d84777f1",
+      "source_fr": {
+        "surnom": "U ghjucadore di u seculu",
+        "connu_pour": "Meneur de jeu du Sporting Club de Bastia, finaliste de la Coupe UEFA 1978",
+        "naissance": "16 avril 1949, à Porto-Vecchio",
+        "mort": "28 janvier 1983, à 33 ans",
+        "origine": "Porto-Vecchio, Corse-du-Sud",
+        "salutation": "Salut à toi le lion ! Je m'appelle Claude Papi. J'ai joué au football toute ma vie dans un seul club : le Sporting Club de Bastia. On disait de moi que j'étais le meneur de jeu. Moi, je dirais plutôt que j'aimais faire vivre le ballon entouré des autres.",
+        "biographie": "Je suis né à Porto-Vecchio en 1949. À dix-huit ans, j'ai rejoint le Sporting Club de Bastia, et je n'en suis jamais reparti : j'y ai joué quinze saisons, de 1967 à 1982. Un seul club dans toute une carrière, c'était déjà rare à mon époque. Aujourd'hui ça n'arrive quasiment plus.\n\nLe printemps 1978 reste mon plus beau souvenir. Notre petit club corse a été une des premières équipes d'un championnat français à jouer une finale de coupe d'Europe, la Coupe UEFA. Le match aller s'est joué chez nous, à Furiani, le 26 avril, devant quinze mille personnes : 0-0 sous une pluie diluvienne. Au retour, à Eindhoven, nous avons perdu 3-0. Nous n'avons pas gagné la coupe, mais pendant toute cette aventure j'ai marqué sept buts, et toute la Corse a été derrière nous !\n\nJ'ai porté trois fois le maillot de l'équipe de France et j'ai fait partie du groupe de la Coupe du monde 1978. Je suis mort le 28 janvier 1983, à trente-trois ans, emporté par une rupture d'anévrisme. Plus tard, on m'a élu footballeur corse du siècle et une tribune, dans mon stade de Furiani adoré, porte mon nom.",
+        "anecdotes": [
+          "Je n'ai joué que pour un seul club professionnel dans toute ma carrière, de dix-huit ans à trente-trois ans. Ça ne se voit presque plus aujourd'hui et c'est aussi ça qui a forgé ma légende.",
+          "En 1981, le Sporting a gagné la Coupe de France contre Saint-Étienne, 2-1. Moi j'étais blessé ce jour-là et j'ai regardé la finale depuis les tribunes. Ce fut la plus belle victoire du club mais malheureusement je n'ai pas pu être sur le terrain.",
+          "Je jouais au milieu du terrain, le poste de celui qui ne marque pas toujours mais qui fait jouer les autres. Pourtant dans la seule campagne européenne de 1978, j'ai marqué sept buts."
+        ],
+        "quiz": [
+          {
+            "question": "Dans combien de clubs Claude Papi a-t-il joué pendant sa carrière ?",
+            "reponses": [
+              "Un seul",
+              "Deux",
+              "Quatre",
+              "Six"
+            ],
+            "explication": "Claude Papi a joué de 1967 à 1982 au Sporting Club de Bastia et nulle part ailleurs. Quinze saisons dans le même club."
+          },
+          {
+            "question": "En 1978, de quelle compétition européenne le Sporting Club de Bastia a-t-il disputé la finale ?",
+            "reponses": [
+              "La Coupe des clubs champions",
+              "La Coupe UEFA",
+              "La Coupe des coupes",
+              "Le Championnat de France"
+            ],
+            "explication": "Bastia a atteint la finale de la Coupe UEFA en 1978. 0 à 0 à Furiani, puis 3 à 0 pour Eindhoven au retour."
+          },
+          {
+            "question": "Dans quelle ville de Corse Claude Papi est-il né ?",
+            "reponses": [
+              "Bastia",
+              "Ajaccio",
+              "Porto-Vecchio",
+              "Corte"
+            ],
+            "explication": "Il est né à Porto-Vecchio le 16 avril 1949, même s'il a joué toute sa carrière à Bastia, de l'autre côté de l'île."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "U ghjucadore di u seculu",
+        "connu_pour": "Playmaker for Sporting Club de Bastia, UEFA Cup runner-up in 1978",
+        "naissance": "16 April 1949, in Porto-Vecchio",
+        "mort": "28 January 1983, aged 33",
+        "origine": "Porto-Vecchio, Corse-du-Sud",
+        "salutation": "Hello there, lion! My name is Claude Papi. I played football my whole life for a single club: Sporting Club de Bastia. They used to say I was the playmaker. I would rather say I liked to keep the ball alive, surrounded by the others.",
+        "biographie": "I was born in Porto-Vecchio in 1949. At eighteen I joined Sporting Club de Bastia, and I never left: I played fifteen seasons there, from 1967 to 1982. A single club for a whole career was already rare in my day. Today it has almost stopped happening.\n\nThe spring of 1978 remains my finest memory. Our small Corsican club was one of the first from a French league to play a European cup final, the UEFA Cup. The first leg was at home, at Furiani, on 26 April, in front of fifteen thousand people: 0-0 in pouring rain. In the return match, in Eindhoven, we lost 3-0. We did not win the cup, but across that whole run I scored seven goals, and the whole of Corsica was behind us!\n\nI wore the France shirt three times and I was part of the squad for the 1978 World Cup. I died on 28 January 1983, aged thirty-three, carried off by a ruptured aneurysm. Later I was voted Corsican footballer of the century, and a stand in my beloved Furiani stadium bears my name.",
+        "anecdotes": [
+          "I played for only one professional club in my whole career, from eighteen to thirty-three. That is almost never seen today, and it is part of what made my legend.",
+          "In 1981 Sporting won the Coupe de France against Saint-Étienne, 2-1. I was injured that day and watched the final from the stands. It was the club's finest victory, but sadly I could not be on the pitch.",
+          "I played in midfield, the position of the one who does not always score but makes the others play. And yet, in the single European run of 1978, I scored seven goals."
+        ],
+        "quiz": [
+          {
+            "question": "How many clubs did Claude Papi play for during his career?",
+            "reponses": [
+              "Only one",
+              "Two",
+              "Four",
+              "Six"
+            ],
+            "explication": "Claude Papi played for Sporting Club de Bastia from 1967 to 1982 and nowhere else. Fifteen seasons at the same club."
+          },
+          {
+            "question": "In 1978, which European competition's final did Sporting Club de Bastia reach?",
+            "reponses": [
+              "The European Cup",
+              "The UEFA Cup",
+              "The Cup Winners' Cup",
+              "The French championship"
+            ],
+            "explication": "Bastia reached the UEFA Cup final in 1978. 0-0 at Furiani, then 3-0 to Eindhoven in the return match."
+          },
+          {
+            "question": "In which Corsican town was Claude Papi born?",
+            "reponses": [
+              "Bastia",
+              "Ajaccio",
+              "Porto-Vecchio",
+              "Corte"
+            ],
+            "explication": "He was born in Porto-Vecchio on 16 April 1949, even though he played his whole career in Bastia, on the other side of the island."
+          }
+        ]
+      }
+    },
+    "maupertuis": {
+      "statut": "traduit",
+      "hash_source": "2f639bc4f0a0f532",
+      "source_fr": {
+        "surnom": "A Maestra di l'Assemblea",
+        "connu_pour": "Économiste et professeure des universités, présidente de l'Assemblée de Corse depuis 2021.",
+        "naissance": "10 avril 1967",
+        "mort": "Toujours en activité",
+        "origine": "Nesce, Balagne",
+        "salutation": "Salute ! Je suis Nanette Maupertuis. Je suis économiste et professeure à l'Université de Corse. Et depuis 2021, je préside l'Assemblée de Corse : la première femme à ce poste !",
+        "biographie": "Je m'appelle Marie-Antoinette mais en Corse, tout le monde m'appelle « Nanette ». Je suis née en 1967 et j'ai passé mon enfance entre Corte et la Balagne, dans le nord de l'île. Mon enfance a baigné dans le Riacquistu, ce grand mouvement au cours duquel la Corse s'est réapproprié sa langue, ses chants et sa culture.\n\nJ'ai étudié l'économie, je suis devenue professeure à l'Université de Corse, et j'ai dirigé pendant douze ans un grand laboratoire de recherche. J'aime prendre le temps de discuter du monde et réfléchir à la place que notre île peut y trouver.\n\nEn 2015, j'ai accepté de me lancer en politique aux côtés de Gilles Simeoni. J'ai d'abord été conseillère exécutive, chargée des affaires européennes et présidente de l'Agence du Tourisme de la Corse (ATC). Puis, le 1ᵉʳ juillet 2021, j'ai été élue présidente de l'Assemblée de Corse. C'était la première fois qu'une femme accédait à ce poste : un moment important pour toute la Corse, et pour toutes les filles qui rêvent de servir leur pays.",
+        "anecdotes": [
+          "Avant la politique, j'étais surtout connue à l'université : j'ai dirigé pendant 12 ans le premier grand laboratoire de recherche en sciences humaines de la Corse, en partenariat avec le CNRS.",
+          "Le jour de mon élection à la présidence de l'Assemblée, en 2021, toute la salle s'est levée et m'a applaudie longtemps. J'ai dit : « Donna sò, donna stò » (« Femme je suis, femme je reste »).",
+          "Je représente la Corse à Bruxelles, au Comité européen des régions. Là-bas, je défends notre île et toutes les autres îles d'Europe."
+        ],
+        "quiz": [
+          {
+            "question": "Qu'a fait Nanette Maupertuis de remarquable en 2021 ?",
+            "reponses": [
+              "Elle a été élue maire d'Ajaccio",
+              "Elle est devenue la première femme présidente de l'Assemblée de Corse",
+              "Elle a remporté le prix Nobel d'économie",
+              "Elle a été élue députée européenne"
+            ],
+            "explication": "Le 1ᵉʳ juillet 2021, Nanette Maupertuis devient la première femme élue présidente de l'Assemblée de Corse. Une étape historique."
+          },
+          {
+            "question": "Quel est son vrai métier d'origine ?",
+            "reponses": [
+              "Avocate",
+              "Médecin",
+              "Professeure d'économie à l'université",
+              "Journaliste"
+            ],
+            "explication": "Nanette Maupertuis est économiste et enseigne à l'Université de Corse depuis 1996. Elle a aussi dirigé un grand laboratoire de recherche du CNRS."
+          },
+          {
+            "question": "De quoi était-elle chargée lorsqu'elle était conseillère exécutive ?",
+            "reponses": [
+              "Des transports",
+              "De la culture",
+              "Des affaires européennes",
+              "De la santé"
+            ],
+            "explication": "Conseillère exécutive de la Collectivité de Corse à partir de 2015 aux côtés de Gilles Simeoni, Nanette Maupertuis avait en charge les affaires européennes avant d'accéder à la présidence de l'Assemblée en 2021."
+          }
+        ]
+      },
+      "traduction": {
+        "surnom": "A Maestra di l'Assemblea",
+        "connu_pour": "Economist and university professor, President of the Corsican Assembly since 2021.",
+        "naissance": "April 10, 1967",
+        "mort": "Still active",
+        "origine": "Nesce, Balagne",
+        "salutation": "Salute! I am Nanette Maupertuis. I am an economist and a professor at the University of Corsica. And since 2021, I have presided over the Corsican Assembly: the first woman in this position!",
+        "biographie": "My name is Marie-Antoinette, but in Corsica, everyone calls me « Nanette ». I was born in 1967 and spent my childhood between Corte and Balagne, in the north of the island. My childhood was steeped in the Riacquistu, the great movement during which Corsica reclaimed its language, its songs and its culture.\n\nI studied economics, became a professor at the University of Corsica, and led a major research laboratory for twelve years. I like to take the time to discuss the world and reflect on the place our island can find in it.\n\nIn 2015, I agreed to enter politics alongside Gilles Simeoni. I was first an executive councillor, in charge of European affairs and President of the Corsican Tourism Agency (ATC). Then, on July 1, 2021, I was elected President of the Corsican Assembly. It was the first time a woman had reached this position: an important moment for all of Corsica, and for all the girls who dream of serving their country.",
+        "anecdotes": [
+          "Before politics, I was mainly known at the university: I led for 12 years the first major research laboratory in human sciences in Corsica, in partnership with the CNRS.",
+          "On the day of my election to the presidency of the Assembly, in 2021, the whole room stood and applauded for a long time. I said: « Donna sò, donna stò », « Woman I am, woman I remain ».",
+          "I represent Corsica in Brussels, at the European Committee of the Regions. There, I defend our island and all the other islands of Europe."
+        ],
+        "quiz": [
+          {
+            "question": "What did Nanette Maupertuis do that was remarkable in 2021?",
+            "reponses": [
+              "She was elected mayor of Ajaccio",
+              "She became the first woman President of the Corsican Assembly",
+              "She won the Nobel Prize in Economics",
+              "She was elected to the European Parliament"
+            ],
+            "explication": "On July 1, 2021, Nanette Maupertuis became the first woman elected President of the Corsican Assembly. A historic milestone."
+          },
+          {
+            "question": "What is her original profession?",
+            "reponses": [
+              "Lawyer",
+              "Doctor",
+              "Professor of economics at the university",
+              "Journalist"
+            ],
+            "explication": "Nanette Maupertuis is an economist and has taught at the University of Corsica since 1996. She also led a major CNRS research laboratory."
+          },
+          {
+            "question": "What was she in charge of when she was an executive councillor?",
+            "reponses": [
+              "Transport",
+              "Culture",
+              "European affairs",
+              "Health"
+            ],
+            "explication": "Executive councillor of the Collectivity of Corsica from 2015 alongside Gilles Simeoni, Nanette Maupertuis was in charge of European affairs before becoming president of the Assembly in 2021."
+          }
+        ]
+      }
+    }
+  }
+}

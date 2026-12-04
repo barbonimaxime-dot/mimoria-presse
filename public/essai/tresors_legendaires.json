@@ -1,0 +1,209 @@
+{
+  "_meta": {
+    "patch": 30,
+    "description": "20 trésors légendaires régionaux (2 par région). 15% de chance de découverte par mission éligible, avec pity garanti à la 10e mission éligible sans drop (cf. S39-30w). Sous-section Corsicadex 'Trésors / Vitrine'.",
+    "tauxApparition": 0.15
+  },
+  "tresors": [
+    {
+      "id": "tresor_capi_corsu",
+      "regionId": "capi_corsu",
+      "nomCorse": "A Ricetta di u Cap Corse Mattei",
+      "nomFr": "La recette du Cap Corse Mattei",
+      "epoque": "RATTACHEMENT",
+      "histoireCourte": "La formule originale du célèbre apéritif aux herbes du maquis, cachée au XIXᵉ siècle pour la protéger des contrefacteurs.",
+      "histoireComplete": "La formule originale du célèbre apéritif aux herbes du maquis, cachée au XIXᵉ siècle pour la protéger des contrefacteurs.",
+      "histoireCourte_co": "A formula uriginale di u famosu aperitivu à l'erbe di a machja, piattata à u XIXu seculu per prutege la da i falsificatori."
+    },
+    {
+      "id": "tresor_bastia_nebbiu",
+      "regionId": "bastia_nebbiu",
+      "nomCorse": "A Maglietta di Claude Papi",
+      "nomFr": "Le maillot de Claude Papi",
+      "epoque": "AUJOURD_HUI",
+      "histoireCourte": "Le maillot mythique du SCB 1978, porté par Claude Papi en finale de la Coupe UEFA.",
+      "histoireComplete": "Le maillot mythique du SCB 1978, porté par Claude Papi en finale de la Coupe UEFA.",
+      "histoireCourte_co": "A maglia mitica di u SCB 1978, purtata da Claude Papi in finale di a Cuppa UEFA."
+    },
+    {
+      "id": "tresor_balagna",
+      "regionId": "balagna",
+      "nomCorse": "U Martellu di u Diavule",
+      "nomFr": "Le marteau du Diable",
+      "epoque": "MOYEN_AGE",
+      "histoireCourte": "L'arme du Démon, abandonnée au Capu Tafunatu après son défi à saint Martin.",
+      "histoireComplete": "L'arme du Démon, abandonnée au Capu Tafunatu après son défi à saint Martin.",
+      "histoireCourte_co": "L'arma di u Diavule, abbandunata à u Capu Tafunatu dopu avè sfidatu à San Martinu."
+    },
+    {
+      "id": "tresor_castagniccia",
+      "regionId": "castagniccia",
+      "nomCorse": "A Custituzione di Pasquale Paoli",
+      "nomFr": "La Constitution de Pasquale Paoli",
+      "epoque": "PASCAL_PAOLI",
+      "histoireCourte": "L'original signé en 1755 à Corte, mis à l'abri à Morosaglia avant l'exil du Babbu di a Patria.",
+      "histoireComplete": "L'original signé en 1755 à Corte, mis à l'abri à Morosaglia avant l'exil du Babbu di a Patria.",
+      "histoireCourte_co": "L'uriginale firmatu in u 1755 in Corti, piattatu in Merusaglia nanzu à l'esiliu di u Babbu di a Patria."
+    },
+    {
+      "id": "tresor_centru_corsica",
+      "regionId": "centru_corsica",
+      "nomCorse": "A Spada di Latu di Gaffory",
+      "nomFr": "L'épée de Gaffory",
+      "epoque": "PASCAL_PAOLI",
+      "histoireCourte": "L'épée du Général Gaffory, prédécesseur de Pasquale Paoli, assassiné à Corte en 1753.",
+      "histoireComplete": "L'épée du Général Gaffory, prédécesseur de Pasquale Paoli, assassiné à Corte en 1753.",
+      "histoireCourte_co": "A spada di u Generale Gaffory, predecessore di Pasquale Paoli, assassinatu in Corti in u 1753."
+    },
+    {
+      "id": "tresor_dui_sevi_sorru",
+      "regionId": "dui_sevi_sorru",
+      "nomCorse": "U Core Persu di Piana",
+      "nomFr": "Le cœur perdu de Piana",
+      "epoque": "ANTIQUITE",
+      "histoireCourte": "Le cœur perdu de Piana, arraché autrefois à ses Calanche chéries.",
+      "histoireComplete": "Le cœur perdu de Piana, arraché autrefois à ses Calanche chéries.",
+      "histoireCourte_co": "U core persu di Piana, strappatu tandu à e so Calanche care."
+    },
+    {
+      "id": "tresor_pieghja_urientale",
+      "regionId": "pieghja_urientale",
+      "nomCorse": "A Curona di u Rè Tiadoru",
+      "nomFr": "La couronne du roi Théodore",
+      "epoque": "RESISTENZA",
+      "histoireCourte": "La couronne improvisée du sacre d'Alesani, en 1736, ultime souvenir d'un règne de huit mois.",
+      "histoireComplete": "La couronne improvisée du sacre d'Alesani, en 1736, ultime souvenir d'un règne de huit mois.",
+      "histoireCourte_co": "A curona impruvisata di u sacru d'Alesani, in u 1736, ultimu ricordu di un regnu d'ottu mesi."
+    },
+    {
+      "id": "tresor_paese_aiaccinu",
+      "regionId": "paese_aiaccinu",
+      "nomCorse": "U Tesoru di Lava",
+      "nomFr": "Le trésor de Lava",
+      "epoque": "ANTIQUITE",
+      "histoireCourte": "L'or romain du IIIᵉ siècle, échappé du golfe d'Ajaccio en 1985 entre les mains de chasseurs clandestins.",
+      "histoireComplete": "L'or romain du IIIᵉ siècle, échappé du golfe d'Ajaccio en 1985 entre les mains de chasseurs clandestins.",
+      "histoireCourte_co": "L'oru rumanu di u IIIzu seculu, sparitu da u golfu d'Aiacciu in u 1985 inde e mane di cacciadori clandestini."
+    },
+    {
+      "id": "tresor_taravu_valincu",
+      "regionId": "taravu_valincu",
+      "nomCorse": "A Croce di u Primu Catenacciu",
+      "nomFr": "La croix du premier Catenacciu",
+      "epoque": "MOYEN_AGE",
+      "histoireCourte": "La croix du tout premier Pénitent de Sartène, transmise depuis le Moyen Âge dans le plus grand secret.",
+      "histoireComplete": "La croix du tout premier Pénitent de Sartène, transmise depuis le Moyen Âge dans le plus grand secret.",
+      "histoireCourte_co": "A croce di u primissimu Penitente di Sartè, trasmessa dapoi u Medievu in u più grande secretu."
+    },
+    {
+      "id": "tresor_avretu_alta_rocca",
+      "regionId": "avretu_alta_rocca",
+      "nomCorse": "L'Arnesi di l'Aragunesi",
+      "nomFr": "Les outils des Aragonais",
+      "epoque": "MOYEN_AGE",
+      "histoireCourte": "Les pics enchantés qui ont creusé en une nuit l'escalier de Bonifacio, en 1420.",
+      "histoireComplete": "Les pics enchantés qui ont creusé en une nuit l'escalier de Bonifacio, en 1420.",
+      "histoireCourte_co": "I pichi incantati chì anu scavatu in una notte a scala di Bonifaziu, in u 1420."
+    },
+    {
+      "id": "tresor_capi_corsu_capazza",
+      "regionId": "capi_corsu",
+      "nomCorse": "U Ballone d'aria di Lavighju Capazza",
+      "nomFr": "Le ballon dirigeable de Louis Capazza",
+      "epoque": "GUERRES_MONDIALES",
+      "histoireCourte": "Le ballon dirigeable de Louis Capazza, aéronaute bastiais qui accomplit la première traversée Marseille-Corse en 1886, atterrissant près de Capraia.",
+      "histoireComplete": "Le ballon dirigeable de Louis Capazza, aéronaute bastiais qui accomplit la première traversée Marseille-Corse en 1886, atterrissant près de Capraia.",
+      "histoireCourte_co": "U ballò dirigibile di Lavighju Capazza, aeronautu bastiacciu chì cumpì a prima traversata Marseglia-Corsica in u 1886, atterrendu vicinu à Capraia."
+    },
+    {
+      "id": "tresor_bastia_nebbiu_nelson",
+      "regionId": "bastia_nebbiu",
+      "nomCorse": "A Banda nant'à l'ochju di l'Amiragliu Nelson",
+      "nomFr": "Le cache-œil de l'Amiral Nelson",
+      "epoque": "RATTACHEMENT",
+      "histoireCourte": "Bandeau porté par Horatio Nelson après la perte de son œil droit lors du siège de Calvi en 1794, tombé pendant ses campagnes dans le golfe de Saint-Florent.",
+      "histoireComplete": "Bandeau porté par Horatio Nelson après la perte de son œil droit lors du siège de Calvi en 1794, tombé pendant ses campagnes dans le golfe de Saint-Florent.",
+      "histoireCourte_co": "Banda purtata da Horatio Nelson dopu à a perdita di u so ochju drittu durante l'assediu di Calvi in u 1794, cascatu durante e so campagne in u golfu di San Fiurenzu."
+    },
+    {
+      "id": "tresor_balagna_colomb",
+      "regionId": "balagna",
+      "nomCorse": "U Cumpassu di Cristofanu Culombu",
+      "nomFr": "Le compas de Christophe Colomb",
+      "epoque": "MOYEN_AGE",
+      "histoireCourte": "Compas marin attribué à Christophe Colomb, dont la légende calvaise affirme la naissance à Calvi en 1451, sous l'inscription « Civitas Calvi semper fidelis ».",
+      "histoireComplete": "Compas marin attribué à Christophe Colomb, dont la légende calvaise affirme la naissance à Calvi en 1451, sous l'inscription « Civitas Calvi semper fidelis ».",
+      "histoireCourte_co": "Bussula marina attribuita à Cristofanu Culombu, chì a legenda calvese n'affirma a nascita in Calvi in u 1451, sottu à l'iscrizzione « Civitas Calvi semper fidelis »."
+    },
+    {
+      "id": "tresor_castagniccia_colomba",
+      "regionId": "castagniccia",
+      "nomCorse": "U Manuscrittu di Colomba",
+      "nomFr": "Le manuscrit de Colomba",
+      "epoque": "RATTACHEMENT",
+      "histoireCourte": "Brouillon manuscrit de « Colomba », la nouvelle de Prosper Mérimée publiée en 1840, qui révéla à toute l'Europe la culture corse de la vendetta et du chant funèbre.",
+      "histoireComplete": "Brouillon manuscrit de « Colomba », la nouvelle de Prosper Mérimée publiée en 1840, qui révéla à toute l'Europe la culture corse de la vendetta et du chant funèbre.",
+      "histoireCourte_co": "Manuscrittu di « Colomba », a nuvella di Prosper Mérimée publicata in u 1840, chì palisò à l'Auropa sana a cultura corsa di a vindetta è di u lamentu."
+    },
+    {
+      "id": "tresor_centru_corsica_diamants",
+      "regionId": "centru_corsica",
+      "nomCorse": "I Diamanti di a Fata di u Cintu",
+      "nomFr": "Les diamants de la fée du Cinto",
+      "epoque": "AUJOURD_HUI",
+      "histoireCourte": "Cristaux étincelants d'une grotte au sommet du Monte Cintu (2 706 m). La légende dit qu'une fée les transforma en eau pour donner au roi d'Albertacce le lac glaciaire qui sommeille à 1 km du sommet.",
+      "histoireComplete": "Cristaux étincelants d'une grotte au sommet du Monte Cintu (2 706 m). La légende dit qu'une fée les transforma en eau pour donner au roi d'Albertacce le lac glaciaire qui sommeille à 1 km du sommet.",
+      "histoireCourte_co": "Cristalli spampillulenti di una grotta in cima à u Cintu (2 706 m). A legenda dice chì una fata i trasfurmò in acqua per dà à u rè d'Albertacce u lavu di ghjacciu chì dorme à 1 km da a cima."
+    },
+    {
+      "id": "tresor_dui_sevi_sorru_guagno",
+      "regionId": "dui_sevi_sorru",
+      "nomCorse": "L'Acqua magica di i Bagni Guagnesi",
+      "nomFr": "L'eau magique de Guagno-les-Bains",
+      "epoque": "RIACQUISTU",
+      "histoireCourte": "Fiole d'eau thermale prélevée à la source de Guagno-les-Bains, station de la Pieve di u Sorru réputée pour guérir maux et fièvres depuis le XVIIIᵉ siècle.",
+      "histoireComplete": "Fiole d'eau thermale prélevée à la source de Guagno-les-Bains, station de la Pieve di u Sorru réputée pour guérir maux et fièvres depuis le XVIIIᵉ siècle.",
+      "histoireCourte_co": "Bucetta d'acqua termale pigliata à a surgente di i bagni guagnesi, stazione di a Pieve di u Sorru rinumata per guarì mali è frebbe dapoi u XVIIIesimu seculu."
+    },
+    {
+      "id": "tresor_pieghja_urientale_coli",
+      "regionId": "pieghja_urientale",
+      "nomCorse": "U Cascu di l'aviatore François Coli",
+      "nomFr": "Le casque d'aviateur de François Coli",
+      "epoque": "GUERRES_MONDIALES",
+      "histoireCourte": "Casque de François Coli, aviateur d'origine bastiaise disparu en 1927 avec Nungesser à bord de « L'Oiseau Blanc » lors de la tentative de traversée Paris–New York.",
+      "histoireComplete": "Casque de François Coli, aviateur d'origine bastiaise disparu en 1927 avec Nungesser à bord de « L'Oiseau Blanc » lors de la tentative de traversée Paris–New York.",
+      "histoireCourte_co": "Cascu di François Coli, aviatore d'origine bastiaccia sparitu in u 1927 cù Nungesser à bordu di « L'Oiseau Blanc » durante u tentativu di traversata Parigi-New York."
+    },
+    {
+      "id": "tresor_paese_aiaccinu_bicorne",
+      "regionId": "paese_aiaccinu",
+      "nomCorse": "U Cappellu bicornu di Napuleone",
+      "nomFr": "Le bicorne de Napoléon",
+      "epoque": "RATTACHEMENT",
+      "histoireCourte": "Chapeau bicorne de Napoléon Bonaparte, né à Ajaccio en 1769, devenu Empereur des Français en 1804. Pièce mythique de la légende impériale.",
+      "histoireComplete": "Chapeau bicorne de Napoléon Bonaparte, né à Ajaccio en 1769, devenu Empereur des Français en 1804. Pièce mythique de la légende impériale.",
+      "histoireCourte_co": "Cappellu bicornu di Napuleone Bonaparte, natu in Aiacciu in u 1769, diventatu Imperatore di i Francesi in u 1804. Pezzu miticu di a legenda imperiale."
+    },
+    {
+      "id": "tresor_taravu_valincu_coty",
+      "regionId": "taravu_valincu",
+      "nomCorse": "A Bucetta di Prufume di Francescu Coty",
+      "nomFr": "Le flacon de parfum de François Coty",
+      "epoque": "GUERRES_MONDIALES",
+      "histoireCourte": "Flacon original signé par François Coty (1874-1934), parfumeur ajaccien qui révolutionna l'industrie du parfum au début du XXᵉ siècle et amassa une fortune colossale.",
+      "histoireComplete": "Flacon original signé par François Coty (1874-1934), parfumeur ajaccien qui révolutionna l'industrie du parfum au début du XXᵉ siècle et amassa une fortune colossale.",
+      "histoireCourte_co": "Bucetta uriginale firmata da Francescu Coty (1874-1934), prufumieru aiaccinu chì rivuluziunò l'industria di u prufume à u principiu di u XXesimu seculu è accumulò una furtuna culussale."
+    },
+    {
+      "id": "tresor_avretu_alta_rocca_peigne",
+      "regionId": "avretu_alta_rocca",
+      "nomCorse": "U Pettinu in ossu di a Donna di Bunifaziu",
+      "nomFr": "Le peigne en os de la Dame de Bonifacio",
+      "epoque": "PREHISTOIRE",
+      "histoireCourte": "Le peigne de la Donna di Bunifaziu, la plus ancienne habitante connue de Corse.",
+      "histoireComplete": "Le peigne de la Donna di Bunifaziu, la plus ancienne habitante connue de Corse.",
+      "histoireCourte_co": "U pettine di a Donna di Bunifaziu, a più antica abitante cunnisciuta di Corsica."
+    }
+  ]
+}

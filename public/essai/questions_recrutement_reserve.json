@@ -1,0 +1,212 @@
+[
+  {
+    "id": "lang_001",
+    "categorie": "LANGUE",
+    "questionFr": "Comment dit-on « bonjour » en corse ?",
+    "questionCo": "Cumu si dice « bonjour » in corsu?",
+    "reponses": [
+      "Bona notte",
+      "Bonghjornu",
+      "Saluta",
+      "Avè"
+    ],
+    "reponsesCo": [
+      "Bona notte",
+      "Bonghjornu",
+      "Saluta",
+      "Avè"
+    ],
+    "bonneReponse": 1,
+    "explicationFr": "",
+    "explicationCo": ""
+  },
+  {
+    "id": "lang_002",
+    "categorie": "LANGUE",
+    "questionFr": "Que signifie le mot corse « isula » ?",
+    "questionCo": "Chì vole dì a parolla corsa « isula »?",
+    "reponses": [
+      "Montagne",
+      "Île",
+      "Rivière",
+      "Forêt"
+    ],
+    "reponsesCo": [
+      "Muntagna",
+      "Isula",
+      "Fiume",
+      "Machja"
+    ],
+    "bonneReponse": 1,
+    "explicationFr": "",
+    "explicationCo": ""
+  },
+  {
+    "id": "lang_004",
+    "categorie": "LANGUE",
+    "questionFr": "Que signifie « u monte » en corse ?",
+    "questionCo": "Chì vole dì « u monte » in corsu?",
+    "reponses": [
+      "La mer",
+      "La montagne",
+      "Le vent",
+      "La pluie"
+    ],
+    "reponsesCo": [
+      "U mare",
+      "A muntagna",
+      "U ventu",
+      "A piova"
+    ],
+    "bonneReponse": 1,
+    "explicationFr": "",
+    "explicationCo": ""
+  },
+  {
+    "id": "lang_006",
+    "categorie": "LANGUE",
+    "questionFr": "Comment dit-on « la maison » en corse ?",
+    "questionCo": "Cumu si dice « a casa » in corsu?",
+    "reponses": [
+      "A strada",
+      "A casa",
+      "A scola",
+      "A chjesa"
+    ],
+    "reponsesCo": [
+      "A strada",
+      "A casa",
+      "A scola",
+      "A ghjesgia"
+    ],
+    "bonneReponse": 1,
+    "explicationFr": "",
+    "explicationCo": ""
+  },
+  {
+    "id": "lang_009",
+    "categorie": "LANGUE",
+    "questionFr": "Que signifie « a tarra » en corse ?",
+    "questionCo": "Chì vole dì « a tarra » in corsu?",
+    "reponses": [
+      "Le ciel",
+      "La mer",
+      "La terre",
+      "Le feu"
+    ],
+    "reponsesCo": [
+      "U celu",
+      "U mare",
+      "A terra",
+      "U focu"
+    ],
+    "bonneReponse": 2,
+    "explicationFr": "",
+    "explicationCo": ""
+  },
+  {
+    "id": "lang_010",
+    "categorie": "LANGUE",
+    "questionFr": "Comment dit-on « enfant » en corse ?",
+    "questionCo": "Cumu si dice « enfant » in corsu?",
+    "reponses": [
+      "Zitellu",
+      "Vechju",
+      "Omu",
+      "Donna"
+    ],
+    "reponsesCo": [
+      "Zitellu",
+      "Vechju",
+      "Omu",
+      "Donna"
+    ],
+    "bonneReponse": 0,
+    "explicationFr": "",
+    "explicationCo": ""
+  },
+  {
+    "id": "lang_011",
+    "categorie": "LANGUE",
+    "questionFr": "Que signifie « u sole » en corse ?",
+    "questionCo": "Chì vole dì « u sole » in corsu?",
+    "reponses": [
+      "La lune",
+      "Le soleil",
+      "L'étoile",
+      "Le nuage"
+    ],
+    "reponsesCo": [
+      "A luna",
+      "U sole",
+      "A stella",
+      "U nivulu"
+    ],
+    "bonneReponse": 1,
+    "explicationFr": "",
+    "explicationCo": ""
+  },
+  {
+    "id": "lang_015",
+    "categorie": "LANGUE",
+    "questionFr": "Que signifie « u mare » en corse ?",
+    "questionCo": "Chì vole dì « u mare » in corsu?",
+    "reponses": [
+      "La montagne",
+      "La forêt",
+      "La mer",
+      "Le lac"
+    ],
+    "reponsesCo": [
+      "A muntagna",
+      "A furesta",
+      "U mare",
+      "U lavu"
+    ],
+    "bonneReponse": 2,
+    "explicationFr": "",
+    "explicationCo": ""
+  },
+  {
+    "id": "lang_017",
+    "categorie": "LANGUE",
+    "questionFr": "Comment dit-on « le pain » en corse ?",
+    "questionCo": "Cumu si dice « le pain » in corsu?",
+    "reponses": [
+      "U vinu",
+      "U pane",
+      "U latte",
+      "U pesciu"
+    ],
+    "reponsesCo": [
+      "U vinu",
+      "U pane",
+      "U latte",
+      "U pesciu"
+    ],
+    "bonneReponse": 1,
+    "explicationFr": "",
+    "explicationCo": ""
+  },
+  {
+    "id": "lang_020",
+    "categorie": "LANGUE",
+    "questionFr": "Que signifie « u ventu » en corse ?",
+    "questionCo": "Chì vole dì « u ventu » in corsu?",
+    "reponses": [
+      "La pluie",
+      "La neige",
+      "Le vent",
+      "L'orage"
+    ],
+    "reponsesCo": [
+      "A piova",
+      "A neve",
+      "U ventu",
+      "A timpesta"
+    ],
+    "bonneReponse": 2,
+    "explicationFr": "",
+    "explicationCo": ""
+  }
+]

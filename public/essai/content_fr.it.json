@@ -1,0 +1,968 @@
+{
+  "_meta": {
+    "langue": "it",
+    "source": "content_fr.json"
+  },
+  "entrees": {
+    "prehistoire_intro": {
+      "statut": "traduit",
+      "hash_source": "2c57d35440b57356",
+      "source_fr": {
+        "titre": "La Corse préhistorique",
+        "contenu": "Les premiers habitants de la Corse sont arrivés il y a environ 9000 ans, à la fin de la dernière période glaciaire. Ces hommes et femmes venaient probablement d'Italie en traversant la mer sur des radeaux. Ils s'installèrent dans les grottes et les abris naturels de l'île.",
+        "quiz": {
+          "question": "Il y a combien d'années environ les premiers hommes sont-ils arrivés en Corse ?",
+          "reponses": [
+            "2000 ans",
+            "5000 ans",
+            "9000 ans",
+            "50000 ans"
+          ],
+          "explication": "Les fouilles archéologiques montrent une présence humaine en Corse depuis environ 9000 ans avant J.-C."
+        }
+      },
+      "traduction": {
+        "titre": "La Corsica preistorica",
+        "contenu": "I primi abitanti della Corsica arrivarono circa 9000 anni fa, alla fine dell'ultima era glaciale. Questi uomini e donne venivano probabilmente dall'Italia attraversando il mare su zattere. Si stabilirono nelle grotte e nei ripari naturali dell'isola.",
+        "quiz": {
+          "question": "Quanti anni fa circa arrivarono i primi uomini in Corsica ?",
+          "reponses": [
+            "2000 anni",
+            "5000 anni",
+            "9000 anni",
+            "50000 anni"
+          ],
+          "explication": "Gli scavi archeologici mostrano una presenza umana in Corsica da circa 9000 anni prima di Cristo."
+        }
+      }
+    },
+    "filitosa": {
+      "statut": "traduit",
+      "hash_source": "6896fe988297b8ad",
+      "source_fr": {
+        "titre": "Filitosa, les statues-menhirs",
+        "contenu": "Il y a environ 6 000 ans, les habitants de Corse dressèrent de grandes pierres appelées menhirs. À Filitosa, dans le sud de l'île, on trouve l'un des plus beaux ensembles d'Europe. Beaucoup plus tard, vers 1500 av. J.-C., certains de ces menhirs furent retaillés pour y graver des visages, des épées et des poignards : ils devinrent alors des « statues-menhirs », uniques au monde.",
+        "quiz": {
+          "question": "À Filitosa, comment certains menhirs ont-ils été transformés au fil du temps ?",
+          "reponses": [
+            "Ils ont été cassés en pièces",
+            "Ils ont été retaillés pour y graver visages et armes",
+            "Ils ont été repeints en plusieurs couleurs",
+            "Ils ont été déplacés vers la côte"
+          ],
+          "explication": "Plusieurs millénaires après leur érection, certains menhirs de Filitosa ont été retaillés pour y graver des visages, des épées et des poignards : ce sont les statues-menhirs anthropomorphes (vers 1500 av. J.-C.)."
+        }
+      },
+      "traduction": {
+        "titre": "Filitosa, le statue-menhir",
+        "contenu": "Circa 6 000 anni fa, gli abitanti della Corsica eressero grandi pietre chiamate menhir. A Filitosa, nel sud dell'isola, si trova uno dei più bei complessi d'Europa. Molto più tardi, verso il 1500 a.C., alcuni di questi menhir furono riscolpiti per incidervi volti, spade e pugnali: divennero così le « statue-menhir », uniche al mondo.",
+        "quiz": {
+          "question": "A Filitosa, come sono stati trasformati alcuni menhir nel corso del tempo ?",
+          "reponses": [
+            "Sono stati rotti in pezzi",
+            "Sono stati riscolpiti per incidervi volti e armi",
+            "Sono stati ridipinti in vari colori",
+            "Sono stati spostati verso la costa"
+          ],
+          "explication": "Vari millenni dopo la loro erezione, alcuni menhir di Filitosa sono stati riscolpiti per incidervi volti, spade e pugnali: sono le statue-menhir antropomorfe (verso il 1500 a.C.)."
+        }
+      }
+    },
+    "araghju": {
+      "statut": "traduit",
+      "hash_source": "c71dbe14f25f13f9",
+      "source_fr": {
+        "titre": "Les Torréens et le Casteddu d'Araghju",
+        "contenu": "Les Torréens construisirent de grandes tours en pierre sèche appelées Torri. Le Casteddu d'Araghju, près de Porto-Vecchio, est l'un des plus impressionnants. Ces fortifications servaient à protéger les villages et à surveiller le territoire. Leur construction témoigne d'une société organisée.",
+        "quiz": {
+          "question": "Comment appelle-t-on les grandes tours en pierre construites par les Torréens ?",
+          "reponses": [
+            "Les Castelli",
+            "Les Torri",
+            "Les Nuraghi",
+            "Les Dolmens"
+          ],
+          "explication": "Les Torri sont des tours de pierre sèche construites par le peuple des Torréens, caractéristiques de la préhistoire corse."
+        }
+      },
+      "traduction": {
+        "titre": "I Torreani e il Casteddu d'Araghju",
+        "contenu": "I Torreani costruirono grandi torri in pietra a secco chiamate Torri. Il Casteddu d'Araghju, presso Porto-Vecchio, è uno dei più impressionanti. Queste fortificazioni servivano a proteggere i villaggi e a sorvegliare il territorio. La loro costruzione testimonia una società organizzata.",
+        "quiz": {
+          "question": "Come si chiamano le grandi torri in pietra costruite dai Torreani ?",
+          "reponses": [
+            "I Castelli",
+            "Le Torri",
+            "I Nuraghi",
+            "I Dolmen"
+          ],
+          "explication": "Le Torri sono torri in pietra a secco costruite dal popolo dei Torreani, caratteristiche della preistoria corsa."
+        }
+      }
+    },
+    "antiquite_grecs": {
+      "statut": "traduit",
+      "hash_source": "9b44b843edac8a8f",
+      "source_fr": {
+        "titre": "Les Grecs en Corse : Aléria",
+        "contenu": "Vers 565 avant J.-C., des marins grecs venus de la cité de Phocée (en Grèce) fondèrent Aléria sur la côte orientale de la Corse. C'était l'une des premières villes de l'île ! Ils apportèrent avec eux leur culture, leurs amphores de vin et d'huile, et leurs techniques agricoles.",
+        "quiz": {
+          "question": "De quelle cité grecque venaient les fondateurs d'Aléria ?",
+          "reponses": [
+            "Athènes",
+            "Sparte",
+            "Phocée",
+            "Corinthe"
+          ],
+          "explication": "Les Phocéens, originaires de la ville de Phocée en Asie Mineure, fondèrent Aléria vers 565 avant J.-C."
+        }
+      },
+      "traduction": {
+        "titre": "I Greci in Corsica: Aleria",
+        "contenu": "Verso il 565 a.C., marinai greci venuti dalla città di Focea (in Grecia) fondarono Aleria sulla costa orientale della Corsica. Era una delle prime città dell'isola! Portarono con loro la loro cultura, le loro anfore di vino e olio, e le loro tecniche agricole.",
+        "quiz": {
+          "question": "Da quale città greca venivano i fondatori di Aleria ?",
+          "reponses": [
+            "Atene",
+            "Sparta",
+            "Focea",
+            "Corinto"
+          ],
+          "explication": "I Focesi, originari della città di Focea in Asia Minore, fondarono Aleria verso il 565 a.C."
+        }
+      }
+    },
+    "romains_corse": {
+      "statut": "traduit",
+      "hash_source": "0e49b72503611b45",
+      "source_fr": {
+        "titre": "La Corse romaine",
+        "contenu": "En 259 avant J.-C., Rome conquit la Corse. L'île devint une province romaine pendant plus de 500 ans ! Les Romains construisirent des routes, des aqueducs et développèrent l'agriculture. Aléria devint une grande ville avec un théâtre et des thermes. On a retrouvé de nombreux objets romains dans toute l'île.",
+        "quiz": {
+          "question": "Combien d'années environ la Corse est-elle restée une province romaine ?",
+          "reponses": [
+            "50 ans",
+            "100 ans",
+            "300 ans",
+            "500 ans"
+          ],
+          "explication": "La Corse est restée sous domination romaine pendant plus de 500 ans, de 259 avant J.-C. jusqu'à la chute de l'Empire romain d'Occident."
+        }
+      },
+      "traduction": {
+        "titre": "La Corsica romana",
+        "contenu": "Nel 259 a.C., Roma conquistò la Corsica. L'isola divenne una provincia romana per più di 500 anni! I Romani costruirono strade, acquedotti e svilupparono l'agricoltura. Aleria divenne una grande città con un teatro e delle terme. Sono stati ritrovati numerosi oggetti romani in tutta l'isola.",
+        "quiz": {
+          "question": "Per quanti anni circa la Corsica è rimasta una provincia romana ?",
+          "reponses": [
+            "50 anni",
+            "100 anni",
+            "300 anni",
+            "500 anni"
+          ],
+          "explication": "La Corsica è rimasta sotto dominazione romana per più di 500 anni, dal 259 a.C. fino alla caduta dell'Impero romano d'Occidente."
+        }
+      }
+    },
+    "moyen_age_pisans": {
+      "statut": "traduit",
+      "hash_source": "ad0a09b595f0a105",
+      "source_fr": {
+        "titre": "Les Pisans bâtisseurs d'églises",
+        "contenu": "Au Moyen Âge, la République de Pise (Italie) contrôla la Corse pendant plusieurs siècles. Les Pisans y construisirent de nombreuses et magnifiques églises romanes, reconnaissables à leurs bandes de marbre vert et blanc. La cathédrale de la Canonica, près de Bastia, est l'une des plus belles.",
+        "quiz": {
+          "question": "À quoi reconnaît-on les églises construites par les Pisans en Corse ?",
+          "reponses": [
+            "Leurs clochers dorés",
+            "Leurs bandes de marbre vert et blanc",
+            "Leurs vitraux colorés",
+            "Leurs toits plats"
+          ],
+          "explication": "Les églises romanes pisanes sont caractérisées par leurs bandes alternées de marbre vert et blanc, style typique de l'architecture romane toscane."
+        }
+      },
+      "traduction": {
+        "titre": "I Pisani costruttori di chiese",
+        "contenu": "Nel Medioevo, la Repubblica di Pisa (Italia) controllò la Corsica per vari secoli. I Pisani vi costruirono numerose e magnifiche chiese romaniche, riconoscibili dalle loro fasce di marmo verde e bianco. La cattedrale della Canonica, presso Bastia, è una delle più belle.",
+        "quiz": {
+          "question": "Da cosa si riconoscono le chiese costruite dai Pisani in Corsica ?",
+          "reponses": [
+            "I loro campanili dorati",
+            "Le loro fasce di marmo verde e bianco",
+            "Le loro vetrate colorate",
+            "I loro tetti piatti"
+          ],
+          "explication": "Le chiese romaniche pisane sono caratterizzate dalle loro fasce alternate di marmo verde e bianco, stile tipico dell'architettura romanica toscana."
+        }
+      }
+    },
+    "moyen_age_genois": {
+      "statut": "traduit",
+      "hash_source": "4960334117ddd24b",
+      "source_fr": {
+        "titre": "Les Génois et leurs tours",
+        "contenu": "À partir du XIIIe siècle, la République de Gênes domina la Corse pendant plus de 500 ans. Pour protéger l'île des pirates barbaresques, les Génois construisirent un système impressionnant de tours de guet sur tout le littoral. On en compte encore aujourd'hui plus de 90 ! Ces tours côtières sont devenues le symbole de la Corse.",
+        "quiz": {
+          "question": "Pourquoi les Génois ont-ils construit des tours sur le littoral corse ?",
+          "reponses": [
+            "Pour stocker le blé",
+            "Pour surveiller les pêcheurs",
+            "Pour se protéger des pirates",
+            "Pour observer les étoiles"
+          ],
+          "explication": "Les tours génoises servaient à protéger la population côtière des raids des pirates barbaresques venus d'Afrique du Nord."
+        }
+      },
+      "traduction": {
+        "titre": "I Genovesi e le loro torri",
+        "contenu": "A partire dal XIII secolo, la Repubblica di Genova dominò la Corsica per più di 500 anni. Per proteggere l'isola dai pirati barbareschi, i Genovesi costruirono un impressionante sistema di torri di guardia su tutto il litorale. Se ne contano ancora oggi più di 90! Queste torri costiere sono diventate il simbolo della Corsica.",
+        "quiz": {
+          "question": "Perché i Genovesi costruirono torri sul litorale corso ?",
+          "reponses": [
+            "Per immagazzinare il grano",
+            "Per sorvegliare i pescatori",
+            "Per proteggersi dai pirati",
+            "Per osservare le stelle"
+          ],
+          "explication": "Le torri genovesi servivano a proteggere la popolazione costiera dalle incursioni dei pirati barbareschi venuti dall'Africa del Nord."
+        }
+      }
+    },
+    "pascal_paoli_intro": {
+      "statut": "traduit",
+      "hash_source": "e74c06d034634421",
+      "source_fr": {
+        "titre": "Pascal Paoli, père de la patrie",
+        "contenu": "Pascal Paoli (1725-1807) est le grand héros national corse. En 1755, à seulement 30 ans, il fut élu chef de la nation corse et proclama l'indépendance de l'île face à la domination génoise. Il est surnommé « U Babbu di a Patria », le Père de la Patrie.",
+        "quiz": {
+          "question": "Quel surnom donne-t-on à Pascal Paoli en corse ?",
+          "reponses": [
+            "U Rè",
+            "U Babbu di a Patria",
+            "U Guerrieru",
+            "U Saviu"
+          ],
+          "explication": "Pascal Paoli est surnommé 'U Babbu di a Patria', ce qui signifie 'Le Père de la Patrie' en corse."
+        }
+      },
+      "traduction": {
+        "titre": "Pasquale Paoli, padre della patria",
+        "contenu": "Pasquale Paoli (1725-1807) è il grande eroe nazionale corso. Nel 1755, a soli 30 anni, fu eletto capo della nazione corsa e proclamò l'indipendenza dell'isola dalla dominazione genovese. È soprannominato « U Babbu di a Patria », il Padre della Patria.",
+        "quiz": {
+          "question": "Quale soprannome si dà a Pasquale Paoli in corso ?",
+          "reponses": [
+            "U Rè",
+            "U Babbu di a Patria",
+            "U Guerrieru",
+            "U Saviu"
+          ],
+          "explication": "Pasquale Paoli è soprannominato 'U Babbu di a Patria', che significa 'Il Padre della Patria' in corso."
+        }
+      }
+    },
+    "constitution_1755": {
+      "statut": "traduit",
+      "hash_source": "b07d47c7bdddd928",
+      "source_fr": {
+        "titre": "La Constitution de 1755",
+        "contenu": "En 1755, Pascal Paoli fit rédiger pour la Corse l'une des premières constitutions démocratiques au monde ! Cette constitution accordait le droit de vote à tous les hommes adultes, créait un parlement élu et établissait la séparation des pouvoirs. Elle inspira plus tard les révolutionnaires américains et français.",
+        "quiz": {
+          "question": "En quelle année Pascal Paoli a-t-il fait rédiger la Constitution corse ?",
+          "reponses": [
+            "1735",
+            "1755",
+            "1768",
+            "1789"
+          ],
+          "explication": "La Constitution corse fut rédigée en 1755, soit 32 ans avant la Révolution française et bien avant la Constitution américaine de 1787."
+        }
+      },
+      "traduction": {
+        "titre": "La Costituzione del 1755",
+        "contenu": "Nel 1755, Pasquale Paoli fece redigere per la Corsica una delle prime costituzioni democratiche al mondo! Questa costituzione accordava il diritto di voto a tutti gli uomini adulti, creava un parlamento eletto e stabiliva la separazione dei poteri. Ispirò più tardi i rivoluzionari americani e francesi.",
+        "quiz": {
+          "question": "In quale anno Pasquale Paoli fece redigere la Costituzione corsa ?",
+          "reponses": [
+            "1735",
+            "1755",
+            "1768",
+            "1789"
+          ],
+          "explication": "La Costituzione corsa fu redatta nel 1755, ossia 32 anni prima della Rivoluzione francese e ben prima della Costituzione americana del 1787."
+        }
+      }
+    },
+    "traite_versailles_1768": {
+      "statut": "traduit",
+      "hash_source": "bd969215d142414d",
+      "source_fr": {
+        "titre": "Le traité de Versailles (1768)",
+        "contenu": "Le 15 mai 1768, à Versailles, la République de Gênes cède en gage à la France le royaume de Corse pour rembourser une dette. Officiellement, Gênes garde la souveraineté ; en réalité, la France prend possession de l'île. Les troupes royales débarquent à l'été. Après une année de résistance, la défaite corse à Ponte Novu, le 9 mai 1769, scelle le rattachement définitif. Quelques mois plus tard, le 15 août 1769, naîtra à Ajaccio Napoléon Bonaparte.",
+        "quiz": {
+          "question": "Avec quel pays Gênes a-t-elle signé en 1768 le traité qui cède la Corse ?",
+          "reponses": [
+            "L'Espagne",
+            "La France",
+            "L'Angleterre",
+            "L'Autriche"
+          ],
+          "explication": "Par le traité de Versailles du 15 mai 1768, Gênes cède la Corse à la France. La défaite corse à Ponte Novu, un an plus tard, scelle le rattachement définitif."
+        }
+      },
+      "traduction": {
+        "titre": "Il trattato di Versailles (1768)",
+        "contenu": "Il 15 maggio 1768, a Versailles, la Repubblica di Genova cede in pegno alla Francia il regno di Corsica per ripagare un debito. Ufficialmente, Genova mantiene la sovranità; in realtà, la Francia prende possesso dell'isola. Le truppe reali sbarcano in estate. Dopo un anno di resistenza, la sconfitta corsa a Ponte Novu, il 9 maggio 1769, sancisce l'annessione definitiva. Qualche mese dopo, il 15 agosto 1769, nascerà a Aiaccio Napoleone Bonaparte.",
+        "quiz": {
+          "question": "Con quale paese Genova firmò nel 1768 il trattato che cede la Corsica ?",
+          "reponses": [
+            "La Spagna",
+            "La Francia",
+            "L'Inghilterra",
+            "L'Austria"
+          ],
+          "explication": "Con il trattato di Versailles del 15 maggio 1768, Genova cede la Corsica alla Francia. La sconfitta corsa a Ponte Novu, un anno dopo, sancisce l'annessione definitiva."
+        }
+      }
+    },
+    "napoleon": {
+      "statut": "traduit",
+      "hash_source": "249ec08482ba1d6d",
+      "source_fr": {
+        "titre": "Napoléon Bonaparte, enfant de la Corse",
+        "contenu": "Napoléon Bonaparte est né à Ajaccio le 15 août 1769, soit un an seulement après le rattachement de la Corse à la France ! Il parlait le corse et l'italien avant le français. Fils d'un avocat corse, il devint le plus grand général puis l'Empereur des Français. Son île natale en est encore très fière !",
+        "quiz": {
+          "question": "Dans quelle ville de Corse est né Napoléon Bonaparte ?",
+          "reponses": [
+            "Bastia",
+            "Corte",
+            "Ajaccio",
+            "Bonifacio"
+          ],
+          "explication": "Napoléon Bonaparte est né à Ajaccio (Aiacciu en corse) le 15 août 1769."
+        }
+      },
+      "traduction": {
+        "titre": "Napoleone Bonaparte, figlio della Corsica",
+        "contenu": "Napoleone Bonaparte nacque a Aiaccio il 15 agosto 1769, ossia un solo anno dopo l'annessione della Corsica alla Francia! Parlava il corso e l'italiano prima del francese. Figlio di un avvocato corso, divenne il più grande generale poi l'Imperatore dei Francesi. La sua isola natale ne è ancora molto fiera!",
+        "quiz": {
+          "question": "In quale città della Corsica nacque Napoleone Bonaparte ?",
+          "reponses": [
+            "Bastia",
+            "Corte",
+            "Aiaccio",
+            "Bonifacio"
+          ],
+          "explication": "Napoleone Bonaparte nacque a Aiaccio (Aiacciu in corso) il 15 agosto 1769."
+        }
+      }
+    },
+    "riacquistu": {
+      "statut": "traduit",
+      "hash_source": "502a2241f80373ee",
+      "source_fr": {
+        "titre": "U Riacquistu - La renaissance culturelle",
+        "contenu": "Dans les années 1960-1970, un grand mouvement de renaissance culturelle se développa en Corse : U Riacquistu (la reconquête en corse). Des artistes, des écrivains et des musiciens se mobilisèrent pour défendre et valoriser la langue et la culture corses, menacées de disparition. Ce mouvement donna naissance aux groupes de musique polyphonique qui chantent encore aujourd'hui.",
+        "quiz": {
+          "question": "Que signifie le mot 'Riacquistu' en français ?",
+          "reponses": [
+            "La révolution",
+            "La reconquête",
+            "Le retour",
+            "La liberté"
+          ],
+          "explication": "U Riacquistu signifie 'la reconquête' en corse — surtout celle de l'identité culturelle et linguistique corse."
+        }
+      },
+      "traduction": {
+        "titre": "U Riacquistu - La rinascita culturale",
+        "contenu": "Negli anni 1960-1970, un grande movimento di rinascita culturale si sviluppò in Corsica: U Riacquistu (la riconquista in corso). Artisti, scrittori e musicisti si mobilitarono per difendere e valorizzare la lingua e la cultura corse, minacciate di scomparsa. Questo movimento diede vita ai gruppi di musica polifonica che cantano ancora oggi.",
+        "quiz": {
+          "question": "Cosa significa la parola 'Riacquistu' in italiano ?",
+          "reponses": [
+            "La rivoluzione",
+            "La riconquista",
+            "Il ritorno",
+            "La libertà"
+          ],
+          "explication": "U Riacquistu significa 'la riconquista' in corso — soprattutto quella dell'identità culturale e linguistica corsa."
+        }
+      }
+    },
+    "langue_corse_intro": {
+      "statut": "traduit",
+      "hash_source": "67d4d7c3c527ef5d",
+      "source_fr": {
+        "titre": "La langue corse",
+        "contenu": "Le corse est une langue romane, proche de l'italien et du latin. Elle est parlée par environ 120 000 personnes. Il existe plusieurs dialectes corses selon les régions : le cismuntincu au nord et le pumuntincu au sud. Aujourd'hui, le corse est enseigné dans les écoles de l'île, et la loi du 22 janvier 2002 l'a inscrit comme matière de l'horaire normal des écoles maternelles et élémentaires de Corse.",
+        "quiz": {
+          "question": "À quelle famille de langues appartient le corse ?",
+          "reponses": [
+            "Langues germaniques",
+            "Langues slaves",
+            "Langues romanes",
+            "Langues celtiques"
+          ],
+          "explication": "Le corse est une langue romane, issue du latin, comme le français, l'italien, l'espagnol ou le portugais."
+        }
+      },
+      "traduction": {
+        "titre": "La lingua corsa",
+        "contenu": "Il corso è una lingua romanza, vicina all'italiano e al latino. È parlata da circa 120 000 persone. Esistono vari dialetti corsi a seconda delle regioni: il cismuntincu al nord e il pumuntincu al sud. Oggi il corso è insegnato nelle scuole dell'isola, e la legge del 22 gennaio 2002 lo ha inserito come materia dell'orario normale delle scuole materne ed elementari della Corsica.",
+        "quiz": {
+          "question": "A quale famiglia di lingue appartiene il corso ?",
+          "reponses": [
+            "Lingue germaniche",
+            "Lingue slave",
+            "Lingue romanze",
+            "Lingue celtiche"
+          ],
+          "explication": "Il corso è una lingua romanza, derivata dal latino, come il francese, l'italiano, lo spagnolo o il portoghese."
+        }
+      }
+    },
+    "paghjella": {
+      "statut": "traduit",
+      "hash_source": "61433b0923eb4343",
+      "source_fr": {
+        "titre": "A Paghjella, chant polyphonique",
+        "contenu": "La paghjella est un chant polyphonique masculin à trois voix (« u bassu » (la basse), « a seconda » (la deuxième) et « u terzu » (le ténor)) recherchant un équilibre harmonique particulier. Pratiquée depuis des siècles lors des fêtes religieuses, des veillées et des transhumances, elle est inscrite depuis 2009 au Patrimoine culturel immatériel de l'UNESCO « en péril », pour souligner la nécessité de transmettre cet art aux nouvelles générations.",
+        "quiz": {
+          "question": "Depuis quelle année la paghjella est-elle inscrite au Patrimoine de l'UNESCO ?",
+          "reponses": [
+            "1999",
+            "2004",
+            "2009",
+            "2014"
+          ],
+          "explication": "La paghjella est inscrite depuis 2009 au Patrimoine culturel immatériel de l'UNESCO « en péril », pour souligner la nécessité de transmettre cet art polyphonique à trois voix."
+        }
+      },
+      "traduction": {
+        "titre": "A Paghjella, canto polifonico",
+        "contenu": "La paghjella è un canto polifonico maschile a tre voci (« u bassu » (il basso), « a seconda » (la seconda) e « u terzu » (il tenore)) che cerca un particolare equilibrio armonico. Praticata da secoli durante le feste religiose, le veglie e le transumanze, è iscritta dal 2009 al Patrimonio culturale immateriale dell'UNESCO « in pericolo », per sottolineare la necessità di trasmettere quest'arte alle nuove generazioni.",
+        "quiz": {
+          "question": "Da quale anno la paghjella è iscritta al Patrimonio dell'UNESCO ?",
+          "reponses": [
+            "1999",
+            "2004",
+            "2009",
+            "2014"
+          ],
+          "explication": "La paghjella è iscritta dal 2009 al Patrimonio culturale immateriale dell'UNESCO « in pericolo », per sottolineare la necessità di trasmettere quest'arte polifonica a tre voci."
+        }
+      }
+    },
+    "parc_naturel_regional": {
+      "statut": "traduit",
+      "hash_source": "50ae93e41f486b29",
+      "source_fr": {
+        "titre": "Le Parc naturel régional de Corse",
+        "contenu": "Créé en 1972, le Parc naturel régional de Corse couvre près de 40 % de l'île. Il protège les paysages, la faune et la flore : mouflons, gypaètes barbus, balbuzards pêcheurs… Le célèbre sentier de randonnée GR20, qui traverse l'île du nord au sud, passe au cœur du Parc et attire chaque année des milliers de marcheurs venus du monde entier.",
+        "quiz": {
+          "question": "En quelle année le Parc naturel régional de Corse a-t-il été créé ?",
+          "reponses": [
+            "1962",
+            "1972",
+            "1982",
+            "1992"
+          ],
+          "explication": "Le Parc naturel régional de Corse a été créé en 1972 et protège près de 40 % du territoire de l'île."
+        }
+      },
+      "traduction": {
+        "titre": "Il Parco naturale regionale di Corsica",
+        "contenu": "Creato nel 1972, il Parco naturale regionale di Corsica copre quasi il 40 % dell'isola. Protegge i paesaggi, la fauna e la flora: mufloni, gipeti, falchi pescatori… Il celebre sentiero escursionistico GR20, che attraversa l'isola da nord a sud, passa nel cuore del Parco e attira ogni anno migliaia di camminatori venuti dal mondo intero.",
+        "quiz": {
+          "question": "In quale anno fu creato il Parco naturale regionale di Corsica ?",
+          "reponses": [
+            "1962",
+            "1972",
+            "1982",
+            "1992"
+          ],
+          "explication": "Il Parco naturale regionale di Corsica fu creato nel 1972 e protegge quasi il 40 % del territorio dell'isola."
+        }
+      }
+    },
+    "ecole_corse_2016": {
+      "statut": "traduit",
+      "hash_source": "40a59361f31fd5c9",
+      "source_fr": {
+        "titre": "La langue corse à l'école",
+        "contenu": "Depuis la loi du 22 janvier 2002, le corse est une matière enseignée dans l'horaire normal des écoles maternelles et élémentaires de Corse, à raison de trois heures par semaine. Des classes bilingues français-corse existent du primaire au lycée et accueillent des milliers d'élèves. Cet enseignement participe au Riacquistu en transmettant la langue aux nouvelles générations.",
+        "quiz": {
+          "question": "De quelle année date la loi qui inscrit le corse dans l'horaire normal des écoles primaires de l'île ?",
+          "reponses": [
+            "1991",
+            "2002",
+            "2016",
+            "2021"
+          ],
+          "explication": "La loi n° 2002-92 du 22 janvier 2002, en son article 7, inscrit la langue corse comme matière enseignée dans le cadre de l'horaire normal des écoles maternelles et élémentaires de Corse, à raison d'au moins trois heures par semaine."
+        }
+      },
+      "traduction": {
+        "titre": "La lingua corsa a scuola",
+        "contenu": "Dalla legge del 22 gennaio 2002, il corso è una materia insegnata nell'orario normale delle scuole materne ed elementari della Corsica, per tre ore alla settimana. Classi bilingui francese-corso esistono dalla primaria al liceo e accolgono migliaia di alunni. Questo insegnamento partecipa al Riacquistu trasmettendo la lingua alle nuove generazioni.",
+        "quiz": {
+          "question": "Di quale anno è la legge che inserisce il corso nell'orario normale delle scuole primarie dell'isola ?",
+          "reponses": [
+            "1991",
+            "2002",
+            "2016",
+            "2021"
+          ],
+          "explication": "La legge n. 2002-92 del 22 gennaio 2002, all'articolo 7, iscrive la lingua corsa tra le materie insegnate nell'orario normale delle scuole materne ed elementari della Corsica, per almeno tre ore alla settimana."
+        }
+      }
+    },
+    "collectivite_de_corse": {
+      "statut": "traduit",
+      "hash_source": "389e5bdd929a7b2d",
+      "source_fr": {
+        "titre": "La Collectivité de Corse",
+        "contenu": "Née le 1er janvier 2018 de la fusion des deux départements (Haute-Corse et Corse-du-Sud) et de l'ancienne Collectivité territoriale, la Collectivité de Corse est une institution unique en France. Son Assemblée siège à Ajaccio. Elle dispose de compétences élargies, notamment en matière de culture, de langue corse et d'environnement.",
+        "quiz": {
+          "question": "En quelle année la Collectivité de Corse a-t-elle été créée ?",
+          "reponses": [
+            "2012",
+            "2015",
+            "2018",
+            "2020"
+          ],
+          "explication": "La Collectivité de Corse est née le 1er janvier 2018 de la fusion des deux départements et de l'ancienne Collectivité territoriale."
+        }
+      },
+      "traduction": {
+        "titre": "La Collettività di Corsica",
+        "contenu": "Nata il 1° gennaio 2018 dalla fusione dei due dipartimenti (Alta Corsica e Corsica del Sud) e dell'antica Collettività territoriale, la Collettività di Corsica è un'istituzione unica in Francia. La sua Assemblea ha sede a Aiaccio. Dispone di competenze ampliate, in particolare in materia di cultura, lingua corsa e ambiente.",
+        "quiz": {
+          "question": "In quale anno fu creata la Collettività di Corsica ?",
+          "reponses": [
+            "2012",
+            "2015",
+            "2018",
+            "2020"
+          ],
+          "explication": "La Collettività di Corsica è nata il 1° gennaio 2018 dalla fusione dei due dipartimenti e dell'antica Collettività territoriale."
+        }
+      }
+    },
+    "seneque_exil": {
+      "statut": "traduit",
+      "hash_source": "d1c2fff556d18667",
+      "source_fr": {
+        "titre": "Sénèque en exil",
+        "contenu": "En l'an 41 ap. J.-C., l'empereur Claude exile en Corse le philosophe romain Sénèque, accusé d'avoir comploté contre lui. Pendant huit longues années, il vit reclus, sans doute près de l'actuelle Aleria. Il écrit là ses « Consolations », notamment à sa mère Helvia, où il décrit la Corse comme une terre rude. Rappelé à Rome en 49, il deviendra le précepteur du futur empereur Néron.",
+        "quiz": {
+          "question": "Quelle œuvre Sénèque a-t-il écrite pendant son exil en Corse ?",
+          "reponses": [
+            "Les Consolations",
+            "L'Énéide",
+            "La Guerre des Gaules",
+            "Les Métamorphoses"
+          ],
+          "explication": "Exilé près de l'actuelle Aleria, Sénèque y écrit ses « Consolations », dont celle adressée à sa mère Helvia."
+        }
+      },
+      "traduction": {
+        "titre": "Seneca in esilio",
+        "contenu": "Nell'anno 41 d.C., l'imperatore Claudio esilia in Corsica il filosofo romano Seneca, accusato di aver complottato contro di lui. Per otto lunghi anni, vive recluso, probabilmente presso l'attuale Aleria. Vi scrive le sue « Consolazioni », in particolare alla madre Helvia, dove descrive la Corsica come una terra aspra. Richiamato a Roma nel 49, diventerà il precettore del futuro imperatore Nerone.",
+        "quiz": {
+          "question": "Quale opera scrisse Seneca durante il suo esilio in Corsica ?",
+          "reponses": [
+            "Le Consolazioni",
+            "L'Eneide",
+            "La Guerra Gallica",
+            "Le Metamorfosi"
+          ],
+          "explication": "Esiliato presso l'attuale Aleria, Seneca vi scrive le sue « Consolazioni », fra cui quella indirizzata alla madre Helvia."
+        }
+      }
+    },
+    "sambucucciu_alandu": {
+      "statut": "traduit",
+      "hash_source": "e3c6083c89c51a3d",
+      "source_fr": {
+        "titre": "Sambucucciu d'Alandu et la Terra di Comune",
+        "contenu": "En 1357, le peuple corse, écrasé par les seigneurs féodaux et par la peste noire, se révolte sous la conduite de Sambucucciu d'Alandu. Il abolit les seigneuries dans la moitié nord de l'île (la « Terra di Comune ») où les villages s'organisent en communautés autonomes, élisent leurs « podestats » et leurs « Anciens ». C'est l'une des premières expériences démocratiques d'Europe. La Terra di i Signori (sud) reste, elle, sous la coupe des seigneurs.",
+        "quiz": {
+          "question": "Quel nom portait la moitié sud de l'île, restée aux seigneurs ?",
+          "reponses": [
+            "Terra di i Signori",
+            "Terra di Comune",
+            "Terra di Paoli",
+            "Terra di Genuva"
+          ],
+          "explication": "Pendant que le nord s'organisait en Terra di Comune, le sud restait sous la coupe des seigneurs féodaux."
+        }
+      },
+      "traduction": {
+        "titre": "Sambucucciu d'Alandu e la Terra di Comune",
+        "contenu": "Nel 1357, il popolo corso, schiacciato dai signori feudali e dalla peste nera, si ribella sotto la guida di Sambucucciu d'Alandu. Abolisce le signorie nella metà nord dell'isola (la « Terra di Comune ») dove i villaggi si organizzano in comunità autonome, eleggono i loro « podestà » e i loro « Anziani ». È una delle prime esperienze democratiche d'Europa. La Terra di i Signori (sud) resta invece sotto il controllo dei signori.",
+        "quiz": {
+          "question": "Quale nome portava la metà sud dell'isola, rimasta ai signori ?",
+          "reponses": [
+            "Terra di i Signori",
+            "Terra di Comune",
+            "Terra di Paoli",
+            "Terra di Genuva"
+          ],
+          "explication": "Mentre il nord si organizzava in Terra di Comune, il sud restava sotto il dominio dei signori feudali."
+        }
+      }
+    },
+    "universite_corte_1765": {
+      "statut": "traduit",
+      "hash_source": "76a59e8a6709ce79",
+      "source_fr": {
+        "titre": "L'université de Corte (1765)",
+        "contenu": "En 1765, dix ans après avoir proclamé la République corse, Pascal Paoli fonde à Corte la première université de l'île. Le « Babbu di a Patria » veut former les futurs cadres de la nation : magistrats, médecins, prêtres, ingénieurs. L'enseignement se fait en italien, langue de culture, mais le corse y est aussi parlé. Fermée après la défaite de Ponte Novu en 1769, l'université ne rouvrira ses portes qu'en 1981, devenant un symbole du Riacquistu.",
+        "quiz": {
+          "question": "Dans quelle langue l'enseignement était-il donné à l'université de Paoli ?",
+          "reponses": [
+            "En italien",
+            "En corse",
+            "En français",
+            "En espagnol"
+          ],
+          "explication": "À cette époque, la langue de la culture et de l'enseignement était l'italien. Le corse était la langue de la société."
+        }
+      },
+      "traduction": {
+        "titre": "L'università di Corte (1765)",
+        "contenu": "Nel 1765, dieci anni dopo aver proclamato la Repubblica corsa, Pasquale Paoli fonda a Corte la prima università dell'isola. Il « Babbu di a Patria » vuole formare i futuri quadri della nazione: magistrati, medici, sacerdoti, ingegneri. L'insegnamento si svolge in italiano, lingua di cultura, ma vi si parla anche il corso. Chiusa dopo la sconfitta di Ponte Novu nel 1769, l'università riaprirà le sue porte solo nel 1981, divenendo un simbolo del Riacquistu.",
+        "quiz": {
+          "question": "In quale lingua veniva impartito l'insegnamento nell'università di Paoli ?",
+          "reponses": [
+            "In italiano",
+            "In corso",
+            "In francese",
+            "In spagnolo"
+          ],
+          "explication": "A quell'epoca, la lingua della cultura e dell'insegnamento era l'italiano. Il corso era la lingua della società."
+        }
+      }
+    },
+    "royaume_anglo_corse_1794": {
+      "statut": "traduit",
+      "hash_source": "9f07e91803c9339f",
+      "source_fr": {
+        "titre": "Le royaume anglo-corse (1794-1796)",
+        "contenu": "En 1794, Pascal Paoli, déçu par la Révolution française, demande aux Anglais leur protection contre la France. La Corse devient alors un royaume sous la couronne britannique. Un vice-roi anglais gouverne depuis Bastia. Mais en 1796, l'armée du général Bonaparte reprend l'île. Paoli s'exile à Londres, où il finira ses jours.",
+        "quiz": {
+          "question": "Quel pays a brièvement gouverné la Corse de 1794 à 1796 ?",
+          "reponses": [
+            "L'Espagne",
+            "L'Italie",
+            "L'Angleterre",
+            "L'Autriche"
+          ],
+          "explication": "Pendant deux ans, la Corse fut un royaume sous la couronne britannique, avec Pascal Paoli comme conseiller et un vice-roi anglais à Bastia. L'aventure prit fin en 1796 quand l'armée française reprit l'île."
+        }
+      },
+      "traduction": {
+        "titre": "Il regno anglo-corso (1794-1796)",
+        "contenu": "Nel 1794, Pasquale Paoli, deluso dalla Rivoluzione francese, chiese agli Inglesi la loro protezione contro la Francia. Allora la Corsica divenne un regno sotto la corona britannica. Un viceré inglese governava da Bastia. Ma nel 1796, l'esercito del generale Bonaparte riconquistò l'isola. Paoli si esiliò a Londra, dove concluse la sua vita.",
+        "quiz": {
+          "question": "Quale paese ha governato brevemente la Corsica tra il 1794 e il 1796?",
+          "reponses": [
+            "La Spagna",
+            "L'Italia",
+            "L'Inghilterra",
+            "L'Austria"
+          ],
+          "explication": "Per due anni, la Corsica fu un regno sotto la corona britannica, con Pasquale Paoli come consigliere e un viceré inglese a Bastia. L'avventura finì nel 1796 quando l'esercito francese riconquistò l'isola."
+        }
+      }
+    },
+    "canta_u_populu_corsu": {
+      "statut": "traduit",
+      "hash_source": "68112460b669ca41",
+      "source_fr": {
+        "titre": "Canta u Populu Corsu (1973)",
+        "contenu": "Fondé en 1973 autour de Petru Guelfucci, Ghjuvan-Paulu Poletti et d'autres musiciens, le groupe Canta u Populu Corsu marque le renouveau du chant polyphonique et l'éveil de la conscience identitaire. Ses chants, en langue corse, mêlent paghjella traditionnelle et engagement politique. Il a formé toute une génération de chanteurs corses et reste, cinquante ans plus tard, un symbole vivant du Riacquistu culturel.",
+        "quiz": {
+          "question": "Quel musicien célèbre a fondé Canta u Populu Corsu avec Petru Guelfucci ?",
+          "reponses": [
+            "Ghjuvan-Paulu Poletti",
+            "Natale Rochiccioli",
+            "Tino Rossi",
+            "Antoine Ciosi"
+          ],
+          "explication": "Le groupe est fondé autour de Petru Guelfucci et de Ghjuvan-Paulu Poletti."
+        }
+      },
+      "traduction": {
+        "titre": "Canta u Populu Corsu (1973)",
+        "contenu": "Fondato nel 1973 attorno a Petru Guelfucci, Ghjuvan-Paulu Poletti e altri musicisti, il gruppo Canta u Populu Corsu segna il rinnovamento del canto polifonico e il risveglio della coscienza identitaria. I suoi canti, in lingua corsa, uniscono paghjella tradizionale e impegno politico. Ha formato un'intera generazione di cantanti corsi e resta, cinquant'anni dopo, un simbolo vivente del Riacquistu culturale.",
+        "quiz": {
+          "question": "Quale musicista celebre fondò Canta u Populu Corsu con Petru Guelfucci ?",
+          "reponses": [
+            "Ghjuvan-Paulu Poletti",
+            "Natale Rochiccioli",
+            "Tino Rossi",
+            "Antoine Ciosi"
+          ],
+          "explication": "Il gruppo nasce attorno a Petru Guelfucci e a Ghjuvan-Paulu Poletti."
+        }
+      }
+    },
+    "aleria_1975": {
+      "statut": "traduit",
+      "hash_source": "0f8b09b720bfa565",
+      "source_fr": {
+        "titre": "Les événements d'Aleria (1975)",
+        "contenu": "Le 21 août 1975, des militants conduits par Edmond Simeoni, leader de l'ARC (Action Régionaliste Corse), occupent la cave d'un viticulteur à Aleria pour dénoncer le scandale de la chaptalisation frauduleuse pratiquée par certains « rapatriés » d'Algérie. L'opération s'achève le 23 août dans un assaut violent : deux gendarmes sont tués. Cet événement marque un tournant : il déclenche la prise de conscience politique du Riacquistu et précipite, en 1976, la création du FLNC.",
+        "quiz": {
+          "question": "Quel scandale dénonçaient les militants qui ont occupé la cave d'Aleria ?",
+          "reponses": [
+            "Le sucrage frauduleux du vin",
+            "La fermeture d'une usine",
+            "Un projet de port",
+            "La vente de terres à l'État"
+          ],
+          "explication": "Les militants dénonçaient la chaptalisation frauduleuse, c'est-à-dire du sucre ajouté au vin par certains viticulteurs."
+        }
+      },
+      "traduction": {
+        "titre": "Gli eventi di Aleria (1975)",
+        "contenu": "Il 21 agosto 1975, militanti guidati da Edmond Simeoni, leader dell'ARC (Action Régionaliste Corse), occupano la cantina di un viticoltore a Aleria per denunciare lo scandalo dello zuccheraggio fraudolento praticato da alcuni « rimpatriati » d'Algeria. L'operazione si conclude il 23 agosto in un assalto violento: due gendarmi vengono uccisi. Questo evento segna una svolta: scatena la presa di coscienza politica del Riacquistu e precipita, nel 1976, la creazione del FLNC.",
+        "quiz": {
+          "question": "Quale scandalo denunciavano i militanti che occuparono la cantina di Aleria ?",
+          "reponses": [
+            "Lo zuccheraggio fraudolento del vino",
+            "La chiusura di una fabbrica",
+            "Un progetto di porto",
+            "La vendita di terre allo Stato"
+          ],
+          "explication": "I militanti denunciavano lo zuccheraggio fraudolento, cioè lo zucchero aggiunto al vino da certi viticoltori."
+        }
+      }
+    },
+    "litteratura_riacquistu": {
+      "statut": "traduit",
+      "hash_source": "040811495264565a",
+      "source_fr": {
+        "titre": "La littérature corse moderne",
+        "contenu": "Le Riacquistu, c'est aussi l'affaire d'écrivains qui ont décidé d'écrire en corse à une époque où le français prenait une place de plus en plus importante. Des écrivains comme Rinatu Coti, Ghjacumu Thiers ou Ghjacumu Fusina publient poèmes, romans et pièces de théâtre dans leur langue maternelle. À l'Université de Corse, rouverte en 1981, on peut étudier pour la première fois la littérature corse comme une discipline à part entière. Aujourd'hui, des dizaines d'auteurs publient en corse.",
+        "quiz": {
+          "question": "Grâce au Riacquistu, quelle nouvelle discipline a-t-on pu étudier à l'Université de Corse ?",
+          "reponses": [
+            "L'astronomie",
+            "La littérature corse",
+            "La médecine",
+            "La géographie"
+          ],
+          "explication": "Avant le Riacquistu, on n'étudiait pas la littérature corse à l'université. C'est avec ce mouvement, et la réouverture de l'Université de Corse en 1981, qu'elle est devenue une discipline à part entière."
+        }
+      },
+      "traduction": {
+        "titre": "La letteratura corsa moderna",
+        "contenu": "Il Riacquistu è anche l'opera di scrittori che hanno deciso di scrivere in corso in un'epoca in cui il francese stava prendendo un posto sempre più importante. Scrittori come Rinatu Coti, Ghjacumu Thiers o Ghjacumu Fusina pubblicano poesie, romanzi e opere teatrali nella loro lingua madre. All'Università di Corsica, riaperta nel 1981, si può studiare per la prima volta la letteratura corsa come una disciplina a sé stante. Oggi, decine di autori pubblicano in corso.",
+        "quiz": {
+          "question": "Grazie al Riacquistu, quale nuova disciplina si è potuta studiare all'Università di Corsica?",
+          "reponses": [
+            "L'astronomia",
+            "La letteratura corsa",
+            "La medicina",
+            "La geografia"
+          ],
+          "explication": "Prima del Riacquistu, la letteratura corsa non era studiata all'università. Con questo movimento e la riapertura dell'Università di Corsica nel 1981, è diventata una disciplina a sé stante."
+        }
+      }
+    },
+    "guerres_mondiales_173e_ri": {
+      "statut": "traduit",
+      "hash_source": "65ecb628d62f6240",
+      "source_fr": {
+        "titre": "Le 173e RI, le Régiment des Corses",
+        "contenu": "Formé en 1913 à Bastia, Ajaccio, Sartène et Corte, le 173e Régiment d'infanterie devient pendant la Grande Guerre le « Régiment des Corses ». Il combat en Lorraine, à Verdun, et surtout au Chemin des Dames en avril 1917, l'une des batailles les plus meurtrières du conflit. À la fin de la guerre, le drapeau du régiment porte le souvenir de 3 514 hommes tombés, l'équivalent de tout son effectif. Dans chaque village corse, un monument aux morts conserve aujourd'hui leurs noms gravés dans la pierre.",
+        "quiz": {
+          "question": "Comment était surnommé le 173e Régiment d'infanterie, formé en Corse en 1913 ?",
+          "reponses": [
+            "Le Régiment des Maures",
+            "Le Régiment des Corses",
+            "Le Régiment de Paoli",
+            "Le Régiment du Cintu"
+          ],
+          "explication": "Le 173e RI était appelé « le Régiment des Corses » car il fut formé en 1913 à partir de conscrits insulaires des quatre villes principales : Bastia, Ajaccio, Sartène et Corte. Engagé dès août 1914, il perdit 3 514 hommes pendant la Première Guerre mondiale, un chiffre proche de son effectif total. La saignée porta un coup sévère à l'économie insulaire qui manqua de main-d'œuvre."
+        }
+      },
+      "traduction": {
+        "titre": "Il 173° RI, il Reggimento dei Corsi",
+        "contenu": "Formato nel 1913 a Bastia, Aiaccio, Sartène e Corte, il 173° Reggimento di fanteria diventa durante la Grande Guerra il « Reggimento dei Corsi ». Combatte in Lorena, a Verdun, e soprattutto allo Chemin des Dames nell'aprile 1917, una delle battaglie più sanguinose del conflitto. Alla fine della guerra, la bandiera del reggimento porta il ricordo di 3 514 uomini caduti, l'equivalente di tutto il suo organico. In ogni villaggio corso, un monumento ai caduti conserva oggi i loro nomi incisi nella pietra.",
+        "quiz": {
+          "question": "Come era soprannominato il 173° Reggimento di fanteria, formato in Corsica nel 1913 ?",
+          "reponses": [
+            "Il Reggimento dei Mori",
+            "Il Reggimento dei Corsi",
+            "Il Reggimento di Paoli",
+            "Il Reggimento del Cintu"
+          ],
+          "explication": "Il 173° Reggimento di fanteria era chiamato « il Reggimento dei Corsi » perché fu formato nel 1913 con coscritti isolani delle quattro città principali : Bastia, Ajaccio, Sartène e Corte. Impegnato fin dall'agosto 1914, perse 3 514 uomini durante la Prima guerra mondiale, una cifra vicina al suo organico totale. Il salasso inferse un duro colpo all'economia isolana, che si trovò priva di manodopera."
+        }
+      }
+    },
+    "guerres_mondiales_machja": {
+      "statut": "traduit",
+      "hash_source": "faf407bbe1b300b3",
+      "source_fr": {
+        "titre": "L'occupation et la machja",
+        "contenu": "Après la défaite de 1940, la Corse devient un enjeu stratégique en Méditerranée. En novembre 1942, l'Italie de Mussolini débarque 80 000 soldats sur l'île, qui compte alors 200 000 habitants, presque un occupant pour deux Corses. En juin 1943, 14 000 Allemands de la brigade SS Reichsführer les rejoignent. Dans les broussailles denses de l'arrière-pays (a machja), la résistance corse s'organise en secret. Le sous-marin Casabianca, parti d'Alger, débarque clandestinement armes et agents de renseignement. « Piglià a machja » (prendre le maquis) devient l'expression du choix de la lutte clandestine.",
+        "quiz": {
+          "question": "Que signifiait l'expression « piglià a machja » en Corse pendant la Seconde Guerre mondiale ?",
+          "reponses": [
+            "Aller à la chasse",
+            "Rejoindre la résistance clandestine",
+            "Cueillir les herbes du maquis",
+            "Partir en montagne"
+          ],
+          "explication": "« Piglià a machja » (littéralement « prendre le maquis ») signifiait rejoindre la résistance clandestine. La machja corse, cette végétation dense de chênes verts, cistes, romarins et arbousiers qui couvre les collines, cachait les combattants. Avant 1943, l'expression désignait déjà ceux qui fuyaient une vendetta ou résistaient aux autorités étrangères. La 2nde Guerre mondiale n'a fait que renouveler une longue tradition insulaire. Le mot a essaimé dans toute la France : « le maquis » est devenu partout un synonyme de Résistance."
+        }
+      },
+      "traduction": {
+        "titre": "L'occupazione e la machja",
+        "contenu": "Dopo la sconfitta del 1940, la Corsica diventa una posta strategica nel Mediterraneo. Nel novembre 1942, l'Italia di Mussolini sbarca 80 000 soldati sull'isola, che conta allora 200 000 abitanti, quasi un occupante ogni due Corsi. Nel giugno 1943, 14 000 Tedeschi della brigata SS Reichsführer li raggiungono. Nella fitta boscaglia dell'entroterra (a machja), la resistenza corsa si organizza in segreto. Il sommergibile Casabianca, partito da Algeri, sbarca clandestinamente armi e agenti di intelligence. « Piglià a machja » (prendere la macchia) diventa l'espressione della scelta della lotta clandestina.",
+        "quiz": {
+          "question": "Cosa significava l'espressione « piglià a machja » in Corsica durante la Seconda guerra mondiale ?",
+          "reponses": [
+            "Andare a caccia",
+            "Unirsi alla resistenza clandestina",
+            "Raccogliere le erbe della macchia",
+            "Partire in montagna"
+          ],
+          "explication": "« Piglià a machja » (letteralmente « prendere la macchia ») significava raggiungere la resistenza clandestina. La machja corsa, questa fitta vegetazione di lecci, cisti, rosmarino e corbezzoli che copre le colline, nascondeva i combattenti. Prima del 1943 l'espressione designava già chi fuggiva una vendetta o resisteva alle autorità straniere. La Seconda guerra mondiale non ha fatto che rinnovare una lunga tradizione isolana. La parola si è diffusa in tutta la Francia : « le maquis » è diventato ovunque sinonimo di Resistenza."
+        }
+      }
+    },
+    "guerres_mondiales_liberation": {
+      "statut": "traduit",
+      "hash_source": "8214e9b21781f501",
+      "source_fr": {
+        "titre": "La Libération: 4 octobre 1943",
+        "contenu": "Le 9 septembre 1943, le Front National corse déclenche l'insurrection. Pendant trois semaines, résistants insulaires, Bataillon de Choc débarqué d'Alger par le sous-marin Casabianca, et goumiers marocains du 2e Groupe de Tabors livrent une bataille acharnée aux Allemands en retraite. La bataille décisive se joue au col de Tighjime, qui domine Bastia. Le 2 octobre, malgré l'aviation et l'artillerie ennemies, les goumiers emportent la position au prix de leur sang, près de 80 morts. Bastia est libérée le 4 octobre 1943 : la Corse devient le premier département français libéré, neuf mois avant le Débarquement de Normandie, et échappe ainsi aux massacres SS qui frapperont plus tard Oradour-sur-Glane et tant d'autres villages. Aujourd'hui, le canon allemand abandonné au col, devenu « col des Goumiers », rappelle ce sacrifice.",
+        "quiz": {
+          "question": "Quels combattants ont gagné la bataille du col de Tighjime le 2 octobre 1943, ouvrant la voie à la libération de Bastia ?",
+          "reponses": [
+            "Les soldats américains",
+            "Les parachutistes anglais",
+            "Les goumiers marocains",
+            "Les chasseurs alpins"
+          ],
+          "explication": "Les goumiers du 2e Groupe de Tabors marocains, sous les ordres du lieutenant-colonel Boyer de Latour, emportèrent le col de Tighjime au prix de près de 80 morts en deux jours. Le 4 octobre 1943, ils défilèrent dans Bastia libérée. Le col de Tighjime est lié pour toujours aux goumiers et un canon allemand abandonné rappelle leur sacrifice. Ils ont permis à la Corse d'être ainsi le premier département français libéré."
+        }
+      },
+      "traduction": {
+        "titre": "La Liberazione: 4 ottobre 1943",
+        "contenu": "Il 9 settembre 1943, il Fronte Nazionale corso scatena l'insurrezione. Per tre settimane, resistenti isolani, il Bataillon de Choc sbarcato da Algeri dal sommergibile Casabianca, e i goumiers marocchini del 2° Gruppo di Tabors ingaggiano una battaglia accanita contro i Tedeschi in ritirata. La battaglia decisiva si gioca al colle di Tighjime, che domina Bastia. Il 2 ottobre, malgrado l'aviazione e l'artiglieria nemiche, i goumiers conquistano la posizione a prezzo del loro sangue, quasi 80 morti. Bastia è liberata il 4 ottobre 1943: la Corsica diventa il primo dipartimento francese liberato, nove mesi prima dello Sbarco in Normandia, e sfugge così ai massacri SS che colpiranno più tardi Oradour-sur-Glane e tanti altri villaggi. Oggi, il cannone tedesco abbandonato al colle, divenuto « colle dei Goumiers », ricorda questo sacrificio.",
+        "quiz": {
+          "question": "Quali combattenti vinsero la battaglia del colle di Tighjime il 2 ottobre 1943, aprendo la via alla liberazione di Bastia ?",
+          "reponses": [
+            "I soldati americani",
+            "I paracadutisti inglesi",
+            "I goumiers marocchini",
+            "I cacciatori alpini"
+          ],
+          "explication": "I goumiers del 2° Gruppo di Tabor marocchini, agli ordini del tenente colonnello Boyer de Latour, conquistarono il colle di Tighjime al prezzo di quasi 80 morti in due giorni. Il 4 ottobre 1943 sfilarono nella Bastia liberata. Il colle di Tighjime è legato per sempre ai goumiers, e un cannone tedesco abbandonato ricorda il loro sacrificio. Grazie a loro la Corsica fu il primo dipartimento francese liberato."
+        }
+      }
+    },
+    "banque_saint_georges": {
+      "statut": "traduit",
+      "hash_source": "b3340c816e3085b8",
+      "source_fr": {
+        "titre": "La Banque de Saint-Georges et les tours génoises",
+        "contenu": "En 1453, Gênes confie l'administration de la Corse à la Banque de Saint-Georges, une institution financière puissante. Pour protéger l'île des raids barbaresques venus d'Afrique du Nord et défendre ses intérêts commerciaux, la Banque fait construire un réseau spectaculaire de plus de 90 tours littorales en pierre, sentinelles rondes ou carrées plantées sur les caps et les promontoires. Les habitants paient pour leur construction et leur entretien, et c'est un guetteur (le torrigianu) qui veille jour et nuit, prêt à allumer un feu d'alarme pour prévenir les villages.",
+        "quiz": {
+          "question": "Combien de tours littorales la Banque de Saint-Georges a-t-elle fait construire en Corse aux XVIe-XVIIe siècles ?",
+          "reponses": [
+            "Une trentaine",
+            "Une cinquantaine",
+            "Plus de 90",
+            "Plus de 200"
+          ],
+          "explication": "Plus de 90 tours littorales ont été construites par la Banque de Saint-Georges entre 1530 et 1620. La plupart sont encore visibles aujourd'hui le long du littoral corse (Capu Russu, Erbalunga, Senetosa) et constituent un des éléments les plus remarquables du patrimoine insulaire."
+        }
+      },
+      "traduction": {
+        "titre": "Il Banco di San Giorgio e le torri genovesi",
+        "contenu": "Nel 1453, Genova affida l'amministrazione della Corsica al Banco di San Giorgio, una potente istituzione finanziaria. Per proteggere l'isola dalle incursioni barbaresche venute dall'Africa del Nord e difendere i suoi interessi commerciali, il Banco fa costruire una spettacolare rete di più di 90 torri litoranee in pietra, sentinelle rotonde o quadrate piantate sui capi e i promontori. Gli abitanti pagano per la loro costruzione e manutenzione, ed è un guardiano (il torrigianu) a vegliare giorno e notte, pronto ad accendere un fuoco d'allarme per avvertire i villaggi.",
+        "quiz": {
+          "question": "Quante torri litoranee fece costruire il Banco di San Giorgio in Corsica nei secoli XVI-XVII ?",
+          "reponses": [
+            "Una trentina",
+            "Una cinquantina",
+            "Più di 90",
+            "Più di 200"
+          ],
+          "explication": "Più di 90 torri costiere furono costruite dalla Banca di San Giorgio tra il 1530 e il 1620. La maggior parte è ancora visibile oggi lungo il litorale corso (Capu Russu, Erbalunga, Senetosa) e costituisce uno degli elementi più notevoli del patrimonio isolano."
+        }
+      }
+    },
+    "sampieru_corsu": {
+      "statut": "traduit",
+      "hash_source": "6e7ddadec8ca7e32",
+      "source_fr": {
+        "titre": "Sampieru Corsu, le révolté",
+        "contenu": "Né en 1498 à Bastelica, Sampieru Corsu devient l'un des meilleurs soldats de son temps : il sert sous François Ier et reçoit en 1547 le grade de colonel des bandes corses. Aujourd'hui encore, il est surnommé « le plus corse des Corses ». En 1564, il revient en Corse pour soulever l'île contre Gênes et mène six années de guerre sans relâche. Mais son destin est marqué par un drame : en 1563, il avait tué sa propre épouse Vannina d'Ornano, accusée d'avoir voulu négocier avec Gênes en son absence. Les frères de Vannina, les Ornano, jurent alors vengeance et finiront par l'assassiner en 1567 dans une embuscade près d'Eccica. Sa figure devient le grand symbole de la résistance corse, mais aussi celui de ses contradictions tragiques.",
+        "quiz": {
+          "question": "Où est né Sampieru Corsu ?",
+          "reponses": [
+            "Bastelica",
+            "Alando",
+            "Oletta",
+            "Bastia"
+          ],
+          "explication": "Sampieru Corsu est né en 1498 à Bastelica. Aujourd'hui encore, on le surnomme « le plus corse des Corses »."
+        }
+      },
+      "traduction": {
+        "titre": "Sampieru Corsu, il ribelle",
+        "contenu": "Nato nel 1498 a Bastelica, Sampieru Corsu diventa uno dei migliori soldati del suo tempo: serve sotto Francesco I e riceve nel 1547 il grado di colonnello delle bande corse. Ancora oggi è soprannominato « il più corso dei Corsi ». Nel 1564, torna in Corsica per sollevare l'isola contro Genova e conduce sei anni di guerra senza tregua. Ma il suo destino è segnato da un dramma: nel 1563, aveva ucciso la propria moglie Vannina d'Ornano, accusata di aver voluto negoziare con Genova in sua assenza. I fratelli di Vannina, gli Ornano, giurano allora vendetta e finiranno per assassinarlo nel 1567 in un'imboscata presso Eccica. La sua figura diventa il grande simbolo della resistenza corsa, ma anche quello delle sue tragiche contraddizioni.",
+        "quiz": {
+          "question": "Dove nacque Sampieru Corsu ?",
+          "reponses": [
+            "Bastelica",
+            "Alando",
+            "Oletta",
+            "Bastia"
+          ],
+          "explication": "Sampieru Corsu nacque nel 1498 a Bastelica. Ancora oggi è soprannominato « il più corso dei Corsi »."
+        }
+      }
+    },
+    "guerra_independenza": {
+      "statut": "traduit",
+      "hash_source": "2d6e275392e5aa09",
+      "source_fr": {
+        "titre": "La guerre d'indépendance corse (1729-1755)",
+        "contenu": "En 1729, après une nouvelle hausse d'impôts décidée par Gênes, le peuple corse se révolte. La guerre durera 26 ans. En 1736, un aventurier westphalien, Théodore de Neuhoff, est couronné roi de Corse à Alesani, un royaume qui ne durera que quelques mois mais qui inscrit l'idée d'indépendance dans les esprits. Après lui, Jean-Pierre Gaffory puis Giacinto Paoli, le père de Pascal, organisent la résistance. En 1755, Pascal Paoli est élu général de la Nation : la Corse devient la première République démocratique d'Europe moderne.",
+        "quiz": {
+          "question": "Qui fut couronné roi de Corse en 1736, à Alesani ?",
+          "reponses": [
+            "Sampieru Corsu",
+            "Théodore de Neuhoff",
+            "Jean-Pierre Gaffory",
+            "Giacinto Paoli"
+          ],
+          "explication": "Théodore de Neuhoff, aventurier westphalien, est couronné roi de Corse le 15 avril 1736 dans le couvent d'Alesani. Son règne ne durera que sept mois faute de moyens militaires, mais l'épisode reste unique dans l'histoire européenne : un étranger librement choisi par les Corses comme roi indépendant face à Gênes."
+        }
+      },
+      "traduction": {
+        "titre": "La guerra d'indipendenza corsa (1729-1755)",
+        "contenu": "Nel 1729, dopo un nuovo aumento delle tasse deciso da Genova, il popolo corso si ribella. La guerra durerà 26 anni. Nel 1736, un avventuriero vestfaliano, Theodore di Neuhoff, viene incoronato re di Corsica a Alesani, un regno che durerà solo qualche mese ma che imprime l'idea d'indipendenza negli animi. Dopo di lui, Jean-Pierre Gaffori poi Giacinto Paoli, il padre di Pasquale, organizzano la resistenza. Nel 1755, Pasquale Paoli è eletto generale della Nazione: la Corsica diventa la prima Repubblica democratica dell'Europa moderna.",
+        "quiz": {
+          "question": "Chi fu incoronato re di Corsica nel 1736, a Alesani ?",
+          "reponses": [
+            "Sampieru Corsu",
+            "Theodore di Neuhoff",
+            "Jean-Pierre Gaffory",
+            "Giacinto Paoli"
+          ],
+          "explication": "Theodore di Neuhoff, avventuriero vestfaliano, viene incoronato re di Corsica il 15 aprile 1736 nel convento di Alesani. Il suo regno durerà solo sette mesi per mancanza di mezzi militari, ma l'episodio resta unico nella storia europea: uno straniero liberamente scelto dai Corsi come re indipendente di fronte a Genova."
+        }
+      }
+    }
+  }
+}

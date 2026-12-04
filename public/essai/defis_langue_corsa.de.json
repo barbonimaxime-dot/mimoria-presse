@@ -1,0 +1,1390 @@
+{
+  "_meta": {
+    "langue": "de",
+    "source": "defis_langue_corsa.json",
+    "version": "S43-14",
+    "note": "S43-11 : 'traduction' contient des PARAPHRASES sémantiques du proverbe (et non la traduction littérale) pour éviter la trivialité du défi en langues romanes (IT/ES surtout) où le mot CO manquant a souvent un cognat direct. La source_fr est la paraphrase FR de référence.\nS43-14 : source_fr re-snapshotté depuis xlsx Maxime ; 44 entrées marquées 'stale' (FR ajusté → retraduction phase 2 attendue).\nS43-14b : 44 entrées 'stale' retraduites par Claude depuis le nouveau FR de Maxime."
+  },
+  "entrees": {
+    "prov_pane_zitelli": {
+      "statut": "traduit",
+      "hash_source": "6e1e3567811bdefd",
+      "source_fr": {
+        "traduction": "Ce qu'on donne aux enfants leur est confié pour un temps, jamais cédé pour toujours.",
+        "litterale": "Le pain donné aux enfants est du pain prêté"
+      },
+      "traduction": {
+        "traduction": "Was man Kindern gibt, wird ihnen für eine Weile anvertraut, niemals für immer überlassen.",
+        "litterale": "Das den Kindern gegebene Brot ist geliehenes Brot"
+      }
+    },
+    "prov_duve_nasci": {
+      "statut": "traduit",
+      "hash_source": "819bd2f7fbf9d03a",
+      "source_fr": {
+        "traduction": "Là où l'on vient au monde, on trouve aussi de quoi se nourrir et grandir.",
+        "litterale": "Là où tu nais, tu pais"
+      },
+      "traduction": {
+        "traduction": "Wo man zur Welt kommt, findet man auch das, was zum Leben und Wachsen nötig ist.",
+        "litterale": "Wo du geboren wirst, dort weidest du"
+      }
+    },
+    "prov_ogni_ochji": {
+      "statut": "traduit",
+      "hash_source": "7ad056bba5a94402",
+      "source_fr": {
+        "traduction": "Chacun juge selon son propre regard et son propre point de vue.",
+        "litterale": "Chacun voit par ses yeux"
+      },
+      "traduction": {
+        "traduction": "Jeder urteilt nach seiner eigenen Sichtweise und seinem eigenen Standpunkt.",
+        "litterale": "Jeder sieht mit seinen eigenen Augen"
+      }
+    },
+    "prov_un_tomba": {
+      "statut": "traduit",
+      "hash_source": "51d15602f236f084",
+      "source_fr": {
+        "traduction": "Ce qui n'achève pas permet de fortifier (l'épreuve renforce celui qui la surpasse).",
+        "litterale": "Ce qui ne tue pas engraisse"
+      },
+      "traduction": {
+        "traduction": "Was nicht vernichtet, erlaubt zu erstarken (die Prüfung stärkt den, der sie überwindet).",
+        "litterale": "Was nicht tötet, macht fett"
+      }
+    },
+    "prov_bugiardu_mente": {
+      "statut": "traduit",
+      "hash_source": "12ef5d569c054361",
+      "source_fr": {
+        "traduction": "Pour mentir longtemps sans se trahir, il faut une excellente mémoire des choses qu'on invente.",
+        "litterale": "Au menteur il faut bonne mémoire"
+      },
+      "traduction": {
+        "traduction": "Um lange zu lügen, ohne sich zu verraten, braucht man ein hervorragendes Erinnerungsvermögen für das Erfundene.",
+        "litterale": "Der Lügner braucht ein gutes Gedächtnis"
+      }
+    },
+    "prov_techju_famitu": {
+      "statut": "traduit",
+      "hash_source": "86816afa56200881",
+      "source_fr": {
+        "traduction": "Celui qui a le ventre plein ne peut comprendre celui qui souffre de la faim.",
+        "litterale": "Le repu ne croit pas l'affamé"
+      },
+      "traduction": {
+        "traduction": "Wer einen vollen Magen hat, kann jenen nicht verstehen, der unter Mangel an Nahrung leidet.",
+        "litterale": "Der Satte glaubt dem Hungrigen nicht"
+      }
+    },
+    "prov_acqua_cheta": {
+      "statut": "traduit",
+      "hash_source": "3c70b335b8c05f3d",
+      "source_fr": {
+        "traduction": "Une eau qui paraît calme érode pourtant ses berges en silence (méfiez-vous des apparences paisibles).",
+        "litterale": "L'eau calme défonce la berge"
+      },
+      "traduction": {
+        "traduction": "Ein Gewässer, das ruhig wirkt, untergräbt im Stillen sein Ufer (misstraue dem friedlichen Schein).",
+        "litterale": "Stilles Wasser durchbricht das Ufer"
+      }
+    },
+    "prov_bastone_barone": {
+      "statut": "traduit",
+      "hash_source": "553cd1e2dc5d8e4f",
+      "source_fr": {
+        "traduction": "Habillez n'importe quel objet avec noblesse, il aura l'air d'un grand seigneur (l'apparence trompe).",
+        "litterale": "Habille un bâton, il paraît un baron"
+      },
+      "traduction": {
+        "traduction": "Kleide einen beliebigen Gegenstand vornehm (er wird wie ein großer Herr aussehen. Der Schein trügt).",
+        "litterale": "Kleide einen Stock, und er scheint ein Baron"
+      }
+    },
+    "prov_omu_stizzosu": {
+      "statut": "traduit",
+      "hash_source": "32540be95c8bb481",
+      "source_fr": {
+        "traduction": "Un homme aigri et coléreux finit toujours par développer des travers et des défauts.",
+        "litterale": "Homme hargneux, homme vicieux"
+      },
+      "traduction": {
+        "traduction": "Ein verbitterter und zorniger Mann entwickelt am Ende stets Fehler und schlechte Gewohnheiten.",
+        "litterale": "Zorniger Mann, lasterhafter Mann"
+      }
+    },
+    "prov_bandera_vechja": {
+      "statut": "traduit",
+      "hash_source": "f1a49f2da9d4a622",
+      "source_fr": {
+        "traduction": "La vieille bannière reste l'honneur de celui qui commande (la fidélité ancienne se respecte).",
+        "litterale": "Vieux drapeau, honneur du capitaine"
+      },
+      "traduction": {
+        "traduction": "Das alte Banner bleibt die Ehre dessen, der befiehlt (alte Treue verdient Achtung).",
+        "litterale": "Alte Fahne, Ehre des Hauptmanns"
+      }
+    },
+    "prov_chi_dorme": {
+      "statut": "traduit",
+      "hash_source": "6e973835a32ba0d3",
+      "source_fr": {
+        "traduction": "Celui qui se repose au lieu d'agir n'attrape rien dans ses filets, et reste le ventre vide.",
+        "litterale": "Qui dort ne prend pas de poissons"
+      },
+      "traduction": {
+        "traduction": "Wer rastet statt zu handeln, fängt nichts in seinen Netzen und bleibt mit leerem Magen zurück.",
+        "litterale": "Wer schläft, fängt keine Fische"
+      }
+    },
+    "prov_chi_arrisica": {
+      "statut": "traduit",
+      "hash_source": "4924640770af58fd",
+      "source_fr": {
+        "traduction": "Sans prendre de risque, il n'y aura même pas un petit os à grignoter en récompense.",
+        "litterale": "Qui ne risque rien n'a rien à ronger"
+      },
+      "traduction": {
+        "traduction": "Ohne Risiko gibt es nicht einmal einen kleinen Knochen zum Knabbern als Belohnung.",
+        "litterale": "Wer nichts wagt, hat nichts zu nagen"
+      }
+    },
+    "prov_chi_stughji": {
+      "statut": "traduit",
+      "hash_source": "810529201e6c55f1",
+      "source_fr": {
+        "traduction": "Celui qui apprend et se cultive n'utilise jamais ses heures en vain.",
+        "litterale": "Qui étudie ne perd pas son temps"
+      },
+      "traduction": {
+        "traduction": "Wer lernt und sich bildet, verbringt seine Stunden niemals vergebens.",
+        "litterale": "Wer lernt, verliert keine Zeit"
+      }
+    },
+    "prov_chi_cerca_trova": {
+      "statut": "traduit",
+      "hash_source": "cb2f5d882804e320",
+      "source_fr": {
+        "traduction": "Celui qui cherche finit toujours par découvrir ce qu'il poursuit.",
+        "litterale": "Qui cherche trouve"
+      },
+      "traduction": {
+        "traduction": "Wer forscht, entdeckt am Ende stets, was er verfolgt.",
+        "litterale": "Wer sucht, findet"
+      }
+    },
+    "prov_una_manu": {
+      "statut": "traduit",
+      "hash_source": "15a8a82022baf2be",
+      "source_fr": {
+        "traduction": "Un geste appelle un geste en retour (les services se rendent mutuellement).",
+        "litterale": "Une main lave l'autre"
+      },
+      "traduction": {
+        "traduction": "Eine Geste verlangt eine Geste zurück (Gefälligkeiten werden gegenseitig erwiesen).",
+        "litterale": "Eine Hand wäscht die andere"
+      }
+    },
+    "prov_be_mai_tardi": {
+      "statut": "traduit",
+      "hash_source": "13b3d3221bceda0e",
+      "source_fr": {
+        "traduction": "Une bonne action est toujours la bienvenue.",
+        "litterale": "Le bien n'est jamais tardif"
+      },
+      "traduction": {
+        "traduction": "Eine gute Tat ist immer willkommen.",
+        "litterale": "Das Gute kommt nie zu spät"
+      }
+    },
+    "prov_tanti_paesi": {
+      "statut": "traduit",
+      "hash_source": "81a04fe357d2e104",
+      "source_fr": {
+        "traduction": "Chaque pays a ses propres habitudes, traditions et façons de faire.",
+        "litterale": "Autant de villages, autant de coutumes"
+      },
+      "traduction": {
+        "traduction": "Jedes Land hat seine eigenen Gewohnheiten, Überlieferungen und Vorgehensweisen.",
+        "litterale": "So viele Dörfer, so viele Bräuche"
+      }
+    },
+    "prov_tardi_ghjunghje": {
+      "statut": "traduit",
+      "hash_source": "f4160195a27b61b8",
+      "source_fr": {
+        "traduction": "Celui qui se présente après les autres trouve toujours le moins bon endroit pour dormir.",
+        "litterale": "Qui arrive tard est mal logé"
+      },
+      "traduction": {
+        "traduction": "Wer nach den anderen erscheint, findet stets den schlechtesten Platz zum Ausruhen.",
+        "litterale": "Wer spät kommt, wohnt schlecht"
+      }
+    },
+    "prov_agnellu_pasquale": {
+      "statut": "traduit",
+      "hash_source": "69d6d09df76a2c98",
+      "source_fr": {
+        "traduction": "À Pâques on mange l'agneau, à Noël le jeune chevreau (chaque saison a son met).",
+        "litterale": "Agneau à Pâques, cabri à Noël"
+      },
+      "traduction": {
+        "traduction": "Zu Ostern isst man Lamm, zu Weihnachten Zicklein (jede Saison hat ihr Gericht).",
+        "litterale": "Lamm zu Ostern, Zicklein zu Weihnachten"
+      }
+    },
+    "prov_focu_alzu": {
+      "statut": "traduit",
+      "hash_source": "c9ca8a190f2eaff9",
+      "source_fr": {
+        "traduction": "Le feu d'aulne brûle vite mais sans réchauffer (méfiez-vous de ce qui flambe sans tenir).",
+        "litterale": "Feu d'aulne, feu faux"
+      },
+      "traduction": {
+        "traduction": "Erlenfeuer brennt schnell, aber wärmt nicht (hüte dich vor dem, was auflodert, ohne zu halten).",
+        "litterale": "Erlenfeuer, falsches Feuer"
+      }
+    },
+    "prov_chi_un_sa_piantà": {
+      "statut": "traduit",
+      "hash_source": "5840b31e55b042ff",
+      "source_fr": {
+        "traduction": "Celui qui ignore le bon moment des semis attend le onzième mois pour s'y mettre (trop tard).",
+        "litterale": "Qui ne sait pas planter, plante en novembre"
+      },
+      "traduction": {
+        "traduction": "Wer den richtigen Zeitpunkt zum Säen verkennt, wartet bis zum elften Monat (zu spät).",
+        "litterale": "Wer nicht pflanzen kann, pflanzt im November"
+      }
+    },
+    "prov_luna_tonda": {
+      "statut": "traduit",
+      "hash_source": "fb6540ab387e9ee3",
+      "source_fr": {
+        "traduction": "Au moment de la pleine lune, élague ce qui perd déjà son feuillage (sagesse paysanne).",
+        "litterale": "À la lune ronde, coupe ce qui perd ses feuilles"
+      },
+      "traduction": {
+        "traduction": "Bei Vollmond schneide das zurück, was schon sein Laub verliert (bäuerliche Weisheit).",
+        "litterale": "Bei rundem Mond schneide, was die Blätter verliert"
+      }
+    },
+    "prov_cavallu_vechju": {
+      "statut": "traduit",
+      "hash_source": "e08f21af010a20a3",
+      "source_fr": {
+        "traduction": "Une vieille monture ne modifie plus sa façon de marcher (l'habitude ne se déracine plus).",
+        "litterale": "Le vieux cheval ne change pas d'allure"
+      },
+      "traduction": {
+        "traduction": "Ein altes Reittier ändert seinen Gang nicht mehr (die Gewohnheit lässt sich nicht mehr ausreißen).",
+        "litterale": "Das alte Pferd ändert seine Gangart nicht"
+      }
+    },
+    "prov_passatu_santu": {
+      "statut": "traduit",
+      "hash_source": "6dcb19e3eb841f5a",
+      "source_fr": {
+        "traduction": "Une fois la célébration passée, plus personne ne pense à s'amuser (on oublie vite l'événement).",
+        "litterale": "Le saint passé, la fête est finie"
+      },
+      "traduction": {
+        "traduction": "Wenn die Feier vorbei ist, denkt niemand mehr ans Feiern (das Ereignis ist schnell vergessen).",
+        "litterale": "Ist der Heilige vorbei, ist das Fest vorbei"
+      }
+    },
+    "prov_bugiardu_centu": {
+      "statut": "traduit",
+      "hash_source": "f7fbf46b55627bbc",
+      "source_fr": {
+        "traduction": "Un seul menteur peut en produire une multitude.",
+        "litterale": "Un menteur en fait cent"
+      },
+      "traduction": {
+        "traduction": "Ein einziger Lügner kann viele hervorbringen.",
+        "litterale": "Ein Lügner macht hundert"
+      }
+    },
+    "prov_omi_parolla": {
+      "statut": "traduit",
+      "hash_source": "bb606429aeafd680",
+      "source_fr": {
+        "traduction": "Les hommes se lient par la parole donnée, comme les bœufs sont attachés par une cordelette.",
+        "litterale": "Les hommes se lient par la parole, les bœufs par la corde"
+      },
+      "traduction": {
+        "traduction": "Männer binden sich durch ihr gegebenes Wort, wie Ochsen mit einer dünnen Schnur gefesselt werden.",
+        "litterale": "Menschen bindet das Wort, Ochsen der Strick"
+      }
+    },
+    "prov_bisognu_lege": {
+      "statut": "traduit",
+      "hash_source": "4cb0809f34faf05a",
+      "source_fr": {
+        "traduction": "Quand la nécessité presse, elle écrase et renverse toutes les règles établies.",
+        "litterale": "Le besoin abat la loi"
+      },
+      "traduction": {
+        "traduction": "Wenn die Not drängt, zermalmt und stürzt sie alle festgelegten Regeln.",
+        "litterale": "Die Not bricht das Gesetz"
+      }
+    },
+    "prov_casa_fatta": {
+      "statut": "traduit",
+      "hash_source": "3f63868356f1af8c",
+      "source_fr": {
+        "traduction": "Une fois la maison construite et la vigne plantée, ne calcule plus ce que cela t'a demandé.",
+        "litterale": "Maison construite et vigne plantée, ne regarde pas combien ça coûte"
+      },
+      "traduction": {
+        "traduction": "Ist das Heim erst gebaut und der Weinstock gepflanzt, rechne nicht mehr nach, was es dich gekostet hat.",
+        "litterale": "Haus gebaut und Rebe gepflanzt, schau nicht, was es kostet"
+      }
+    },
+    "prov_dui_casi": {
+      "statut": "traduit",
+      "hash_source": "85d122baf2f40e83",
+      "source_fr": {
+        "traduction": "Celui qui possède deux demeures verra forcément l'une d'elles laisser passer la pluie.",
+        "litterale": "Qui a deux maisons, dans l'une il pleut"
+      },
+      "traduction": {
+        "traduction": "Wer zwei Wohnstätten besitzt, wird unweigerlich erleben, dass durch eine der Regen hereindringt.",
+        "litterale": "Wer zwei Häuser hat, in einem regnet es"
+      }
+    },
+    "prov_disgraziata_panca": {
+      "statut": "traduit",
+      "hash_source": "a75702bb0e1a7996",
+      "source_fr": {
+        "traduction": "Triste le banc où ne siège aucun ancien aux cheveux argentés (les vieux sages manquent).",
+        "litterale": "Malheureux le banc où ne s'assied pas une barbe blanche"
+      },
+      "traduction": {
+        "traduction": "Traurig die Sitzbank, auf der kein silberhaariger Greis sitzt (die alten Weisen fehlen).",
+        "litterale": "Unglücklich die Bank, auf der kein weißer Bart sitzt"
+      }
+    },
+    "prov_mondu_scala": {
+      "statut": "traduit",
+      "hash_source": "c57200af565c48ba",
+      "source_fr": {
+        "traduction": "Le monde se présente comme une suite de marches : certains les gravissent, d'autres les redescendent.",
+        "litterale": "Le monde est fait en escalier : qui monte et qui descend"
+      },
+      "traduction": {
+        "traduction": "Die Welt erscheint wie eine Reihe von Stufen : die einen steigen hinauf, die anderen wieder hinab.",
+        "litterale": "Die Welt ist eine Treppe: die einen steigen, die anderen fallen"
+      }
+    },
+    "prov_mortu_vivu": {
+      "statut": "traduit",
+      "hash_source": "41f854d86bf87f43",
+      "source_fr": {
+        "traduction": "Celui qui s'éteint laisse de l'espace à celui qui demeure (la place doit être transmise).",
+        "litterale": "Le mort fait de la place au vivant"
+      },
+      "traduction": {
+        "traduction": "Wer erlischt, macht Platz für den, der bleibt (der Platz muss weitergegeben werden).",
+        "litterale": "Der Tote macht dem Lebenden Platz"
+      }
+    },
+    "prov_malannu_solu": {
+      "statut": "traduit",
+      "hash_source": "99c466f0706b90aa",
+      "source_fr": {
+        "traduction": "Un malheur arrive rarement isolé (il en entraîne souvent d'autres dans son sillage).",
+        "litterale": "Un malheur n'arrive jamais seul"
+      },
+      "traduction": {
+        "traduction": "Ein Unglück kommt selten allein (oft zieht es weitere in seinem Gefolge nach sich).",
+        "litterale": "Ein Unglück kommt nie allein"
+      }
+    },
+    "prov_billezza_casa": {
+      "statut": "traduit",
+      "hash_source": "5c1826f956a6eda9",
+      "source_fr": {
+        "traduction": "L'apparence agréable ne nourrit personne (la beauté ne garantit pas de payer les factures).",
+        "litterale": "La beauté ne remplit pas la maison"
+      },
+      "traduction": {
+        "traduction": "Ein angenehmes Aussehen ernährt niemanden (Schönheit zahlt keine Rechnungen).",
+        "litterale": "Schönheit füllt das Haus nicht"
+      }
+    },
+    "prov_spiziale_amore": {
+      "statut": "traduit",
+      "hash_source": "a470f8f9c1aa5271",
+      "source_fr": {
+        "traduction": "Aucun apothicaire ni soignant ne sait guérir les peines de cœur.",
+        "litterale": "Ni apothicaire ni docteur ne peut guérir le mal d'amour"
+      },
+      "traduction": {
+        "traduction": "Kein Apotheker und kein Heiler kann Liebeskummer heilen.",
+        "litterale": "Weder Apotheker noch Arzt heilt das Liebesleid"
+      }
+    },
+    "prov_puce_tossa": {
+      "statut": "traduit",
+      "hash_source": "d13f37ead739f5c4",
+      "source_fr": {
+        "traduction": "Même les plus petits parasites prétendent souffrir d'une affection des poumons (chacun veut paraître important).",
+        "litterale": "Même les puces ont la toux"
+      },
+      "traduction": {
+        "traduction": "Selbst die kleinsten Plagegeister geben vor, an einem Lungenleiden zu erkranken (jeder will wichtig wirken).",
+        "litterale": "Sogar die Flöhe haben Husten"
+      }
+    },
+    "prov_fica_zemba": {
+      "statut": "traduit",
+      "hash_source": "dd7b56063a24b6a3",
+      "source_fr": {
+        "traduction": "Sur l'arbre fruitier qui penche, tout le monde se presse pour cueillir (on s'acharne sur le faible).",
+        "litterale": "Au figuier penché, chacun s'appuie"
+      },
+      "traduction": {
+        "traduction": "Am sich neigenden Obstbaum drängt jeder zur Ernte (auf den Schwachen wird eingeschlagen).",
+        "litterale": "An den schiefen Feigenbaum lehnt sich jeder"
+      }
+    },
+    "prov_atti_fatti": {
+      "statut": "traduit",
+      "hash_source": "5856e9151db3a759",
+      "source_fr": {
+        "traduction": "Les gestes ne sont pas des actes réels (bouger ses bras ne signifie pas agir vraiment).",
+        "litterale": "Les gestes ne sont pas les faits"
+      },
+      "traduction": {
+        "traduction": "Gesten sind keine wirklichen Taten (die Arme bewegen heißt nicht wirklich handeln).",
+        "litterale": "Gesten sind keine Taten"
+      }
+    },
+    "prov_minestra_finestra": {
+      "statut": "traduit",
+      "hash_source": "4ca3ea4f32813605",
+      "source_fr": {
+        "traduction": "Soit on accepte le repas qu'on nous sert, soit on s'enfuit par l'ouverture (pas de demi-mesure).",
+        "litterale": "Ou manger la soupe, ou sauter par la fenêtre"
+      },
+      "traduction": {
+        "traduction": "Entweder nimmt man die aufgetischte Mahlzeit an, oder man flieht durch die Öffnung (keinen Mittelweg).",
+        "litterale": "Entweder die Suppe essen oder aus dem Fenster springen"
+      }
+    },
+    "prov_tal_babbu": {
+      "statut": "traduit",
+      "hash_source": "51f16a5a8a661e5d",
+      "source_fr": {
+        "traduction": "Le père et son descendant mâle se ressemblent toujours (l'enfant tient de son géniteur).",
+        "litterale": "Tel père, tel fils"
+      },
+      "traduction": {
+        "traduction": "Der Vater und sein männlicher Nachkomme gleichen einander stets (der Sohn schlägt nach dem Erzeuger).",
+        "litterale": "Wie der Vater, so der Sohn"
+      }
+    },
+    "prov_ochju_core": {
+      "statut": "traduit",
+      "hash_source": "677c45df90314bba",
+      "source_fr": {
+        "traduction": "Ce que le regard ne perçoit pas, l'organe des émotions ne l'éprouve pas non plus (l'absence efface).",
+        "litterale": "L'œil ne voit pas, le cœur ne sent pas"
+      },
+      "traduction": {
+        "traduction": "Was der Blick nicht wahrnimmt, empfindet auch der Sitz der Gefühle nicht (Abwesenheit löscht aus).",
+        "litterale": "Auge sieht nicht, Herz fühlt nicht"
+      }
+    },
+    "prov_vistu_omu": {
+      "statut": "traduit",
+      "hash_source": "a410836267792063",
+      "source_fr": {
+        "traduction": "Voir un individu, c'est déjà voir ce qu'il pense (l'apparence révèle l'esprit).",
+        "litterale": "Vu l'homme, vue la raison"
+      },
+      "traduction": {
+        "traduction": "Einen Menschen anzusehen heißt schon zu sehen, was er denkt (das Äußere offenbart den Geist).",
+        "litterale": "Den Mann gesehen, den Verstand gesehen"
+      }
+    },
+    "prov_chi_va_pian_va_san": {
+      "statut": "traduit",
+      "hash_source": "2189c41177b2b527",
+      "source_fr": {
+        "traduction": "Celui qui avance avec calme reste en bonne santé et parvient à une grande distance.",
+        "litterale": "Qui va doucement va sainement et va loin"
+      },
+      "traduction": {
+        "traduction": "Wer ruhig voranschreitet, bleibt gesund und gelangt weit hinaus.",
+        "litterale": "Wer langsam geht, geht gesund und weit"
+      }
+    },
+    "prov_chi_pesa_anca": {
+      "statut": "traduit",
+      "hash_source": "38d92d002d5dec33",
+      "source_fr": {
+        "traduction": "Celui qui lève sa jambe pour partir perd à la fois sa place et son siège.",
+        "litterale": "Qui lève la cuisse perd place et banc"
+      },
+      "traduction": {
+        "traduction": "Wer das Bein hebt, um aufzubrechen, verliert zugleich seinen Platz und seinen Sitz.",
+        "litterale": "Wer den Schenkel hebt, verliert Platz und Bank"
+      }
+    },
+    "prov_si_sbaglia_prete": {
+      "statut": "traduit",
+      "hash_source": "f99f83fea0c23f38",
+      "source_fr": {
+        "traduction": "Même le curé peut se tromper à l'endroit le plus sacré pour lui (tout le monde peut se tromper).",
+        "litterale": "Même le prêtre se trompe à l'autel"
+      },
+      "traduction": {
+        "traduction": "Selbst der Priester kann sich an seinem heiligsten Ort irren (jeder kann Fehler machen).",
+        "litterale": "Auch der Priester irrt am Altar"
+      }
+    },
+    "prov_cita_ruina": {
+      "statut": "traduit",
+      "hash_source": "cc617201e180b7a6",
+      "source_fr": {
+        "traduction": "Mieux vaut une cité détruite qu'une pleine lune en fin de semaine (vieille croyance superstitieuse).",
+        "litterale": "Mieux vaut une ville en ruine qu'une lune du samedi"
+      },
+      "traduction": {
+        "traduction": "Lieber eine zerstörte Stadt als ein Vollmond am Wochenende (alter Aberglaube).",
+        "litterale": "Besser eine Stadt in Trümmern als ein Samstagsmond"
+      }
+    },
+    "prov_ochji_acqua": {
+      "statut": "traduit",
+      "hash_source": "010d9df3bb7b31a1",
+      "source_fr": {
+        "traduction": "Les yeux sont remplis de liquide (ils peuvent se tromper, ils ne sont pas fiables).",
+        "litterale": "Les yeux sont d'eau"
+      },
+      "traduction": {
+        "traduction": "Die Augen sind voller Flüssigkeit (sie können sich täuschen, sie sind unzuverlässig).",
+        "litterale": "Die Augen sind aus Wasser"
+      }
+    },
+    "prov_lasciatu_persu": {
+      "statut": "traduit",
+      "hash_source": "b43492176fb9af52",
+      "source_fr": {
+        "traduction": "Tout ce qu'on abandonne derrière soi est définitivement perdu (il faut saisir les occasions).",
+        "litterale": "Tout ce qui est laissé est perdu"
+      },
+      "traduction": {
+        "traduction": "Alles, was man hinter sich lässt, ist auf immer verloren (Gelegenheiten muss man ergreifen).",
+        "litterale": "Alles, was man lässt, ist verloren"
+      }
+    },
+    "prov_amicu_di_tutti": {
+      "statut": "traduit",
+      "hash_source": "a6a72c71c3e6bd6a",
+      "source_fr": {
+        "traduction": "Celui qui est l'ami de chacun n'est en réalité l'ami d'aucune personne en particulier.",
+        "litterale": "Ami de tous, ami de personne"
+      },
+      "traduction": {
+        "traduction": "Wer mit allen befreundet ist, ist in Wahrheit mit niemandem im Besonderen befreundet.",
+        "litterale": "Freund von allen, Freund von niemandem"
+      }
+    },
+    "prov_a_lingua_ossu": {
+      "statut": "traduit",
+      "hash_source": "81a01c8403338976",
+      "source_fr": {
+        "traduction": "La langue n'est qu'un muscle, mais peut briser autrui (les mots blessent).",
+        "litterale": "La langue n'a pas d'os mais elle brise les os"
+      },
+      "traduction": {
+        "traduction": "Die Zunge ist nur ein Muskel, doch sie kann andere verletzen (Worte verwunden).",
+        "litterale": "Die Zunge hat keinen Knochen, doch sie bricht Knochen"
+      }
+    },
+    "prov_acqua_passata": {
+      "statut": "traduit",
+      "hash_source": "8eba4303550f52d0",
+      "source_fr": {
+        "traduction": "Une fois écoulée, l'eau ne peut plus aider à moudre (il n'est pas utile de penser à ce qui est passé).",
+        "litterale": "Eau passée ne fait plus tourner le moulin"
+      },
+      "traduction": {
+        "traduction": "Einmal abgeflossen, kann das Wasser nicht mehr mahlen helfen (es nützt nichts, an Vergangenes zu denken).",
+        "litterale": "Vergangenes Wasser treibt die Mühle nicht mehr"
+      }
+    },
+    "prov_chi_semina_vinti": {
+      "statut": "traduit",
+      "hash_source": "0b1d815d9c7e935b",
+      "source_fr": {
+        "traduction": "Qui sème le vent comme des graines récoltera forcément un grand orage (les actes ont des conséquences).",
+        "litterale": "Qui sème le vent récolte la tempête"
+      },
+      "traduction": {
+        "traduction": "Wer Wind sät wie Saatgut, wird zwangsläufig einen großen Sturm ernten (Taten haben Folgen).",
+        "litterale": "Wer Wind sät, erntet Sturm"
+      }
+    },
+    "prov_pocu_a_pocu": {
+      "statut": "traduit",
+      "hash_source": "2683358f0bb49123",
+      "source_fr": {
+        "traduction": "Par petites quantités successives, on parvient à constituer le total désiré.",
+        "litterale": "Petit à petit la somme s'arrange"
+      },
+      "traduction": {
+        "traduction": "Mit kleinen aufeinanderfolgenden Mengen erreicht man die gewünschte Summe.",
+        "litterale": "Nach und nach fügt sich die Summe"
+      }
+    },
+    "prov_natale_focu": {
+      "statut": "traduit",
+      "hash_source": "3c8308f507b28e5e",
+      "source_fr": {
+        "traduction": "Si en décembre on profite du dehors, à Pâques on se réchauffera près du feu.",
+        "litterale": "Noël au balcon, Pâques au tison"
+      },
+      "traduction": {
+        "traduction": "Wenn man im Dezember die freie Luft genießt, wird man Ostern am Feuer sitzen müssen.",
+        "litterale": "Weihnachten auf dem Balkon, Ostern am Glutstock"
+      }
+    },
+    "prov_nasce_tondu": {
+      "statut": "traduit",
+      "hash_source": "f0d9b1d4ff6f7d1b",
+      "source_fr": {
+        "traduction": "Celui qui est rond à sa naissance ne peut finir avec quatre angles droits (il y a certaines choses qu'on ne peut pas changer).",
+        "litterale": "Qui naît rond ne peut mourir carré"
+      },
+      "traduction": {
+        "traduction": "Wer rund geboren wird, kann nicht mit vier rechten Winkeln enden (manche Dinge lassen sich nicht ändern).",
+        "litterale": "Wer rund geboren wird, kann nicht eckig sterben"
+      }
+    },
+    "prov_pane_casa": {
+      "statut": "traduit",
+      "hash_source": "b594a79617d87757",
+      "source_fr": {
+        "traduction": "Lorsque la faim se manifeste, le pain passerait pour du gâteau.",
+        "litterale": "Quand la faim touche, le pain paraît gâteau"
+      },
+      "traduction": {
+        "traduction": "Wenn der Hunger sich meldet, ginge Brot als Kuchen durch.",
+        "litterale": "Wenn der Hunger anklopft, scheint das Brot ein Kuchen"
+      }
+    },
+    "prov_ognunu_focu": {
+      "statut": "traduit",
+      "hash_source": "b5d975bcc4089e3f",
+      "source_fr": {
+        "traduction": "Chacun attise son propre brasier (chacun s'occupe de ses propres affaires).",
+        "litterale": "Chacun attise son propre feu"
+      },
+      "traduction": {
+        "traduction": "Jeder schürt seine eigene Glut (jeder kümmert sich um seine eigenen Angelegenheiten).",
+        "litterale": "Jeder schürt sein eigenes Feuer"
+      }
+    },
+    "prov_capu_pesce": {
+      "statut": "traduit",
+      "hash_source": "1f9c820f51f5e44d",
+      "source_fr": {
+        "traduction": "Le partie suppérieure du poisson pourrit en premier (la décadence et corruption viennent d'en haut).",
+        "litterale": "Le poisson pue par la tête"
+      },
+      "traduction": {
+        "traduction": "Der obere Teil des Fisches verdirbt zuerst (Niedergang und Korruption kommen von oben).",
+        "litterale": "Der Fisch stinkt vom Kopf her"
+      }
+    },
+    "prov_mela_arburu": {
+      "statut": "traduit",
+      "hash_source": "443b9ad3bdb7acba",
+      "source_fr": {
+        "traduction": "Le fruit ne tombe jamais loin du tronc qui l'a porté (on tient toujours de ses parents).",
+        "litterale": "La pomme ne tombe pas loin de l'arbre"
+      },
+      "traduction": {
+        "traduction": "Die Frucht fällt niemals weit vom Stamm, der sie getragen hat (man kommt stets nach den Eltern).",
+        "litterale": "Der Apfel fällt nicht weit vom Baum"
+      }
+    },
+    "prov_focu_paglia": {
+      "statut": "traduit",
+      "hash_source": "c56445bdf8ee2f6c",
+      "source_fr": {
+        "traduction": "On ne peut pas  éteindre un feu en utilisant du foin sec (certaines solutions aggravent le problème).",
+        "litterale": "On n'éteint pas le feu avec de la paille"
+      },
+      "traduction": {
+        "traduction": "Man kann ein Feuer nicht mit trockenem Heu löschen (manche Lösungen verschlimmern das Problem).",
+        "litterale": "Man löscht das Feuer nicht mit Stroh"
+      }
+    },
+    "expr_notte_ceca": {
+      "statut": "traduit",
+      "hash_source": "630b40cb645cc391",
+      "source_fr": {
+        "traduction": "Expression pour désigner une obscurité totale, où l'on ne distingue plus rien.",
+        "litterale": "C'est nuit aveugle"
+      },
+      "traduction": {
+        "traduction": "Ausdruck für völlige Finsternis, in der man nichts mehr unterscheiden kann.",
+        "litterale": "Es ist blinde Nacht"
+      }
+    },
+    "expr_fa_musu": {
+      "statut": "traduit",
+      "hash_source": "e7cb50b6b274353e",
+      "source_fr": {
+        "traduction": "Adopter une mine boudeuse, montrer son mécontentement par le visage.",
+        "litterale": "Faire le museau"
+      },
+      "traduction": {
+        "traduction": "Eine schmollende Miene aufsetzen, seinen Unmut durch das Gesicht zeigen.",
+        "litterale": "Die Schnauze ziehen"
+      }
+    },
+    "expr_biancu_candela": {
+      "statut": "traduit",
+      "hash_source": "0a28ca09d39fc1cc",
+      "source_fr": {
+        "traduction": "Avoir le teint très pâle, livide (couleur de la cire).",
+        "litterale": "Il est blanc comme une bougie"
+      },
+      "traduction": {
+        "traduction": "Eine sehr blasse, fahle Gesichtsfarbe haben (wachsfarben).",
+        "litterale": "Er ist weiß wie eine Kerze"
+      }
+    },
+    "expr_morte_vescu": {
+      "statut": "traduit",
+      "hash_source": "eb8b8d04ea76d580",
+      "source_fr": {
+        "traduction": "Très rarement, à intervalles éloignés (par référence à la disparition d'un haut prélat).",
+        "litterale": "À chaque mort d'évêque"
+      },
+      "traduction": {
+        "traduction": "Sehr selten, in weit auseinanderliegenden Abständen (in Anspielung auf das Ableben eines hohen Geistlichen).",
+        "litterale": "Bei jedem Tod eines Bischofs"
+      }
+    },
+    "expr_ci_he_un_mondu": {
+      "statut": "traduit",
+      "hash_source": "fe7804fda1f472d9",
+      "source_fr": {
+        "traduction": "Désigne un endroit où il y a beaucoup de monde.",
+        "litterale": "Il y a un monde fou"
+      },
+      "traduction": {
+        "traduction": "Bezeichnet einen Ort, an dem sehr viele Leute sind.",
+        "litterale": "Da ist eine verrückte Welt"
+      }
+    },
+    "expr_falla_finita": {
+      "statut": "traduit",
+      "hash_source": "9e826a6b540d23e9",
+      "source_fr": {
+        "traduction": "Mettre un point d'arrêt définitif à une situation.",
+        "litterale": "En finir"
+      },
+      "traduction": {
+        "traduction": "Eine Situation endgültig beenden.",
+        "litterale": "Damit Schluss machen"
+      }
+    },
+    "expr_parla_pianu": {
+      "statut": "traduit",
+      "hash_source": "3083b426763cdc54",
+      "source_fr": {
+        "traduction": "S'exprimer sans précipitation ou à voix basse.",
+        "litterale": "Parler doucement"
+      },
+      "traduction": {
+        "traduction": "Sich ohne Eile oder mit leiser Stimme äußern.",
+        "litterale": "Leise sprechen"
+      }
+    },
+    "expr_rompe_stacche": {
+      "statut": "traduit",
+      "hash_source": "148cbf62b0805e99",
+      "source_fr": {
+        "traduction": "Importuner quelqu'un.",
+        "litterale": "Casser les poches"
+      },
+      "traduction": {
+        "traduction": "Jemanden belästigen.",
+        "litterale": "Die Taschen zerbrechen"
+      }
+    },
+    "expr_rode_ceci": {
+      "statut": "traduit",
+      "hash_source": "022861e8b8e9249a",
+      "source_fr": {
+        "traduction": "Ressasser sa rancœur (image de quelqu'un qui mâche de petits légumes secs).",
+        "litterale": "Ronger des pois chiches"
+      },
+      "traduction": {
+        "traduction": "Über seinen Groll grübeln (Bild von jemandem, der kleine getrocknete Hülsenfrüchte kaut).",
+        "litterale": "Kichererbsen nagen"
+      }
+    },
+    "expr_matinata_latina": {
+      "statut": "traduit",
+      "hash_source": "80ca65fa0670efe0",
+      "source_fr": {
+        "traduction": "Une aube limpide, lumineuse, de Méditerrannée.",
+        "litterale": "C'est une matinée latine"
+      },
+      "traduction": {
+        "traduction": "Eine klare, helle, mediterrane Morgendämmerung.",
+        "litterale": "Es ist ein lateinischer Morgen"
+      }
+    },
+    "expr_pigliassi_pianu": {
+      "statut": "traduit",
+      "hash_source": "167770204ccf0887",
+      "source_fr": {
+        "traduction": "Prendre tout son temps.",
+        "litterale": "Se la prendre doucement"
+      },
+      "traduction": {
+        "traduction": "Sich ganz viel Zeit lassen.",
+        "litterale": "Es langsam nehmen"
+      }
+    },
+    "expr_pistà_acqua": {
+      "statut": "traduit",
+      "hash_source": "07e6ed50bdb25d53",
+      "source_fr": {
+        "traduction": "Faire des efforts qui ne produisent aucun résultat.",
+        "litterale": "C'est comme piocher dans le mouillé"
+      },
+      "traduction": {
+        "traduction": "Anstrengungen unternehmen, die keinerlei Ergebnis bringen.",
+        "litterale": "Es ist wie im Nassen hacken"
+      }
+    },
+    "expr_acqua_in_bocca": {
+      "statut": "traduit",
+      "hash_source": "4e59a7664e4630d8",
+      "source_fr": {
+        "traduction": "Garder secret, ne rien laisser sortir de ses lèvres.",
+        "litterale": "De l'eau dans la bouche"
+      },
+      "traduction": {
+        "traduction": "Geheim halten, nichts über die Lippen kommen lassen.",
+        "litterale": "Wasser im Mund"
+      }
+    },
+    "expr_caccia_sangue": {
+      "statut": "traduit",
+      "hash_source": "4a3dd1ce9a368560",
+      "source_fr": {
+        "traduction": "Obtenir quelque chose d'impossible (extraire du sang d'un minéral).",
+        "litterale": "Tirer le sang d'une pierre"
+      },
+      "traduction": {
+        "traduction": "Etwas Unmögliches erreichen (Blut aus einem Stein pressen).",
+        "litterale": "Aus einem Stein Blut ziehen"
+      }
+    },
+    "expr_tira_petra": {
+      "statut": "traduit",
+      "hash_source": "45d47f9347d996d0",
+      "source_fr": {
+        "traduction": "Agir de façon sournoise, frapper sans se faire voir (cacher le membre qui a fait le geste).",
+        "litterale": "Lancer la pierre et cacher la main"
+      },
+      "traduction": {
+        "traduction": "Hinterhältig handeln, zuschlagen, ohne gesehen zu werden (die Hand verbergen, die es getan hat).",
+        "litterale": "Den Stein werfen und die Hand verstecken"
+      }
+    },
+    "expr_dui_ochji": {
+      "statut": "traduit",
+      "hash_source": "7f92c917216d65bb",
+      "source_fr": {
+        "traduction": "Dormir profondément, en confiance totale (avec ses deux organes de la vue fermés).",
+        "litterale": "Dormir des deux yeux"
+      },
+      "traduction": {
+        "traduction": "Tief schlafen, in vollem Vertrauen (mit beiden Sehorganen geschlossen).",
+        "litterale": "Mit beiden Augen schlafen"
+      }
+    },
+    "expr_chiodu_capu": {
+      "statut": "traduit",
+      "hash_source": "a8520948c32c26f4",
+      "source_fr": {
+        "traduction": "Avoir une obsession, une idée fixe (comme une pointe métallique plantée dans la boîte crânienne).",
+        "litterale": "Avoir un clou dans la tête"
+      },
+      "traduction": {
+        "traduction": "Eine fixe Idee haben (wie eine Metallspitze, die in den Schädel getrieben wurde).",
+        "litterale": "Einen Nagel im Kopf haben"
+      }
+    },
+    "expr_perde_capu": {
+      "statut": "traduit",
+      "hash_source": "efaab24991007aae",
+      "source_fr": {
+        "traduction": "S'affoler, ne plus penser droit (comme si l'on perdait l'organe qui contient la raison).",
+        "litterale": "Perdre la tête"
+      },
+      "traduction": {
+        "traduction": "In Panik geraten, nicht mehr klar denken (als verlöre man das Organ, das die Vernunft beherbergt).",
+        "litterale": "Den Kopf verlieren"
+      }
+    },
+    "expr_manu_focu": {
+      "statut": "traduit",
+      "hash_source": "d95dfce11b5ff513",
+      "source_fr": {
+        "traduction": "Être absolument sûr de quelque chose (au point de risquer une brûlure pour le prouver).",
+        "litterale": "Mettre la main au feu"
+      },
+      "traduction": {
+        "traduction": "Sich einer Sache absolut sicher sein (bis hin zum Risiko einer Verbrennung als Beweis).",
+        "litterale": "Die Hand ins Feuer legen"
+      }
+    },
+    "expr_corre_dietru": {
+      "statut": "traduit",
+      "hash_source": "e251603c8894a015",
+      "source_fr": {
+        "traduction": "Poursuivre quelque chose d'insaisissable, qu'on ne pourra jamais rattraper (image du souffle d'air).",
+        "litterale": "Courir derrière le vent"
+      },
+      "traduction": {
+        "traduction": "Etwas Unfassbares verfolgen, das man niemals einholen kann (Bild des Lufthauches).",
+        "litterale": "Dem Wind hinterherlaufen"
+      }
+    },
+    "expr_focu_paglia_2": {
+      "statut": "traduit",
+      "hash_source": "32a2cde3eddc4df9",
+      "source_fr": {
+        "traduction": "Un enthousiasme bref et sans lendemain (embrasement qui retombe aussitôt).",
+        "litterale": "Un feu de paille"
+      },
+      "traduction": {
+        "traduction": "Eine kurze Begeisterung ohne Folgen (ein Aufflammen, das sofort wieder erlischt).",
+        "litterale": "Ein Strohfeuer"
+      }
+    },
+    "expr_ride_sottu": {
+      "statut": "traduit",
+      "hash_source": "2c7d04d5b9216ec6",
+      "source_fr": {
+        "traduction": "Rire en silence, en dissimulant son amusement (image des poils du visage masculin).",
+        "litterale": "Rire sous les moustaches"
+      },
+      "traduction": {
+        "traduction": "Im Stillen lachen, sein Vergnügen verbergend (Bild der männlichen Gesichtsbehaarung).",
+        "litterale": "Unter dem Schnurrbart lachen"
+      }
+    },
+    "expr_pruchella_duri": {
+      "statut": "traduit",
+      "hash_source": "5cd094afe6befcba",
+      "source_fr": {
+        "traduction": "Souhait que les choses se prolongent (formule attribuée à la mère de Napoléon).",
+        "litterale": "Tout va bien, et qu'elle dure !"
+      },
+      "traduction": {
+        "traduction": "Wunsch, dass die Dinge anhalten mögen (Maria Letizia Bonaparte zugeschrieben).",
+        "litterale": "Alles geht gut, und möge es dauern!"
+      }
+    },
+    "expr_pace_salute": {
+      "statut": "traduit",
+      "hash_source": "59d68258fc9f9814",
+      "source_fr": {
+        "traduction": "Vœu traditionnel formulé en début d'année, souhaitant tranquillité et bien-être physique.",
+        "litterale": "Paix et santé"
+      },
+      "traduction": {
+        "traduction": "Traditioneller Neujahrswunsch für Ruhe und körperliches Wohlergehen.",
+        "litterale": "Friede und Gesundheit"
+      }
+    },
+    "expr_ringrazia_vi": {
+      "statut": "traduit",
+      "hash_source": "3df7cfd54f59ebf0",
+      "source_fr": {
+        "traduction": "Formule polie pour exprimer sa gratitude envers quelqu'un (forme vouvoyée).",
+        "litterale": "À vous remercier !"
+      },
+      "traduction": {
+        "traduction": "Höfliche Wendung, um seinen Dank gegenüber jemandem auszudrücken (Höflichkeitsform).",
+        "litterale": "Euch zu danken!"
+      }
+    },
+    "expr_à_prestu": {
+      "statut": "traduit",
+      "hash_source": "8104b982079a6329",
+      "source_fr": {
+        "traduction": "Salutation à utiliser en se quittant, en annonçant un revoir rapide.",
+        "litterale": "À bientôt !"
+      },
+      "traduction": {
+        "traduction": "Verabschiedung beim Auseinandergehen, mit Aussicht auf ein baldiges Wiedersehen.",
+        "litterale": "Bis bald!"
+      }
+    },
+    "expr_bona_furtuna": {
+      "statut": "traduit",
+      "hash_source": "6a1532b73ad09da3",
+      "source_fr": {
+        "traduction": "Souhait formulé à quelqu'un avant une épreuve ou un défi.",
+        "litterale": "Bonne fortune !"
+      },
+      "traduction": {
+        "traduction": "Wunsch, der jemandem vor einer Prüfung oder Herausforderung zugesprochen wird.",
+        "litterale": "Gutes Glück!"
+      }
+    },
+    "expr_per_piace": {
+      "statut": "traduit",
+      "hash_source": "819586832892fff6",
+      "source_fr": {
+        "traduction": "Formule de politesse pour accompagner une demande.",
+        "litterale": "Par plaisir !"
+      },
+      "traduction": {
+        "traduction": "Höflichkeitsformel, die eine Bitte begleitet.",
+        "litterale": "Zu Gefallen!"
+      }
+    },
+    "expr_bon_appetitu": {
+      "statut": "traduit",
+      "hash_source": "3723921373d5f961",
+      "source_fr": {
+        "traduction": "Souhait adressé à quelqu'un qui va manger.",
+        "litterale": "Bon appétit !"
+      },
+      "traduction": {
+        "traduction": "Wunsch, der jemandem vor dem Essen zugesprochen wird.",
+        "litterale": "Guten Appetit!"
+      }
+    },
+    "expr_ben_vinuta": {
+      "statut": "traduit",
+      "hash_source": "e6c99fdac334b877",
+      "source_fr": {
+        "traduction": "Formule d'accueil chaleureux adressée à plusieurs personnes qui arrivent.",
+        "litterale": "Bien venus !"
+      },
+      "traduction": {
+        "traduction": "Herzliche Willkommensformel, die an mehrere ankommende Personen gerichtet ist.",
+        "litterale": "Wohl gekommen!"
+      }
+    },
+    "expr_à_dopu": {
+      "statut": "traduit",
+      "hash_source": "d07b6e5ade33df0e",
+      "source_fr": {
+        "traduction": "Formule pour se dire au revoir quand on sait qu'on se reverra dans la journée.",
+        "litterale": "À après !"
+      },
+      "traduction": {
+        "traduction": "Verabschiedung in der Erwartung, einander noch am selben Tag wiederzusehen.",
+        "litterale": "Bis nachher!"
+      }
+    },
+    "expr_mi_chjamu": {
+      "statut": "traduit",
+      "hash_source": "909052fae3cb28a6",
+      "source_fr": {
+        "traduction": "Formule pour se présenter et donner son prénom (verbe au présent, 1ʳᵉ personne).",
+        "litterale": "Je m'appelle Pierre"
+      },
+      "traduction": {
+        "traduction": "Wendung, um sich vorzustellen und seinen Namen zu nennen (Verb im Präsens, 1. Person).",
+        "litterale": "Ich heiße Petru"
+      }
+    },
+    "expr_andemu": {
+      "statut": "traduit",
+      "hash_source": "96a6e8c68fa20c35",
+      "source_fr": {
+        "traduction": "Exclamation de départ : on bouge, on part ! (verbe à l'impératif).",
+        "litterale": "Allons !"
+      },
+      "traduction": {
+        "traduction": "Aufbruchsruf: Wir gehen, los geht's! (Verb im Imperativ).",
+        "litterale": "Gehen wir!"
+      }
+    },
+    "expr_tantu_megliu": {
+      "statut": "traduit",
+      "hash_source": "561c1b749b18530d",
+      "source_fr": {
+        "traduction": "Exclamation marquant la satisfaction que quelque chose tourne avantageusement.",
+        "litterale": "Tant mieux !"
+      },
+      "traduction": {
+        "traduction": "Ausruf, der die Zufriedenheit ausdrückt, dass etwas gut ausgeht.",
+        "litterale": "Umso besser!"
+      }
+    },
+    "expr_forza_curaghju": {
+      "statut": "traduit",
+      "hash_source": "414fe90d7c0d55ba",
+      "source_fr": {
+        "traduction": "Encouragement adressé à quelqu'un qui affronte une difficulté.",
+        "litterale": "Force et courage !"
+      },
+      "traduction": {
+        "traduction": "Ermutigung an jemanden, der eine Schwierigkeit angeht.",
+        "litterale": "Kraft und Mut!"
+      }
+    },
+    "expr_un_capisce": {
+      "statut": "traduit",
+      "hash_source": "5ce27b6cee96d531",
+      "source_fr": {
+        "traduction": "Formule pour signaler son incompréhension (verbe au présent, 1ʳᵉ personne).",
+        "litterale": "Je ne comprends pas"
+      },
+      "traduction": {
+        "traduction": "Wendung, um sein Nichtverstehen anzuzeigen (Verb im Präsens, 1. Person).",
+        "litterale": "Ich verstehe nicht"
+      }
+    },
+    "expr_ai_vistu": {
+      "statut": "traduit",
+      "hash_source": "5315e9aa42a1690e",
+      "source_fr": {
+        "traduction": "Question pour demander à quelqu'un s'il a remarqué quelque chose (verbe au passé, 2ᵉ personne).",
+        "litterale": "As-tu vu ?"
+      },
+      "traduction": {
+        "traduction": "Frage, ob jemand etwas bemerkt hat (Verb in der Vergangenheit, 2. Person).",
+        "litterale": "Hast du gesehen?"
+      }
+    },
+    "expr_chi_si_dice": {
+      "statut": "traduit",
+      "hash_source": "fdfc2a67d946cff4",
+      "source_fr": {
+        "traduction": "Question pour s'enquérir des nouvelles : qu'est-ce qui se raconte ?",
+        "litterale": "Que se dit-il ?"
+      },
+      "traduction": {
+        "traduction": "Frage, um Neuigkeiten zu erfragen: Was erzählt man?",
+        "litterale": "Was sagt man?"
+      }
+    },
+    "expr_chi_ti_pare": {
+      "statut": "traduit",
+      "hash_source": "7d31cf06a5fe9743",
+      "source_fr": {
+        "traduction": "Question pour demander son avis.",
+        "litterale": "Qu'est-ce qui te semble ?"
+      },
+      "traduction": {
+        "traduction": "Frage, um nach jemandes Meinung zu fragen.",
+        "litterale": "Was scheint es dir?"
+      }
+    },
+    "expr_per_avà": {
+      "statut": "traduit",
+      "hash_source": "8fc4d3684574529a",
+      "source_fr": {
+        "traduction": "Locution temporelle indiquant le moment présent.",
+        "litterale": "Pour maintenant ça va"
+      },
+      "traduction": {
+        "traduction": "Zeitliche Wendung, die den gegenwärtigen Moment bezeichnet.",
+        "litterale": "Für jetzt geht es gut"
+      }
+    },
+    "expr_in_furia": {
+      "statut": "traduit",
+      "hash_source": "5e9505a45333a935",
+      "source_fr": {
+        "traduction": "Désigne quelqu'un qui se hâte beaucoup, qui est pressé.",
+        "litterale": "Il va en furie"
+      },
+      "traduction": {
+        "traduction": "Bezeichnet jemanden, der sich sehr beeilt, der es eilig hat.",
+        "litterale": "Er geht in Eile"
+      }
+    },
+    "expr_à_chì_ora": {
+      "statut": "traduit",
+      "hash_source": "5964d32104a7a32c",
+      "source_fr": {
+        "traduction": "Question pour s'enquérir du moment précis d'un événement (unité de durée).",
+        "litterale": "À quelle heure ?"
+      },
+      "traduction": {
+        "traduction": "Frage nach dem genauen Zeitpunkt eines Ereignisses (Zeiteinheit).",
+        "litterale": "Um welche Stunde?"
+      }
+    },
+    "expr_face_un_pezzu": {
+      "statut": "traduit",
+      "hash_source": "64bccf2f2fae0ed7",
+      "source_fr": {
+        "traduction": "Exclamation pour dire que beaucoup de temps a passé (un morceau, un segment de temps).",
+        "litterale": "Ça fait un morceau !"
+      },
+      "traduction": {
+        "traduction": "Ausruf, dass viel Zeit vergangen ist (ein Stück, ein Zeitabschnitt).",
+        "litterale": "Es macht ein Stück!"
+      }
+    },
+    "expr_ch_ne_simu": {
+      "statut": "traduit",
+      "hash_source": "3589a33e28159012",
+      "source_fr": {
+        "traduction": "Question pour faire un point d'étape sur une situation en cours (verbe d'état, 1ʳᵉ personne pluriel).",
+        "litterale": "À quoi en sommes-nous ?"
+      },
+      "traduction": {
+        "traduction": "Frage zur Standortbestimmung einer laufenden Situation (Zustandsverb, 1. Person Plural).",
+        "litterale": "Bei was sind wir?"
+      }
+    },
+    "expr_mi_puzza_salute": {
+      "statut": "traduit",
+      "hash_source": "c40256a648d884f8",
+      "source_fr": {
+        "traduction": "Expression pour dire qu'on est en pleine forme (le bien-être physique se ressent fortement).",
+        "litterale": "La santé me sent fort"
+      },
+      "traduction": {
+        "traduction": "Ausdruck dafür, dass man in Bestform ist (körperliches Wohlbefinden ist deutlich spürbar).",
+        "litterale": "Die Gesundheit riecht mir stark"
+      }
+    },
+    "expr_aghju_techja": {
+      "statut": "traduit",
+      "hash_source": "170b1996b65a2706",
+      "source_fr": {
+        "traduction": "Expression de saturation : on en a pris suffisamment, on n'en peut plus (état du ventre plein).",
+        "litterale": "J'en ai une satiété"
+      },
+      "traduction": {
+        "traduction": "Ausdruck der Sättigung : man hat genug gehabt, man kann nicht mehr (Zustand des vollen Bauches).",
+        "litterale": "Ich habe eine Sättigung davon"
+      }
+    },
+    "prov_saccu_viotu": {
+      "statut": "traduit",
+      "hash_source": "ecac4d6d4f83a40b",
+      "source_fr": {
+        "traduction": "Sans nourriture dans le ventre, le corps ne peut se tenir d'aplomb (il faut s'alimenter pour rester en forme).",
+        "litterale": "Sac vide ne peut tenir debout"
+      },
+      "traduction": {
+        "traduction": "Ohne Nahrung im Bauch hält sich der Körper nicht aufrecht (man muss essen, um fit zu bleiben).",
+        "litterale": "Ein leerer Sack kann nicht stehen"
+      }
+    },
+    "prov_pane_pernice": {
+      "statut": "traduit",
+      "hash_source": "f75386f6694b9695",
+      "source_fr": {
+        "traduction": "On ne dévoile pas ce qui se passe sous son propre toit (discrétion familiale).",
+        "litterale": "Pain et perdrix, on ne dit pas les affaires de la maison"
+      },
+      "traduction": {
+        "traduction": "Was unter dem eigenen Dach geschieht, wird nicht preisgegeben (familiäre Diskretion).",
+        "litterale": "Brot und Rebhuhn, die Sachen des Hauses sagt man nicht"
+      }
+    },
+    "prov_dona_omu": {
+      "statut": "traduit",
+      "hash_source": "0a00aacdee0f7095",
+      "source_fr": {
+        "traduction": "C'est la femme qui forme, éduque et façonne l'individu masculin (l'influence féminine est essentielle dans la construction d'un homme).",
+        "litterale": "La femme fait l'homme"
+      },
+      "traduction": {
+        "traduction": "Es ist die Frau, die den Mann formt, erzieht und prägt (der weibliche Einfluss ist beim Werden eines Mannes wesentlich).",
+        "litterale": "Die Frau macht den Mann"
+      }
+    },
+    "prov_volpe_viziu": {
+      "statut": "traduit",
+      "hash_source": "f186f77326ca41ff",
+      "source_fr": {
+        "traduction": "L'animal rusé peut perdre sa fourrure avec l'âge mais conserve toujours sa nature trompeuse (on ne se débarrasse pas de ses défauts).",
+        "litterale": "Le renard perd son poil mais pas son vice"
+      },
+      "traduction": {
+        "traduction": "Das listige Tier mag mit dem Alter sein Fell verlieren, behält aber stets seine trügerische Natur (man wird seine Fehler nicht los).",
+        "litterale": "Der Fuchs verliert das Haar, aber nicht das Laster"
+      }
+    },
+    "prov_asgiu_casgiu": {
+      "statut": "traduit",
+      "hash_source": "a8df7bd22d2bf2cb",
+      "source_fr": {
+        "traduction": "Prendre son temps sans se hâter, c'est ce qui produit le bon résultat (image de la maturation des produits laitiers).",
+        "litterale": "L'aise fait le fromage"
+      },
+      "traduction": {
+        "traduction": "Sich Zeit lassen, ohne zu hetzen, bringt das gute Ergebnis hervor (Bild der Reifung von Milchprodukten).",
+        "litterale": "Die Muße macht den Käse"
+      }
+    },
+    "prov_barba_sumeri": {
+      "statut": "traduit",
+      "hash_source": "35d5293076ce4f09",
+      "source_fr": {
+        "traduction": "Vouloir civiliser ou éduquer ce qui ne peut l'être, c'est gaspiller à la fois son temps, ses ressources et son énergie.",
+        "litterale": "À faire la barbe aux ânes, on perd savon et temps"
+      },
+      "traduction": {
+        "traduction": "Etwas zivilisieren oder erziehen zu wollen, das es nicht sein kann, vergeudet Zeit, Mittel und Energie.",
+        "litterale": "Eseln den Bart zu scheren kostet Seife und Zeit"
+      }
+    },
+    "prov_bocca_chjosa": {
+      "statut": "traduit",
+      "hash_source": "4d9953344af4a22e",
+      "source_fr": {
+        "traduction": "Celui qui sait garder le silence n'aura pas d'ennuis.",
+        "litterale": "Dans une bouche fermée n'entrent pas de mouches"
+      },
+      "traduction": {
+        "traduction": "Wer zu schweigen weiß, wird keinen Ärger haben.",
+        "litterale": "In einen geschlossenen Mund fliegen keine Fliegen"
+      }
+    },
+    "prov_megliu_pocu": {
+      "statut": "traduit",
+      "hash_source": "06c06c6bf2940f28",
+      "source_fr": {
+        "traduction": "Une petite quantité reste préférable à ne rien avoir du tout (savoir se contenter du peu que l'on a).",
+        "litterale": "Mieux vaut peu que rien"
+      },
+      "traduction": {
+        "traduction": "Eine kleine Menge ist immer besser als gar nichts (sich mit dem Wenigen zufrieden geben können, das man hat).",
+        "litterale": "Besser wenig als nichts"
+      }
+    },
+    "prov_patti_amici": {
+      "statut": "traduit",
+      "hash_source": "ac7b10d9ecf17c02",
+      "source_fr": {
+        "traduction": "Être clair dès le départ est la base d'une bonne relation (les bons comptes font les bons amis).",
+        "litterale": "Accords clairs, amis chers"
+      },
+      "traduction": {
+        "traduction": "Von Anfang an klar zu sein, ist die Grundlage einer guten Beziehung (klare Rechnungen erhalten die Freundschaft).",
+        "litterale": "Klare Abmachungen, liebe Freunde"
+      }
+    }
+  }
+}

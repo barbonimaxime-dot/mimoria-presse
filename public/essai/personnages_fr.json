@@ -1,0 +1,1785 @@
+{
+  "_meta": {
+    "description": "CorsuMemoria, 20 personnages historiques de la Corse",
+    "format": "20 fiches : 2 personnages par époque (Perso 1 à 10 %, Perso 2 à 60 %), avec carte d'identité + biographie FR/CO + 3 questions de quiz.",
+    "sources_croisees": [
+      "Wikipédia FR (recoupé entre versions FR et anglaise)",
+      "Corsicathèque (corsicatheque.com)",
+      "Collectivité de Corse (isula.corsica)",
+      "France 3 Corse",
+      "Maitron (maitron.fr)",
+      "Mémoire Vive de la Résistance",
+      "Mémoires de Guerre (memoiresdeguerre.com)",
+      "Notices biographiques institutionnelles"
+    ],
+    "structure_fiche": "id | nom_corse | epoque | surnom | naissance | mort | origine | connu_pour | biographie_fr | biographie_co | anecdotes (3) | quiz (3 questions × 4 réponses)",
+    "convention_quiz": "Chaque question a 4 réponses ; bonne_reponse est l'index 0-3 ; explication_fr et explication_co donnent le contexte historique pour valider l'apprentissage",
+    "patch_21_revision": "Ajustement noms corses (A donna di Bunifaziu, Lucianu Anneu Seneca, Napuleone Bonaparte, Danielle Casanova, Edimondu Simeoni) + reformulation 6 surnoms en corse",
+    "patch_21_revision_2": "Biographies + anecdotes réécrites à la 1ère personne (style visual novel) ; biographies découpées en paragraphes par '\\n\\n' pour bulles JRPG successives ; anecdotes adressées au joueur",
+    "patch_21_revision_cycle3": "Réécriture intégrale des textes FR (salutations, biographies, anecdotes, quiz FR + explications FR) pour adaptation au cycle 3 (9-11 ans). Phrases courtes, vocabulaire courant, faits historiques conservés.",
+    "patch_27": "Ajout 10 nouvelles fiches (ordre 11-20). Simeoni déplacé LANGUE → RIACQUISTU. Relecture native du corse pendante.",
+    "patch_27_revision": "Ajout de 10 nouvelles fiches (#11-20) : Lion de Roccapina, Hérodote, Christophe Colomb, Faustina Matra-Gaffory, Maria Gentile, Angelo Mariani, Tino Rossi, Natale Rochiccioli, Mazzeru et Signadora, Nanette Maupertuis. Migration de simeoni : époque LANGUE -> RIACQUISTU."
+  },
+  "personnages": [
+    {
+      "id": "dame_bonifacio",
+      "nom_corse": "A donna di Bunifaziu",
+      "epoque": "PREHISTOIRE",
+      "ordre_apparition": 1,
+      "surnom": "L'antenata di i Corsi",
+      "naissance": "≈ 6500 av. J.-C.",
+      "naissance_co": "≈ 6500 n.C.",
+      "mort": "≈ 6500 av. J.-C. (à environ 35 ans)",
+      "mort_co": "≈ 6500 n.C. (à circa 35 anni)",
+      "origine": "Abri d'Araguina-Sennola, Bonifacio",
+      "origine_co": "Agrottu d'Araguina-Sennola, Bunifaziu",
+      "connu_pour": "L'une des plus anciennes sépultures de Corse, témoin du peuplement mésolithique de l'île",
+      "connu_pour_co": "Una di e più antiche sepulture di Corsica, testimone di u populamentu mesoliticu di l'isula.",
+      "salutation_fr": "Bonjour, jeune chercheur. Je suis la plus ancienne habitante connue de cette île. J'ai dormi sous une grotte pendant plus de huit mille ans avant qu'on me retrouve…",
+      "salutation_co": "Bonghjornu, ghjovanu cercatore. Sò a più antica abitante cunnisciuta di st'isula. U mio scheletru durmia ind'una grotta dapoi più d'ottu mila anni quand'omu m'hà trovu…",
+      "biographie_fr": "Personne ne connaît mon vrai nom. On m'appelle aujourd'hui la Dame de Bonifacio. Je suis née il y a plus de 8 500 ans, près de la mer.\n\nJe vais vous dire un secret : j'étais très malade. Mes épaules et mes os me faisaient souffrir. Je ne pouvais pas chasser toute seule. Pourtant, j'ai vécu jusqu'à 35 ans ! C'est mon groupe qui s'occupait de moi. Déjà, à cette époque, les humains s'entraidaient.\n\nEn 1972, deux archéologues ont retrouvé mon squelette dans une grotte. Aujourd'hui, vous pouvez me voir au musée de l'Alta Rocca, à Levie. C'est moi, l'ancêtre des Corses.",
+      "biographie_co": "Nimu cunnosce u mo veru nome. Mi chjamanu oghje a Donna di Bunifaziu. Sò nata più di 8 500 anni fà, vicinu à u mare. \n\nAghju da dì vi un sicretu : era assai malata. E mo spalle è i mo ossi mi facianu soffre. Ùn pudia micca caccighjà da per mè. Eppuru, aghju campatu sin'à 35 anni ! Hè u mo gruppu chì si primurava di mè. Dighjà, à quell'epica, l'omi s'aiutavanu. \n\nIn u 1972, dui archeologhi anu ritrovu u mo scheletru in una grotta. Oghje, mi pudete vede à u museu di l'Alta Rocca, in Livia. Sò eiu, l'antenata di i Corsi.",
+      "anecdotes": [
+        "La grotte où j'ai vécu a abrité des humains pendant 7 000 ans, sans interruption ! C'est plus long que toute votre histoire écrite.",
+        "Mon groupe savait déjà naviguer ! Nous échangions des objets avec la Sardaigne, l'île voisine, en traversant la mer.",
+        "Si vous allez à Bonifacio, vous pouvez voir le lieu où l'on m'a trouvée. Un panneau vous attend là-bas pour vous raconter mon histoire."
+      ],
+      "anecdotes_co": [
+        "Aghju campatu ind'una grotta chì hà accoltu l'umani durante 7 000 anni, senza interruzzione ! Hè più longu chè tutta a vostra storia scritta.",
+        "U mo gruppu sapia digià navigà ! Scambiavamu ogetti cù a Sardegna, l'isula vicina, traversendu u mare.",
+        "S'è vo andate in Bunifaziu, pudete vede u locu induve omu m'hà trovu. Un pannellu v'aspetta quallà per cuntà vi a mo storia."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Quand a-t-on retrouvé la Dame de Bonifacio ?",
+          "question_co": "Quand'hè chì omu hà trovu a donna di Bunifaziu ?",
+          "reponses": [
+            "En 1898",
+            "En 1934",
+            "En 1972",
+            "En 2003"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Deux archéologues ont retrouvé son squelette en 1972, près de Bonifacio.",
+          "explication_co": "Dui archeologhi anu ritrovu u so scheletru in u 1972, vicinu à Bunifaziu.",
+          "reponses_co": [
+            "In 1898",
+            "In 1934",
+            "In 1972",
+            "In 2003"
+          ]
+        },
+        {
+          "question_fr": "À peu près quel âge a son squelette ?",
+          "question_co": "À chì periudu preisturicu risale u scheletru ?",
+          "reponses": [
+            "35 000 ans",
+            "8 500 ans",
+            "3 000 ans",
+            "1 500 ans"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Elle a vécu il y a environ 8 500 ans : c'est plus vieux que les pyramides d'Égypte.",
+          "explication_co": "Hà campatu circa 8 500 anni fà : hè più vechja chì e piramide d'Egittu.",
+          "reponses_co": [
+            "35 000 anni",
+            "8 500 anni",
+            "3 000 anni",
+            "1 500 anni"
+          ]
+        },
+        {
+          "question_fr": "Où peut-on voir son squelette aujourd'hui ?",
+          "question_co": "Induve si pò vede oghje u so scheletru ?",
+          "reponses": [
+            "Au musée d'Aléria",
+            "Au musée de Levie",
+            "Au musée d'Ajaccio",
+            "Au musée de Bastia"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Le squelette est exposé au musée de l'Alta Rocca, dans le village de Levie.",
+          "explication_co": "U scheletru hè espostu à u Museu di l'Alta Rocca, in u paese di Livia.",
+          "reponses_co": [
+            "À u museu d'Aleria",
+            "À u museu di Livia",
+            "À u museu d'Aiacciu",
+            "À u museu di Bastia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "lion_roccapina",
+      "nom_corse": "U Lione di Roccapina",
+      "epoque": "PREHISTOIRE",
+      "ordre_apparition": 11,
+      "surnom": "A sintinella di petra",
+      "naissance": "Sculpté par la nature depuis des millions d'années",
+      "naissance_co": "Sculpitu da a natura dapoi millenni",
+      "mort": "Toujours là, à veiller sur la mer",
+      "mort_co": "Sempre quì, à vighjà nant'à u mare",
+      "origine": "Roccapina, commune de Sartène, Corse-du-Sud",
+      "origine_co": "Roccapina, cumuna di Sartè, Corsica suttana",
+      "connu_pour": "Rocher de granite en forme de lion couché, sentinelle naturelle du sud de la Corse",
+      "connu_pour_co": "Scogliu di granitu à forma di lione chjinatu, sintinella di a Corsica suttana.",
+      "salutation_fr": "Bonjour, jeune voyageur. Je ne suis pas un homme. Je suis un grand rocher en forme de lion, couché au sud de la Corse. Je veille sur la mer depuis des temps immenses.",
+      "salutation_co": "Bonghjornu, ghjovanu viaghjadore. Ùn sò manc'appena omu. Sò una petra maiò à forma di lione, chjinatu à u meziornu di a Corsica. Veghju u mare dapoi tempi immemuriali.",
+      "biographie_fr": "Grand rocher de granite, sculpté par la nature en forme de lion couché, personne ne m'a fabriqué ! C'est le vent, la pluie et le soleil qui m'ont taillé, peu à peu, pendant des millions d'années. Sur ma peau, on voit des creux ronds : on les appelle « tafoni ». C'est le sel marin et le vent qui les ont creusés.\n\nJe vis tout au sud de la Corse, près de Sartène, au-dessus d'une plage magnifique. De ma hauteur, j'ai tout vu passer : des bergers, des marins grecs, des galères romaines, des bateaux pirates. À mes pieds, les Génois ont bâti une tour de pierre il y a environ 400 ans pour surveiller la côte.\n\nAujourd'hui, le site autour de moi est protégé. Les touristes viennent me photographier, les bateaux passent au large, et certains enfants rêvent encore que je m'éveillerai un jour. Je ne rugirai sans doute jamais, mais j'observe, impassible et continue de veiller sur ma Corse.",
+      "biographie_co": "Scogliu tamantu di granitu, scultatu da a natura in forma di lione chjinatu, nimu m'hà fattu ! Sò u ventu, a piossa è u sole chì m'anu tagliatu, à pocu à pocu, durante milioni d'anni. Nantu à a mo pelle, si vedenu chjerchji vioti : si chjamanu \"tafoni\". Sò u sale marinu è u ventu chì l'anu scavati.\n\nCampu in e streme cunfine di u meziornu di a Corsica, vicinu à Sartè, sopra à una piaghja magnifica. Da a mo altezza, aghju vistu passà à tutti : pastori corsi, marinari grechi, galere rumane, battelli pirati. À i mo pedi, i genuvesi anu custruitu una torra di petra circa 400 anni fà per vighjà a costa.\n\nOghje, u situ chì mi stà intornu hè prutettu. I turisti venenu à piglià mi in fottò, i battelli passanu à u largu, è certi zitelli sunnieghjanu sempre ch'o mi svegli unu di sti ghjorni. Sò quasi sicuru d'ùn pudè mai rughje - ma fideghju chetu è cuntinueghju à vighà a mo Corsica.",
+      "anecdotes": [
+        "Le site qui m'entoure est protégé depuis longtemps. Tout près, on aide aussi les tortues marines et les oiseaux du large à survivre.",
+        "Les Génois ont construit une tour de pierre tout près de moi pour guetter les bateaux pirates qui pillaient parfois les côtes.",
+        "On raconte qu'un trésor serait caché à mes pieds. Beaucoup l'ont cherché, personne ne l'a trouvé. Peut-être que toi, un jour, tu le trouveras !"
+      ],
+      "anecdotes_co": [
+        "U situ à l'intornu face un pezzu ch'ellu hè prutettu. Quì vicinu, omu aiuta ancu e cuppulate marine è l'acelli d'altu mare à sopravvive.",
+        "I Genuvesi anu custruitu una torra di petra assai vicina à mè per fidighjà i battelli pirati chì sacchighjavanu qualchì volta e coste.",
+        "Omu dice chì un tesoru saria piattatu à i mo pedi. Parechji l'anu circatu, ma nimu ùn l'hà trovu. Forse chì tù, un ghjornu, l'ai da truvà !"
+      ],
+      "quiz": [
+        {
+          "question_fr": "Qu'est-ce que le Lion de Roccapina ?",
+          "question_co": "Chì ghjè u Lione di Roccapina ?",
+          "reponses": [
+            "Un vrai lion",
+            "Un grand rocher en forme de lion",
+            "Une statue antique",
+            "Un volcan éteint"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "C'est un grand rocher de granite naturel. Sa forme rappelle un lion couché, mais ce n'est qu'un jeu de la nature.",
+          "explication_co": "Hè un scogliu maiò di granitu naturale. A so forma face pensà à un lione chjinatu ma ùn hè chì una macagna di a natura.",
+          "reponses_co": [
+            "Un lione in veru",
+            "Un scogliu maiò à forma di lione",
+            "Una statua antica",
+            "Un vulcanu spentu"
+          ]
+        },
+        {
+          "question_fr": "Comment appelle-t-on les creux ronds dans son granite ?",
+          "question_co": "Cumu si chjamanu e forme tondule in u so granitu ?",
+          "reponses": [
+            "Des grottes",
+            "Des tafoni",
+            "Des cratères",
+            "Des puits"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Les « tafoni » sont des cavités creusées dans la pierre par le vent et le sel marin. On en trouve partout en Corse.",
+          "explication_co": "I « tafoni » sò cavità scavate inde a petra da u ventu è u sale marinu. Omu ne pò vede inde a Corsica sana.",
+          "reponses_co": [
+            "Grotte",
+            "Tafoni",
+            "Creteri",
+            "Pozzi"
+          ]
+        },
+        {
+          "question_fr": "Qui a construit la vieille tour à ses pieds ?",
+          "question_co": "Quale hè chì hà custruitu a vechja torra à i so pedi ?",
+          "reponses": [
+            "Les Romains",
+            "Les Phéniciens",
+            "Les Génois",
+            "Napoléon"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Les Génois ont construit cette tour au XVIIᵉ siècle, comme beaucoup d'autres sur les côtes corses, pour se protéger des pirates barbaresques.",
+          "explication_co": "I Genuvesi anu custruitu sta torra à u XVIIesimu seculu, cum'è parechje altre nant'à e coste corse, da prutege si da i pirati barbareschi.",
+          "reponses_co": [
+            "I Rumani",
+            "I Feniciani",
+            "I Genuvesi",
+            "Napuleone"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "seneque",
+      "nom_corse": "Lucianu Anneu Seneca",
+      "epoque": "ANTIQUITE",
+      "ordre_apparition": 2,
+      "surnom": "U filosofu esiliatu",
+      "naissance": "≈ 4 av. J.-C., Cordoue (Espagne actuelle)",
+      "naissance_co": "≈ 4 n.C., Corduva (Spagna d'oghje)",
+      "mort": "12 avril 65 ap. J.-C., Rome",
+      "mort_co": "12 d'aprile 65 d.C., Roma",
+      "origine": "Cordoue, exilé en Corse de 41 à 49 ap. J.-C.",
+      "origine_co": "Corduva, esiliatu in Corsica da u 41 à u 49 d.C.",
+      "connu_pour": "Philosophe stoïcien, auteur d'œuvres majeures écrites pendant son exil corse",
+      "connu_pour_co": "Filosofu stoicu rumanu, esiliatu in Corsica duv'ellu hà scrittu opere maiò.",
+      "salutation_fr": "Salut, jeune apprenti. Je suis le sage Sénèque. Un empereur romain m'a envoyé en Corse comme prison. J'y ai vécu huit longues années…",
+      "salutation_co": "Salute, ghjovanu curiosu. Sò u saviu Seneca. Un imperatore rumanu m'hà mandatu in Corsica in esiliu. Ci aghju campatu ottu anni longhi assai...",
+      "biographie_fr": "Je m'appelle Sénèque. Je suis né il y a très longtemps, dans une ville qui s'appelle Cordoue, en Espagne actuelle. J'étais très intelligent. Je suis devenu un sage à Rome, conseiller des empereurs.\n\nMais à la cour, on est jaloux. Une impératrice n'aimait pas mes idées. Elle a inventé un mensonge pour me faire condamner. L'empereur m'a alors envoyé en Corse, en l'an 41. C'était ma prison à ciel ouvert pendant huit ans !\n\nPendant cet exil, j'ai beaucoup écrit. Mes livres parlent du courage, de la sagesse et de la vie. Plus tard, j'ai été rappelé à Rome pour devenir le professeur du jeune empereur Néron. Hélas, c'est lui qui m'a condamné à la fin de ma vie.",
+      "biographie_co": "Mi chjamu Seneca. Face un pezzu chì sò natu, in una cità chì si chjama Corduva, in a Spagna d'oghje. Era intelligente assai. Sò diventatu un saviu in Roma, cunsiglieru di l'imperatore.\n\nMa à a corte, omu hè ghjelosu. À un'imperatrice ùn li piacianu micca e mo idee. Hà inventatu una bugia per fà mi cundannà. Tandu l'imperatore m'hà mandatu in Corsica, in l'annu 41. Hè stata a mo prigiò à cielu apertu pè ottu anni !\n\nDurante st'esiliu, aghju scrittu assai. I mo libri parlanu di u curagiu, di a saviezza è di a vita. Più tardi, sò statu richjamatu à Roma per diventà u prufessore di u ghjovanu imperatore Nerone. Ahimè, hè ellu chì m'hà cundannatu à a fine di a mo vita.",
+      "anecdotes": [
+        "Quand j'étais en Corse, j'ai écrit une lettre à ma mère pour la consoler. Je lui disais qu'un exil n'est qu'un voyage, pas une vraie punition.",
+        "À Luri, dans le Cap Corse, il y a une vieille tour qu'on appelle « la tour de Sénèque ». Y ai-je vraiment vécu ? C'est un mystère !",
+        "J'ai été le professeur de Néron, un futur empereur. Mais il est devenu cruel, et c'est lui qui m'a condamné à mourir, alors que j'avais été son maître."
+      ],
+      "anecdotes_co": [
+        "Quand'eru in Corsica, aghju scrittu una lettera à a mo mamma per cunsulà la. Li dicia chì un esiliu ghjè solu un viaghju, micca una punizione vera.",
+        "In Luri, in u Capicorsu, ci hè una vechja torra chì si chjama \"a torra di Seneca\". Ci averaghju campatu da veru ? Hè un misteru !",
+        "Sò statu u prufessore di Nerone, un futuru imperatore. Ma hè diventatu aspru è ghjè ellu chì m'hà cundannatu à more, allora ch'era statu u so maestru."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Combien de temps Sénèque est-il resté exilé en Corse ?",
+          "question_co": "Quantu tempu hè firmatu Seneca esiliatu in Corsica ?",
+          "reponses": [
+            "3 ans",
+            "5 ans",
+            "8 ans",
+            "15 ans"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Il y est resté 8 ans (de 41 à 49 après Jésus-Christ) et y a écrit ses livres les plus intimes.",
+          "explication_co": "Ci hè statu 8 anni (da u 41 à u 49 dopu à Cristu) è ci hà scrittu i so libri i più persunali.",
+          "reponses_co": [
+            "3 anni",
+            "5 anni",
+            "8 anni",
+            "15 anni"
+          ]
+        },
+        {
+          "question_fr": "Qui Sénèque est-il devenu après son exil ?",
+          "question_co": "Ch'hè duvintatu Seneca dopu à u so esiliu ?",
+          "reponses": [
+            "Sénateur de Rome",
+            "Professeur de Néron",
+            "Général d'armée",
+            "Roi d'Hispanie"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Il est devenu le professeur du jeune empereur Néron qui plus tard sera son ennemi.",
+          "explication_co": "Hè duvintatu u prufessore di u ghjovanu imperatore Nerone chì più tardi serà u so nemicu.",
+          "reponses_co": [
+            "Senatore di Roma",
+            "Prufessore di Nerone",
+            "Generale d'armata",
+            "Rè di Spagna"
+          ]
+        },
+        {
+          "question_fr": "De quel pays Sénèque est-il originaire ?",
+          "question_co": "Di chì paese hè uriginariu Seneca ?",
+          "reponses": [
+            "Italie",
+            "Espagne",
+            "Grèce",
+            "Égypte"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Il est né à Cordoue, en Espagne, qui faisait partie de l'Empire romain à cette époque.",
+          "explication_co": "Hè natu in Corduva, in Spagna, chì facia parte di l'Imperu rumanu à quell'epica.",
+          "reponses_co": [
+            "Italia",
+            "Spagna",
+            "Grecia",
+            "Egittu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "herodote",
+      "nom_corse": "Erodotu d'Alicarnassu",
+      "epoque": "ANTIQUITE",
+      "ordre_apparition": 12,
+      "surnom": "U primu storicu",
+      "naissance": "Vers 484 av. J.-C., à Halicarnasse",
+      "naissance_co": "Versu 484 n.C., à Alicarnassu",
+      "mort": "Vers 425 av. J.-C., en Italie du Sud",
+      "mort_co": "Versu 425 n.C., in Italia di u Sudu",
+      "origine": "Halicarnasse, ville grecque (aujourd'hui Bodrum, en Turquie)",
+      "origine_co": "Alicarnassu, cità greca (oghje Bodrum, in Turchia)",
+      "connu_pour": "Premier historien de l'Antiquité ; a raconté la bataille d'Alalia, plus ancienne mention écrite de la Corse",
+      "connu_pour_co": "Babbu di a storia, hà scrittu nant'à i Fucei è a fundazione d'Aleria in Corsica.",
+      "salutation_fr": "Salut, jeune historien en herbe. Je suis Hérodote. Je n'ai jamais mis les pieds en Corse… mais c'est moi qui ai raconté votre île au monde, il y a 2 500 ans.",
+      "salutation_co": "Salute, ghjovanu sturianu d'avvene. Sò Erodotu d'Alicarnassu. Ùn aghju mai messu u pede in Corsica… ma sò statu eiu à cuntà a vostra isula à u mondu, 2500 anni fà.",
+      "biographie_fr": "Je m'appelle Hérodote. Je suis né vers 484 avant Jésus-Christ, à Halicarnasse, une ville grecque qui se trouve aujourd'hui en Turquie. Toute ma vie, j'ai voyagé : en Égypte, en Mésopotamie, en Grèce, en Italie. Partout, j'écoutais les vieilles personnes raconter leur passé.\n\nCes récits, je les ai écrits dans un grand livre que j'ai appelé « Les Histoires ». C'est le premier livre d'histoire jamais écrit ! Avant moi, on chantait des récits de héros, mais personne n'avait essayé d'expliquer le passé pour de vrai. Plus tard, les Romains m'ont donné un beau surnom : « le père de l'Histoire ».\n\nEt la Corse, dans tout ça ? Je n'y suis jamais allé, mais j'en ai parlé. J'ai raconté la bataille d'Alalia, vers 540 avant Jésus-Christ : les Grecs installés à Aleria contre les Étrusques et les Carthaginois. Sans mon livre, on aurait peut-être oublié pour toujours ce moment de votre histoire.",
+      "biographie_co": "Mi chjamu Erodotu. Sò natu versu u 484 nanzu à Cristu, in Alicarnassu, una cità greca chì si trova oghje in Turchia. Tutta a mo vita, aghju viaghjatu : in Egittu, in Mesopotamia, in Grecia, in Italia. Dapertuttu, stava à sente e persone anziane chì cuntavanu u so passatu.\n\nSti raconti, l'aghju scritti in un gran' libru ch'aghju chjamatu \"E Storie\". Hè u primu libru di storia ch'hè statu scrittu ! Nanzu à mè, si cantavanu raconti d'eroi, ma nimu ùn avia provu à spiegà u passatu da veru. Più tardi, i Rumani m'anu datu un bellu cugnome : \"u babbu di a Storia\".\n\nÈ a Corsica, à mezu à què ? Ùn ci sò mai andatu, ma ne aghju parlatu. Aghju cuntatu a battaglia d'Alalia, versu u 540 nanzu à Cristu : i Grechi stallati in Aleria contr'à l'Etruschi è i Cartaginesi. Senza u mo libru, podassi ch'omu si sarebbe scurdatu per sempre di 'ssu mumentu di a vostra storia.",
+      "anecdotes": [
+        "Quand je suis allé en Égypte, j'ai vu les pyramides ! J'ai même essayé de calculer combien d'années il avait fallu pour les construire.",
+        "Dans mon livre, je mélange parfois la vérité et des histoires extraordinaires. J'ai écrit qu'en Inde, il existait des fourmis grosses comme des chiens ! Personne ne les a jamais retrouvées…",
+        "Sans mes pages, on aurait peut-être oublié pour toujours que des Grecs vivaient à Aleria, en Corse, il y a 2 500 ans. Les historiens d'aujourd'hui lisent mon livre comme un trésor."
+      ],
+      "anecdotes_co": [
+        "Quandu sò andatu in Egittu, aghju vistu e piramide ! Aghju ancu provu à calculà quanti anni ci sarebbe vulsutu pè custruì le.",
+        "In u mo libru, imbuleghju certe volte a verità incù storie strasurdinarie. Aghju scrittu chì in India, esistianu furmicule tamante quant'è cani ! Nimu ùn l'hà mai ritruvate…",
+        "Senza e mo pagine, forse chì omu si sarebbe scurdatu per sempre chì i Grechi campavanu in Aleria, in Corsica, 2 500 anni fà. I storichi d'oghje leghjenu u mo libru cum'un tesoru."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Quel surnom Hérodote a-t-il reçu plus tard ?",
+          "question_co": "Chì cugnome hà ricevutu Erodutu più tardi ?",
+          "reponses": [
+            "Père du théâtre",
+            "Père de la médecine",
+            "Père de l'Histoire",
+            "Père de la géographie"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Le Romain Cicéron, plusieurs siècles après sa mort, l'a appelé « le père de l'Histoire ». C'est le tout premier historien du monde.",
+          "explication_co": "U Rumanu Cicerone, parechji seculi dopu à a so morte, l'hà chjamatu « u babbu di a Storia ». Hè u primissimu storicu di u mondu.",
+          "reponses_co": [
+            "Babbu di u teatru",
+            "Babbu di a medicina",
+            "Babbu di a Storia",
+            "Babbu di a geugrafia"
+          ]
+        },
+        {
+          "question_fr": "Quelle bataille a-t-il racontée à propos de la Corse ?",
+          "question_co": "Chì battaglia di a Corsica ci hà cuntatu ?",
+          "reponses": [
+            "La bataille de Ponte Novu",
+            "La bataille d'Alalia",
+            "La bataille de Waterloo",
+            "La bataille d'Aléria de 1975"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Vers 540 av. J.-C., les Grecs d'Alalia (Aleria moderne) ont combattu contre les Étrusques et les Carthaginois. C'est la première bataille corse racontée par écrit.",
+          "explication_co": "Versu u 540 nanzu à Cristu, i Grechi d'Alalia (Aleria muderna) anu cumbattutu contr'à l'Etruschi è i Cartaginesi. Hè a prima battaglia corsa cuntata à u scrittu.",
+          "reponses_co": [
+            "A battaglia di Ponte Novu",
+            "A battaglia d'Alalia",
+            "A battaglia di Waterloo",
+            "A battaglia d'Aleria di u 1975"
+          ]
+        },
+        {
+          "question_fr": "Hérodote a-t-il visité la Corse ?",
+          "question_co": "Erodutu ci averà campatu in Corsica ?",
+          "reponses": [
+            "Oui, plusieurs fois",
+            "Oui, une seule fois",
+            "Non, jamais",
+            "On ne sait pas"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Hérodote n'a probablement jamais mis les pieds en Corse, mais il a raconté son histoire grâce aux récits des marins et des voyageurs grecs.",
+          "explication_co": "Di manera quasi sicura, Erodutu ùn hà mai messu u pede in Corsica, ma hà cuntatu a so storia grazia à i raconti di i marinari è di i viaghjadori grechi.",
+          "reponses_co": [
+            "Iè, parechje volte",
+            "Iè, una sola volta",
+            "Nò, mai",
+            "Ùn si sà micca"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sambucucciu",
+      "nom_corse": "Sambucucciu d'Alandu",
+      "epoque": "MOYEN_AGE",
+      "ordre_apparition": 3,
+      "surnom": "Capu di a terra di Comune",
+      "naissance": "Dates inconnues (actif vers 1357-1370)",
+      "naissance_co": "Date scunnisciute (attivu versu 1357-1370)",
+      "mort": "Vers 1370, possiblement de la peste",
+      "mort_co": "Versu u 1370, forse di a pesta",
+      "origine": "Village d'Alando, piève de Bozio",
+      "origine_co": "Paese d'Alandu, pieve di Boziu",
+      "connu_pour": "Chef de la révolte paysanne de 1357-1358 contre les seigneurs, il a fondé la Terra di Cumune.",
+      "connu_pour_co": "Capu di a rivolta paisana di u 1357-1358 contru à i Signori, hà fundatu a Terra di Cumune.",
+      "salutation_fr": "Bonjour, jeune ami. Je suis Sambucucciu d'Alandu. Il y a longtemps, j'ai mené notre peuple contre les seigneurs qui nous asservissaient et nous avons brûlé leurs châteaux !",
+      "salutation_co": "Bonghjornu o figliulucciu. Sò Sambucucciu d'Alandu. Aghju adunitu u nostru populu contru à i signori chì ci tenianu sottu duminazione è avemu brusgiatu i so castelli è fundatu a \"Terra di Cumune\"…",
+      "biographie_fr": "Je suis Sambucucciu d'Alandu. Je viens du village d'Alandu, au cœur de la Corse. À mon époque, le quatorzième siècle, des seigneurs vivaient dans de grands châteaux. Ils étaient durs avec les paysans.\n\nEn 1357, j'en ai eu assez. Avec d'autres chefs, j'ai mené une grande révolte. Les paysans nous ont suivis. Nous avons brûlé les châteaux des seigneurs ! Beaucoup d'entre eux ont dû s'enfuir.\n\nL'année suivante, nous avons demandé à la république de Gênes de nous protéger. C'est ainsi que le centre de la Corse est devenu « la Terre de la Commune ». Une terre libre des seigneurs. Aujourd'hui, à mon village, une grande statue de pierre rose me rend hommage.",
+      "biographie_co": "Sò Sambucucciu. Sò di u paese d'Alandu, in centru di a Corsica. À a mo epica, u quattordicesimu seculu, i signori campavanu inde castelli tamanti. Eranu duri cù i paisani.\n\nIn u 1357, ne aghju avutu abbastanza. Cù d'altri capizzoni, aghju cundottu una grande rivolta. I paisani ci anu seguitatu. Avemu brusgiatu i castelli di i signori ! Parechji anu scappatu !\n\nL'annu dopu, avemu dumandatu à a republica di Genuva di prutege ci. Hè cusì chì u centru di a Corsica hè duvintatu \"a Terra di Cumune\". Una terra libera da i signori. Oghje, in u mo paese, una grande statula di petra rosulina mi rende omagiu.",
+      "anecdotes": [
+        "Ce qu'on sait sur moi, on le doit à deux moines qui ont écrit ma vie peu de temps après. Sans eux, vous m'auriez oublié pour toujours !",
+        "Les seigneuries sont parvenues à se rétablir dans le Sud de la Corse que l'on a alors appelé \"A Terra di i Signori\", ainsi que dans le Cap Corse.",
+        "Mon neveu, qui portait le même nom que moi, a aussi été chef du peuple en 1466. Notre famille a continué le combat."
+      ],
+      "anecdotes_co": [
+        "Ciò chì si sà di mè, u tenimu da dui frati chì anu scrittu a mo vita pocu tempu dopu. Senza elli, tuttu u mondu si sarebbe scurdatu di mè !",
+        "E signurie ci l’anu fatta à rimette si in piazza à u meziornu (sudu) di a Corsica, chì tandu s'hè chjamata \"A Terra di i Signori\", è dinù in Capicorsu.",
+        "U mo nipote, chì purtava u listessu nome chè mè, hè statu dinù tenente di u populu in u 1466. A nostra famiglia hà cuntinuatu a lotta."
+      ],
+      "quiz": [
+        {
+          "question_fr": "En quelle année Sambucucciu a-t-il mené la grande révolte ?",
+          "question_co": "In chì annu Sambucucciu hà cundottu a grande rivolta ?",
+          "reponses": [
+            "En 1257",
+            "En 1357",
+            "En 1457",
+            "En 1557"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "La grande révolte a eu lieu en 1357. L'année suivante, la Corse a demandé l'aide de Gênes.",
+          "explication_co": "A grande rivolta hè accaduta in u 1357. L'annu dopu, a Corsica hà dumandatu l'aiutu di Genuva.",
+          "reponses_co": [
+            "In u 1257",
+            "In u 1357",
+            "In u 1457",
+            "In u 1557"
+          ]
+        },
+        {
+          "question_fr": "Contre qui Sambucucciu s'est-il révolté ?",
+          "question_co": "Contru à quale s'hè rivultatu Sambucucciu ?",
+          "reponses": [
+            "Les marins",
+            "Les marchands",
+            "Les seigneurs des châteaux",
+            "Les soldats romains"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Il s'est révolté contre les seigneurs des châteaux qui étaient trop durs avec les paysans.",
+          "explication_co": "S'hè rivultatu contr'à i signori di i castelli chì eranu troppu duri cù i paisani.",
+          "reponses_co": [
+            "I marinari",
+            "I marcanti",
+            "I signori di i castelli",
+            "I suldati rumani"
+          ]
+        },
+        {
+          "question_fr": "Comment a-t-on appelé la région libérée ?",
+          "question_co": "Cumu hè stata chjamatu u rughjone liberatu ?",
+          "reponses": [
+            "La Terre Sauvage",
+            "La Terre de la Commune",
+            "La Terre Promise",
+            "La Terre du Roi"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "« La Terre de la Commune » désignait le centre et le nord de la Corse, libérés des seigneurs.",
+          "explication_co": "« A Terra di u Cumune » designava u centru è u nordu di a Corsica, liberati da i signori.",
+          "reponses_co": [
+            "A Terra Salvatica",
+            "A Terra di u Cumune",
+            "A Terra Prumessa",
+            "A Terra di u Rè"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "colomb_calvi",
+      "nom_corse": "Cristofanu Culombu",
+      "epoque": "MOYEN_AGE",
+      "ordre_apparition": 13,
+      "surnom": "U \"calvese\" di u mondu novu",
+      "naissance": "Vers 1451",
+      "naissance_co": "Versu u 1451",
+      "mort": "20 mai 1506, à Valladolid (Espagne)",
+      "mort_co": "20 di maghju 1506, à Valladolid (Spagna)",
+      "origine": "Selon les Calvais : Calvi, Corse. Selon la majorité des historiens : Gênes",
+      "origine_co": "Sicondu i Calvesi : Calvi, Corsica. Sicondu a maiò parte di i storichi : Genuva.",
+      "connu_pour": "Explorateur qui a traversé l'Atlantique en 1492. Son origine calvaise reste une croyance à laquelle certains Corses tiennent.",
+      "connu_pour_co": "Spluratore chì hà attraversatu l'Atlanticu in u 1492. A so origine calvese ferma una credenza chì certi corsi tenenu cara.",
+      "salutation_fr": "Hola ! Je suis Christophe Colomb, le navigateur qui a traversé l'océan en 1492. Les Calvais disent que je suis né chez eux. Les livres disent que je suis né à Gênes. À toi de juger !",
+      "salutation_co": "Hola ! Sò Cristofanu Culombu, u navigatore chì hà traversatu l'Uceanu in u 1492. I Calvesi dicenu chì sò natu in casa soia ma i libri dicenu chì sò natu in Genuva. Tocca à voi à ghjudicà !",
+      "biographie_fr": "Je suis Christophe Colomb. À Calvi, dans le nord de la Corse, on raconte que je suis né ici, vers 1451. À l'entrée de la ville, des panneaux et un monument disent même : « Calvi, ville natale de Christophe Colomb ». Dans la citadelle, on peut voir les ruines d'une vieille maison qu'on appelle « la maison de Colomb ».\n\nMais la plupart des historiens pensent que je suis né à Gênes, en Italie. Les preuves écrites sont plus solides pour Gênes. Personne ne sait avec certitude. Toi, tu peux te faire ta propre idée?\n\nUne chose est sûre : en 1492, je suis parti d'Espagne avec trois bateaux (la Santa Maria, la Pinta et la Niña) pour chercher une nouvelle route vers les Indes. Je suis arrivé en Amérique, sans le savoir. Cette traversée a changé le monde entier, parce qu'elle a relié pour toujours l'Europe et le continent américain.",
+      "biographie_co": "Sò Cristofanu Culombu. In Calvi, à u settentrione (nordu) di a Corsica, si conta ch'o saria natu custì versu u 1451. Nant'à e muraglie di l'alta cità, pannelli è un munumentu dicenu ancu : « In stu locu hè natu Cristofanu Culombu ». In a citadella, si ponu vede e ruvine di una vechja casa chjamata « a casa di Culombu ».\n\nMa a maiò parte di i storichi pensanu chì sò natu in Genuva in Italia. E prove scritte sò più sicure pè Genuva ma nimu ùn la sà cù certezza. È tù giovanu cercatore, chì ne dici ?\n\nUna affare hè sicuru : in u 1492, sò partutu di Spagna cù trè battelli (a Santa Maria, a Pinta è a Niña) per circà una strada nova in direzzione di l'Indie. Sò ghjuntu in America, senza sapè la. Sta traversata hà scambiatu u mondu sanu, postu ch'ella hà liatu per sempre l'Auropa è u cuntinente americanu.",
+      "anecdotes": [
+        "Mes trois bateaux du premier voyage s'appelaient la Santa Maria, la Pinta et la Niña. La Santa Maria a fait naufrage près de l'île d'Haïti, juste avant Noël 1492.",
+        "Je n'ai jamais su que j'avais trouvé un nouveau continent ! Je suis mort en pensant que j'avais atteint les Indes. C'est pour ça qu'on appelle encore aujourd'hui les habitants d'Amérique les « Indiens ».",
+        "Dans mes écrits, je n'ai jamais dit clairement où j'étais né. Certains pensent que je cachais ma vraie origine : c'est ce mystère qui fait que tant de villes me revendiquent, dont Calvi."
+      ],
+      "anecdotes_co": [
+        "I trè battelli di u mo primu viaghju si chjamavanu a Santa Maria, a Pinta è a Niña. A Santa Maria s'hè sprifundata vicinu à l'isula d'Haiti, ghjustu nanzu à Natale 1492.",
+        "Ùn aghju mai sapiutu ch'avia trovu un cuntinente novu ! Sò mortu pensendu ch'era ghjuntu à l'Indie. Hè per quessa chì l'abitanti d'America, i chjamemu sempre oghje l'« Indiani ».",
+        "Inde i mo scritti, ùn l'aghju mai detta franca è chjara induve era natu. Certi pensanu ch'o piattava a mo vera urigine : ghjè issu misteru chì face chì tante cità mi rivindicheghjanu, cum'è Calvi."
+      ],
+      "quiz": [
+        {
+          "question_fr": "En quelle année Christophe Colomb a-t-il atteint l'Amérique ?",
+          "question_co": "In chì annu Cristofanu Culombu hè ghjuntu in America ?",
+          "reponses": [
+            "1392",
+            "1442",
+            "1492",
+            "1542"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Le 12 octobre 1492, Colomb a posé pied sur une île des Caraïbes, sans savoir qu'il venait de découvrir un nouveau continent.",
+          "explication_co": "U 12 d'ottobre di u 1492, Culombu hà messu u pede nantu à un'isula di i Caraibi, senza sapè ch'ellu avia appena scopru un cuntinente novu.",
+          "reponses_co": [
+            "1392",
+            "1442",
+            "1492",
+            "1542"
+          ]
+        },
+        {
+          "question_fr": "Quelle ville corse revendique sa naissance ?",
+          "question_co": "Chì cità corsa rivendicheghja a so nascita ?",
+          "reponses": [
+            "Bonifacio",
+            "Bastia",
+            "Calvi",
+            "Ajaccio"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Calvi affiche depuis longtemps « ville natale de Christophe Colomb ». Les historiens, eux, penchent plutôt pour Gênes, mais le mystère n'est pas conclu.",
+          "explication_co": "Calvi face valè dapoi un pezzu ch'ella hè a « cità nativa di Cristofanu Culombu ». I storichi, da u so cantu, sò piuttostu à favore di Genuva, ma u misteru ci hè sempre.",
+          "reponses_co": [
+            "Bunifaziu",
+            "Bastia",
+            "Calvi",
+            "Aiacciu"
+          ]
+        },
+        {
+          "question_fr": "Combien de bateaux composaient sa première expédition ?",
+          "question_co": "Quanti battelli cumpunianu a so prima spedizione ?",
+          "reponses": [
+            "2",
+            "3",
+            "5",
+            "10"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Trois bateaux : la Santa Maria, la Pinta et la Niña. La Santa Maria a fait naufrage et son bois a permis la construction d'un fortin à terre.",
+          "explication_co": "Trè battelli : a Santa Maria, a Pinta è a Niña. A Santa Maria s'hè sprifundata è u so legnu hà permessu a custruzzione d'un furtinu à terra.",
+          "reponses_co": [
+            "2",
+            "3",
+            "5",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sampieru",
+      "nom_corse": "Sampieru Corsu",
+      "epoque": "RESISTENZA",
+      "ordre_apparition": 4,
+      "surnom": "Culunellu rivultatu",
+      "naissance": "23 mai 1498, Bastelica",
+      "naissance_co": "23 di maghju 1498, Bastelica",
+      "mort": "17 janvier 1567, près d'Eccica-Suarella",
+      "mort_co": "17 di ghjennaghju 1567, vicinu à Eccica-Suarella",
+      "origine": "Bastelica, Corse-du-Sud",
+      "origine_co": "Bastelica, Corsica suttana",
+      "connu_pour": "Soldat et mercenaire, chef d'une grande révolte contre Gênes, symbole de la résistance armée du XVIᵉ siècle.",
+      "connu_pour_co": "Suldatu è mercenariu, capu d'una grande rivolta contr'à Genuva, simbulu di a resistenza armata di u XVIesimu seculu.",
+      "salutation_fr": "Aiò, jeune soldat ! Je suis Sampieru, né berger, mort général. J'ai été au service du roi de France et j'ai lutté en Corse contre les Génois !",
+      "salutation_co": "Aiò, suldatu ! Sò Sampieru, natu pastore è mortu generale. Sò statu à u serviziu di u rè di Francia è aghju luttatu in Corsica contr'à i genuvesi !",
+      "biographie_fr": "Je suis Sampieru, né à Bastelica en 1498, dans une famille pauvre. Très jeune, je suis parti me battre pour le roi de France. Le roi Henri II m'a accordé sa confiance et son estime.\n\nEn 1547, je me suis marié avec Vannina d'Ornano, une jeune noble corse. Mais en 1563, on m'a raconté qu'elle voulait me trahir. Furieux, j'ai fait une chose terrible : je l'ai faite condamner et elle a souhaité que je l'étrangle plutôt que de la livrer à un bourreau.\n\nEn 1564, je suis revenu en Corse avec seulement 50 hommes et pourtant, des milliers de Corses m'ont rejoint pour lutter contre Gênes. La guerre a duré six ans. Les frères de Vannina ont voulu venger leur sœur et m'ont tendu un piège en 1567 et m'ont assassiné.",
+      "biographie_co": "Sò Sampieru, natu in Bastelica in u 1498, in una famiglia povera. Assai ghjovanu, sò partutu à luttà per u rè di Francia. U rè Arrigu II m'hà datu a so cunfidenza è a so stima.\n\nIn u 1547, mi sò maritatu cù Vannina d'Ornano, una ghjovana nobile corsa. Ma in u 1563, omu m'hà cuntatu ch'ella vulia tradì mi. Furiosu, aghju fattu un affare terribule : l'aghju fatta cundannà è ella hà vulsutu ch'o a strangulessi piuttostu ch'è d’esse data à un boia.\n\nIn u 1564, sò vultatu in Corsica cù solu 50 omi eppuru, millaie di corsi m'anu raghjuntu per luttà contr'à Genuva. A guerra hà duratu sei anni. I fratelli di Vannina anu vulsutu vindicà a so surella, m'anu intrappulatu in u 1567 è m'anu assassinatu.",
+      "anecdotes": [
+        "Quand les Génois m'ont emprisonné, c'est le roi Henri II en personne qui est intervenu pour me faire libérer.",
+        "Quand je suis revenu en Corse en 1564, je n'avais que 50 hommes avec moi. Mais en quelques semaines, des milliers de Corses m'ont rejoint !",
+        "Ma maison natale, à Bastelica, existe toujours. Vous pouvez la visiter. Une statue en bronze m'attend sur la place du village."
+      ],
+      "anecdotes_co": [
+        "Quandu i Genuvesi m'anu imprigiunatu, u rè Arrigu II in persona hè intervenutu pè fà mi liberà.",
+        "Quandu sò vultatu in Corsica in u 1564, ùn avia chè 50 omi cù mè. Ma in qualchì simana millaie di Corsi m'anu raghjuntu !",
+        "A mo casa nativa, in Bastelica, esiste sempre, a pudete visità. Una statula di bronzu v'aspetta dinò nant'à a piazza di u paese."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Avec combien d'hommes Sampieru est-il revenu en Corse en 1564 pour lutter contre Gênes ?",
+          "question_co": "Cù quanti omi hè vultatu Sampieru in Corsica in u 1564 per lottà contr'à Genuva ?",
+          "reponses": [
+            "1 000 hommes",
+            "Seulement 50 hommes",
+            "300 hommes",
+            "5 000 hommes"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "En 1564, Sampieru débarqua en Corse avec à peine 50 hommes. Mais des milliers de Corses le rejoignirent en quelques semaines pour mener la guerre contre Gênes.",
+          "explication_co": "In u 1564, sbarcava Sampieru in Corsica incù solu 50 omi. Ma milliaie di Corsi l'anu righjuntu in qualchì simana per fà a guerra contr'à Genuva.",
+          "reponses_co": [
+            "1 000 omi",
+            "Solu 50 omi",
+            "300 omi",
+            "5 000 omi"
+          ]
+        },
+        {
+          "question_fr": "Contre qui Sampieru s'est-il battu en Corse ?",
+          "question_co": "Contru à quale s'hè battutu Sampieru in Corsica ?",
+          "reponses": [
+            "Le roi de France",
+            "Gênes",
+            "Les Espagnols",
+            "Le pape"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Il s'est battu contre Gênes, qui dominait la Corse à cette époque. La guerre a duré six ans.",
+          "explication_co": "Hà scumbattutu contr'à Genuva, chì tandu duminava a Corsica. A guerra hà duratu sei anni.",
+          "reponses_co": [
+            "U rè di Francia",
+            "Genuva",
+            "I Spagnoli",
+            "U papa"
+          ]
+        },
+        {
+          "question_fr": "Comment Sampieru est-il mort ?",
+          "question_co": "Cumu hè mortu Sampieru ?",
+          "reponses": [
+            "Dans une bataille",
+            "Dans une embuscade",
+            "De maladie",
+            "Noyé en mer"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "En 1567, les frères de sa femme Vannina lui ont tendu une embuscade pour venger leur sœur.",
+          "explication_co": "In u 1567, i fratelli di a so moglia Vannina l'anu tesu un'imbuscata da vindicà a so surella.",
+          "reponses_co": [
+            "In una battaglia",
+            "In un'imbuscata",
+            "Di malatia",
+            "Annigatu in mare"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "faustina_gaffori",
+      "nom_corse": "Faustina de Matra-Gaffory",
+      "epoque": "RESISTENZA",
+      "ordre_apparition": 14,
+      "surnom": "A tistarda curtinese",
+      "naissance": "Vers 1722, à Aleria",
+      "naissance_co": "Versu u 1722, à Aleria",
+      "mort": "1776",
+      "mort_co": "1776",
+      "origine": "Famille de Matra (Aleria), épouse du général Gaffory",
+      "origine_co": "Famiglia de Matra (Aleria), moglia di u generale Gaffory",
+      "connu_pour": "Héroïne de la défense de Corte en 1750, elle a risqué de faire sauter sa maison pour empêcher les siens de se rendre.",
+      "connu_pour_co": "Eroina di a difesa di Corti in u 1750, hà arrisicatu di fà saltà a so casa per impedisce i so partigiani di rende si.",
+      "salutation_fr": "Salutu ! Je suis Faustina. À Corte, deux fois, j'ai défié les soldats génois pour défendre ma maison, ma ville et mon fils. Une mère peut être plus forte qu'une armée.",
+      "salutation_co": "Salute ! Sò Faustina. In Corti, duie volte, aghju sfidatu i suldati genuvesi da difende a mio casa, a mio cità è u mio figliolu. Una mamma pò esse più forte ch'è un'armata sana !",
+      "biographie_fr": "Je suis née vers 1722, à Aleria, dans une grande famille corse appelée Matra. J'ai épousé Ghjuvan Petru Gaffory, un homme qui est devenu le chef de la résistance corse contre les Génois.\n\nEn 1746, les Génois tenaient la citadelle de Corte et ils avaient pris mon petit garçon en otage pour faire pression sur nous. J'ai donné l'ordre à nos hommes d'attaquer quand même la citadelle. Je leur ai dit : ne pensez pas à mon fils, libérez d'abord la ville. Nous avons gagné, et mon fils a été sauvé.\n\nQuatre ans plus tard, en 1750, les Génois sont revenus attaquer Corte. Ma maison était encerclée et certains partisans de mon mari qui étaient avec moi souhaitaient se rendre. Alors j'ai pris une torche, je l'ai approchée d'un baril de poudre, et j'ai dit : si vous vous rendez, je fais tout sauter, vous et moi avec. Personne ne s'est rendu. Nous avons tenu jusqu'à l'arrivée de mon mari.",
+      "biographie_co": "Sò nata versu u 1722, in Aleria, in una grande famiglia corsa chjamata Matra. Aghju spusatu à Ghjuvan Petru Gaffory, un omu chì hè diventatu capu di a resistenza corsa contr'à i Genuvesi.\n\nIn u 1746, i Genuvesi tenianu a citadella di Corti è avianu pigliatu u mo zitellu cum'ostagiu per fà pressione nant'à a nostra famiglia. Aghju datu l'ordine à i nostri sustenidori d'attaccà quantunque a citadella. L'aghju dettu : ùn pensate micca à u mo figliolu, liberate prima a cità. Avemu vintu, è u mo figliolu hè statu salvatu.\n\nQuattru anni dopu, in u 1750, i Genuvesi torna, sò vultati à attaccà Corti. A mo casa era chjosa è certi partigiani di u mo maritu chì stavanu cù mè si vulianu rende. Tandu aghju pigliatu una torchja, l'aghju avvicinata à un barile di polvera, è aghju dettu : s'è vo’ vi rendite, facciu saltà tuttu, vi facciu saltà à voi è eiu dinò. Nimu ùn s'hè resu. Avemu tenutu finch'ellu ghjunghjessi u mo maritu.",
+      "anecdotes": [
+        "Quand les Génois ont menacé de tuer mon fils, j'ai pleuré, mais j'ai quand même donné l'ordre d'attaquer. Mon fils a survécu.",
+        "La maison où je vivais à Corte est toujours là. Sur ses murs, on voit encore les trous laissés par les balles génoises il y a presque 300 ans.",
+        "Au cœur de Corte, une statue de mon mari montre aussi nos deux gestes courageux. La place porte notre nom : « place Gaffory »."
+      ],
+      "anecdotes_co": [
+        "Quandu i Genuvesi anu minacciatu di tumbà u mo figliolu, aghju pientu ma aghju datu l'ordine d'attaccà listessu. U mo figliolu hè statu salvatu.",
+        "A casa duv'eiu campava in Corti hè sempre quì. Nant'à i muri, si vedenu sempre l'impatti è i tufoni fatti da e balle genuvese quasi 300 anni fà.",
+        "In lu core di a cità, una statula di u mo maritu testimuneghja di i nostri gesti curagiosi. A piazza porta u nostru nome : « piazza Gaffory »."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Contre qui Faustina se battait-elle ?",
+          "question_co": "Contru à quale si battia Faustina ?",
+          "reponses": [
+            "Les Romains",
+            "Les Génois",
+            "Les Anglais",
+            "Les Français"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Au XVIIIᵉ siècle, la Corse luttait contre la République de Gênes qui la dominait depuis des centaines d'années.",
+          "explication_co": "À u XVIIIesimu seculu, a Corsica luttava contr'à a Republica di Genuva chì a duminava dapoi centinaie d'anni.",
+          "reponses_co": [
+            "I Rumani",
+            "I Genuvesi",
+            "L'Inglesi",
+            "I Francesi"
+          ]
+        },
+        {
+          "question_fr": "Avec quoi a-t-elle menacé en 1750 pour empêcher la reddition ?",
+          "question_co": "Cun chè hà minacciatu di fà splusà tuttu in u 1750?",
+          "reponses": [
+            "Une épée",
+            "Un fusil",
+            "Un baril de poudre et une torche",
+            "Un canon"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Faustina aurait approché une torche allumée d'un baril de poudre pour empêcher ses partisans de se rendre aux Génois.",
+          "explication_co": "Faustina averebbi avvicinatu una torcia accesa d'un barile di polvera, da impedisce i so partigiani di rende si à i Genuvesi.",
+          "reponses_co": [
+            "Una spada",
+            "Un fucile",
+            "Un barile di polvera è una torcia",
+            "Un cannone"
+          ]
+        },
+        {
+          "question_fr": "Dans quelle ville se trouve la maison de Faustina ?",
+          "question_co": "In chì cità si trova a casa di Faustina ?",
+          "reponses": [
+            "Bastia",
+            "Ajaccio",
+            "Corte",
+            "Bonifacio"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Sa maison se trouve toujours sur la place Gaffory, à Corte, et porte encore les impacts des balles génoises.",
+          "explication_co": "A so casa si trova sempre nant'à a piazza Gaffory in Corti, è porta sempre l'impatti di e palle genuvese.",
+          "reponses_co": [
+            "Bastia",
+            "Aiacciu",
+            "Corti",
+            "Bunifaziu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "paoli",
+      "nom_corse": "Pasquale Paoli",
+      "epoque": "PASCAL_PAOLI",
+      "ordre_apparition": 5,
+      "surnom": "U Babbu di a Patria",
+      "naissance": "6 avril 1725, Morosaglia",
+      "naissance_co": "6 d'aprile 1725, Murusaglia",
+      "mort": "5 février 1807, Londres",
+      "mort_co": "5 di ferraghju 1807, Londra",
+      "origine": "Morosaglia, Castagniccia",
+      "origine_co": "Murusaglia, Castagniccia",
+      "connu_pour": "Général de la Nation corse et père de la Constitution corse de 1755",
+      "connu_pour_co": "Babbu di a Patria, hà guidatu a Nazione Corsa è l'hà datu a so Custituzione di u 1755.",
+      "salutation_fr": "Bonjour, jeune citoyen. Je suis Pasquale Paoli, fils de Ghjacintu et général de la première République corse. J'ai donné vie à un rêve : celui d'une nation libre, portée par l'esprit des Lumières…",
+      "salutation_co": "Bonghjornu, ghjovanu citatinu. Sò Pasquale Paoli, figliolu di Ghjacintu è generale di a prima Republica corsa. Aghju datu vita à un sognu : quellu d'una nazione libera, mossa da u spiritu di i Lumi...",
+      "biographie_fr": "Je suis né en 1725 à Merusaglia, en Castagniccia. Mon père était, lui déjà, l'un des chefs de la révolte corse. À partir de mes 14 ans, j'ai grandi en exil à Naples, où j'ai beaucoup étudié.\n\nEn 1755, à seulement 30 ans, les Corses m'ont élu chef de la Nation. J'ai alors écrit une Constitution c'est à dire les règles qui devaient s'appliquer dans notre pays. C'est une des premières au monde dans laquelle le peuple choisit son chef. En 1765, j'ai créé l'Université de Corte.\n\nHélas, en 1768, Gênes a vendu la Corse à la France. L'année suivante, à Ponte-Novu, notre armée a perdu la grande bataille. Je du partir en exil à Londres, où j'ai vécu 38 ans. Pour les Corses, je suis « U Babbu di a Patria », le père de la patrie.",
+      "biographie_co": "Sò natu in u 1725 in Merusaglia, in Castagniccia. U mo babbu era, ellu digià, unu di i capi di a rivolta corsa. À parte si di i mo 14 anni, sò cresciutu in esiliu in Napuli induve aghju studiatu assai.\n\nIn u 1755, à solu 30 anni, i Corsi m'anu elettu capu di a Nazione. Tandu aghju scrittu una Custituzione, vale à dì e regule chì duvianu appiecà si à u nostru paese. Hè una di e prime Custituzione in u mondu induve u populu sceglie u so dirigente. In u 1765, aghju creatu l'Università di Corti.\n\nPè disgrazia, in u 1768, Genuva hà vindutu a Corsica à a Francia. L'annu dopu, a nostr'armata hà persu a famosa battaglia in Ponte Novu. Sò statu custrettu à parte torna in esiliu in Londra, induve ci aghju campatu 38 anni. Per i Corsi, sò \"U Babbu di a Patria\".",
+      "anecdotes": [
+        "Ma Constitution de 1755 était très en avance. Les femmes cheffes de familles avaient le droit de voter, un siècle et demi avant la France !",
+        "Grâce à mon ami, l'écrivain écossais James Boswell, je suis devenu célèbre dans toute l'Europe.",
+        "Mes cendres ont été ramenées en Corse en 1889, presque cent ans après ma mort. Elles reposent dans ma maison natale, devenue musée."
+      ],
+      "anecdotes_co": [
+        "A mo Custituzione di u 1755 era assai in avanzu. E donne capi di famiglia avianu u dirittu di vutà - più di 150 anni nanzu à a Francia !",
+        "Grazie à u mo amicu, u scrittore scuzzese James Boswell, sò diventatu famosu in tutta l'Auropa.",
+        "E mo cenere sò state rimandate in Corsica in u 1889, quasi centu anni dopu à a mo morte. Riposanu in a mo casa nativa, trasfurmata in museu."
+      ],
+      "quiz": [
+        {
+          "question_fr": "À quel âge Paoli a-t-il été élu chef de la Corse ?",
+          "question_co": "Quant'anni avia Pasquale Paoli quand'ellu hè statu elettu Capu di a nazione corsa ?",
+          "reponses": [
+            "20 ans",
+            "30 ans",
+            "45 ans",
+            "60 ans"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Il avait seulement 30 ans en 1755. La même année, il a écrit la Constitution corse.",
+          "explication_co": "Ùn avia chè 30 anni in u 1755. U listessu annu, hà scrittu a Custituzione corsa.",
+          "reponses_co": [
+            "20 anni",
+            "30 anni",
+            "45 anni",
+            "60 anni"
+          ]
+        },
+        {
+          "question_fr": "Quelle institution a-t-il fondée à Corte en 1765 ?",
+          "question_co": "Chì stituzione hà fundatu in Corti in u 1765?",
+          "reponses": [
+            "Une école militaire",
+            "Une université",
+            "Une cathédrale",
+            "Une grande prison"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Il a créé l'Université de Corte en 1765, pour former les jeunes Corses. Elle existe toujours aujourd'hui.",
+          "explication_co": "Hà creatu l'Università di Corti in u 1765, da furmà i ghjovani Corsi. Esiste sempre oghje.",
+          "reponses_co": [
+            "Una scola militare",
+            "Un'università",
+            "Una catedrale",
+            "Una grande prigiò"
+          ]
+        },
+        {
+          "question_fr": "Où Paoli est-il mort en exil ?",
+          "question_co": "Induve hè mortu Pasquale Paoli in esiliu ?",
+          "reponses": [
+            "À Naples",
+            "À Londres",
+            "À Rome",
+            "À Madrid"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Après la défaite contre la France, il s'est exilé à Londres. Il y a vécu jusqu'à sa mort en 1807.",
+          "explication_co": "Dopu à a scunfitta contr'à a Francia, s'hè esiliatu in Londra. Ci hà campatu sin'à a so morte in u 1807.",
+          "reponses_co": [
+            "In Napuli",
+            "In Londra",
+            "In Roma",
+            "In Madrid"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maria_gentile",
+      "nom_corse": "Maria Gentile",
+      "epoque": "PASCAL_PAOLI",
+      "ordre_apparition": 15,
+      "surnom": "L'Antigona corsa",
+      "naissance": "1748, à Oletta",
+      "naissance_co": "1748, à Oletta",
+      "mort": "Après 1769 (date exacte inconnue)",
+      "mort_co": "Dopu u 1769 (data esatta scunnisciuta)",
+      "origine": "Oletta, dans le Nebbiu (Haute-Corse)",
+      "origine_co": "Oletta, in u Nebbiu (Cismonte)",
+      "connu_pour": "Jeune femme qui défia une interdiction militaire pour offrir une sépulture à son fiancé",
+      "connu_pour_co": "Giovana corsa chì sfidò i militari chì l'avianu difesu d'interra u so cumpagnu.",
+      "salutation_fr": "Bonjour. Je suis Maria Gentile, du village d'Oletta. À 21 ans, j'ai désobéi à un général pour faire ce qui était juste. Quand une loi est cruelle, le cœur sait toujours quoi faire.",
+      "salutation_co": "Bonghjornu. Sò Maria Gentile, di u paese d'Oletta. À 21 anni, aghju disubbiditu à un generale per fà ciò chì era ghjustu. Quandu una lege hè crudele, u core sà sempre ciò chì si deve fà.",
+      "biographie_fr": "Je suis née en 1748 à Oletta, un petit village du Nebbiu, dans le nord de la Corse. À 20 ans, je me suis fiancée à un jeune homme que j'aimais beaucoup.\n\nEn 1769, la France venait de prendre le contrôle de la Corse. Pasquale Paoli avait demandé à des patriotes d'Oletta de préparer en secret une révolte contre les soldats français. Mais le complot a été déjoué. Mon fiancé et quatre autres jeunes ont été arrêtés, condamnés à mort et exécutés. Le général français a interdit qu'on enterre leurs corps, pour faire peur aux autres.\n\nCette nuit-là, j'ai fait ce qui me semblait juste : j'ai bravé l'interdiction, et j'ai donné à mon fiancé une vraie sépulture. Mon courage a même touché le général ennemi, qui m'a graciée. Plus tard, on m'a surnommée « l'Antigone corse », du nom d'une princesse grecque très ancienne qui avait fait, autrefois, exactement le même geste.",
+      "biographie_co": "Sò nata in u 1748 in Oletta, un picculu paese di u Nebbiu, in u settentrione (nordu) di a Corsica. À 20 anni, mi sò fidanzata cù un ghjuvanottu chì tenia caru.\n\nIn u 1769, a Francia avia pigliatu u cuntrollu di a Corsica. Pasquale Paoli avia dumandatu à patriotti d'Oletta d'appruntà in sicretu una rivolta contr'à i suldati francesi. Ma a cumbricula hè stata scuperta. U mo fidanzatu è quattru altri giovani sò stati arrestati, cundannati à morte è esecutati. U generale francese hà impeditu ch'omu intarressi i so corpi, da fà paura à l'altri.\n\nQuella notte, aghju fattu ciò chì mi paria ghjustu : aghju sfidatu l’interdizzione è aghju datu à u mo fidanzatu una vera sepultura. U mo curagiu hà toccu ancu u generale nemicu, chì m'hà perdunata. Più tardi, fù cugnumata « l'Antigona corsa », da u nome di una principessa greca antica chì avia fattu, tempi fà, u stessu gestu.",
+      "anecdotes": [
+        "Mon histoire ressemble beaucoup à celle d'Antigone, une princesse de la mythologie grecque, inventée il y a plus de 2 500 ans. C'est pour ça que l'on me surnome « l'Antigone corse ». Pourtant, je n'avais jamais lu cette légende !",
+        "Le général français m'a pardonnée parce que mon geste l'avait touché. Mon courage de jeune femme a réussi là où les armes avaient échoué.",
+        "Depuis 2017, un buste en mon honneur est exposé à l'Assemblée de Corse. Il a été inauguré le 8 mars, jour des droits des femmes."
+      ],
+      "anecdotes_co": [
+        "A mo storia s'assumiglia assai à quella d'Antigona, una principessa di a mitulugia greca, inventata più di 2 500 anni fà. Hè per quessa ch'omu mi chjama « l'Antigona corsa ». Eppuru, ùn avia mai lettu sta legenda !",
+        "U generale francese m'hà perdunata perchè u mo gestu l'avia toccu. U mo curagiu di ghjuvanotta avia riesciutu induve l'arme avianu fiascatu.",
+        "Dapoi u 2017, un bustu da rende mi omagiu hè espostu à l'Assemblea di Corsica. Hè statu inauguratu l'8 di marzu, ghjurnata dedicata à i diritti di e donne."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Quel surnom Maria Gentile a-t-elle reçu ?",
+          "question_co": "Chì cugnome hà ricivutu Maria Gentile ?",
+          "reponses": [
+            "La Jeanne d'Arc corse",
+            "L'Antigone corse",
+            "La rose d'Oletta",
+            "La sœur de Paoli"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Comme Antigone dans la pièce grecque de Sophocle, Maria a bravé l'interdiction d'enterrer un proche, par amour et par devoir.",
+          "explication_co": "Cum'è Antigone in a pezza greca di Sofocle, Maria hà sfidatu l'interdizzione d'intarrà un parente, per amore è per duvere.",
+          "reponses_co": [
+            "A \"Jeanne d'Arc\" corsa",
+            "L'Antigone corsa",
+            "A rosa d'Oletta",
+            "A surella di Paoli"
+          ]
+        },
+        {
+          "question_fr": "Que lui avait-on interdit de faire ?",
+          "question_co": "Chì l'avianu impeditu di fà ?",
+          "reponses": [
+            "De parler corse",
+            "D'enterrer son fiancé",
+            "De quitter Oletta",
+            "De se marier"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Le général de Vaux avait interdit de donner une sépulture aux jeunes patriotes exécutés. Maria a bravé l'interdit cette nuit-là.",
+          "explication_co": "U generale di Vaux avia impeditu di dà una sepultura à i ghjovani patriotti esecutati. Maria hà sfidatu l'interdizzione quella notte.",
+          "reponses_co": [
+            "Di parlà corsu",
+            "D'intarrà u so fidanzatu",
+            "Di lascià Oletta",
+            "Di marità si"
+          ]
+        },
+        {
+          "question_fr": "Dans quelle région se trouve Oletta ?",
+          "question_co": "In chì rughjone si trova Oletta ?",
+          "reponses": [
+            "Le Cap Corse",
+            "Le Nebbiu",
+            "La Castagniccia",
+            "La Balagne"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Oletta est un village du Nebbiu, une région du nord de la Corse dont le nom signifie « brouillard » en corse.",
+          "explication_co": "Oletta hè un paese di u Nebbiu, una regione di u nordu di a Corsica chì u so nome significheghja « brouillard » in corsu.",
+          "reponses_co": [
+            "U Capicorsu",
+            "U Nebbiu",
+            "A Castagniccia",
+            "A Balagna"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "napoleon",
+      "nom_corse": "Napuleone Bonaparte",
+      "epoque": "RATTACHEMENT",
+      "ordre_apparition": 6,
+      "surnom": "L'Imperatore francese",
+      "naissance": "15 août 1769, Ajaccio",
+      "naissance_co": "15 d'aostu 1769, Aiacciu",
+      "mort": "5 mai 1821, Sainte-Hélène",
+      "mort_co": "5 di maghju 1821, Sant'Elena",
+      "origine": "Ajaccio, Corse-du-Sud",
+      "origine_co": "Aiacciu, Corsica suttana",
+      "connu_pour": "Empereur des Français, né en Corse, il a changé la face de l'Europe au début du XIXᵉ siècle.",
+      "connu_pour_co": "Imperatore di i Francesi, natu in Corsica, hà cambiatu a faccia di l'Auropa à u principiu di u XIXesimu seculu.",
+      "salutation_fr": "Soldat, je suis Napoléon Bonaparte, né à Ajaccio. L'année de ma naissance, la Corse devenait française. J'ai conquis toute l'Europe et changé le monde !",
+      "salutation_co": "Suldatu, sò Napuleone, natu in Aiacciu un annu dop'à a scunfitta corsa in Ponte Novu. Pè a Francia, aghju cunquistatu l'Auropa è scunvoltu u mondu !",
+      "biographie_fr": "Je suis né le 15 août 1769 à Ajaccio. Un an seulement avant ma naissance, la Corse est devenue française. Quel hasard ! Mes parents s'appelaient Charles et Letizia.\n\nTrès jeune, je suis parti dans une grande école militaire en France. À 24 ans, j'étais déjà général ! La Révolution française m'a permis de vite monter en grade. À seulement 30 ans j'avais déjà pris le pouvoir puis, en 1804, je suis devenu Empereur des Français.\n\nJ'ai écrit le Code civil : ce sont les règles de la vie de tous les jours, encore utilisées aujourd'hui. Mais je suis aussi célèbre pour avoir perdu la bataille de Waterloo en 1815. On m'a envoyé en exil sur une petite île, Sainte-Hélène, où je suis mort en 1821.",
+      "biographie_co": "Sò natu u 15 d'aostu di u 1769 in Aiacciu. Un annu solu nanzu à a mo nascita, a Corsica hè diventata francese. Parenu fole ! I mo parenti si chjamavanu Carlu è Letizia.\n\nGhjovanu assai, sò partutu in una grande scola militare in Francia. À 24 anni, eru digià generale ! A Rivuluzione francese m'hà permessu di cullà di gradu in furia in furia. À solu 30 anni avia digià pigliatu u putere, eppò, in u 1804, sò diventatu Imperatore di i Francesi.\n\nAghju scrittu u Codice Civile : sò e regule di a vita d'ogni ghjornu, sempre aduprate oghje. Ma sò famosu dinò per avè persu a battaglia di Waterloo in u 1815. M'anu mandatu in esiliu nant'à un'isula chjuculetta, Santa Lena, induve sò mortu in u 1821.",
+      "anecdotes": [
+        "Quand j'étais petit, je parlais corse et italien. Le français, je l'ai appris plus tard à l'école, et j'ai gardé un fort accent insulaire toute ma vie !",
+        "Ma maison natale à Ajaccio existe toujours. C'est aujourd'hui un musée national. Vous pouvez y voir le berceau où j'étais bébé.",
+        "J'ai été couronné Empereur dans la cathédrale Notre-Dame de Paris. Le pape était là, mais c'est moi qui me suis couronné tout seul !"
+      ],
+      "anecdotes_co": [
+        "Da zitellu, ùn parlava chè corsu è talianu. U francese, l'aghju amparatu più tardi à a scola, è mi sò tenutu un accentu corsu forte assai durante tutta a mo vita !",
+        "A mo casa nativa in Aiacciu esiste sempre. Oghje hè un museu naziunale. Ci pudete truvà a culla duv'era criatura.",
+        "Sò statu incurunatu Imperatore in a catedrale di Notre-Dame di Parigi. U papa ci era, ma sò eiu chì mi sò incurunatu da per mè !"
+      ],
+      "quiz": [
+        {
+          "question_fr": "Quand Napoléon est-il né ?",
+          "question_co": "Quandu hè natu Napuleone ?",
+          "reponses": [
+            "Le 15 août 1769",
+            "Le 15 août 1789",
+            "Le 15 mai 1769",
+            "Le 5 août 1770"
+          ],
+          "bonne_reponse": 0,
+          "explication_fr": "Il est né le 15 août 1769, un an seulement après que la Corse a été vendue à la France.",
+          "explication_co": "Hè natu u 15 d'aostu di u 1769, un annu solu dopu chì a Corsica fussi vinduta à a Francia.",
+          "reponses_co": [
+            "U 15 d'aostu di u 1769",
+            "U 15 d'aostu di u 1789",
+            "U 15 di maghju di u 1769",
+            "U 5 d'aostu di u 1770"
+          ]
+        },
+        {
+          "question_fr": "Quel grand livre de lois a-t-il créé ?",
+          "question_co": "Chì gran' libru di lege hà creatu ?",
+          "reponses": [
+            "Le Code civil",
+            "La Bible",
+            "La Déclaration des droits",
+            "Le Coran"
+          ],
+          "bonne_reponse": 0,
+          "explication_fr": "Il a créé le Code civil en 1804. Ces règles servent encore aujourd'hui dans la justice française.",
+          "explication_co": "Hà creatu u Codice Civile in u 1804. Ste regule servenu sempre oghje in a ghjustizia francese.",
+          "reponses_co": [
+            "U Codice civile",
+            "A Bibbia",
+            "A Dichjarazione di i diritti",
+            "A Custituzione"
+          ]
+        },
+        {
+          "question_fr": "Sur quelle île Napoléon est-il mort en exil ?",
+          "question_co": "Nant'à chì isula hè mortu Napuleone in esiliu ?",
+          "reponses": [
+            "Sur l'île d'Elbe",
+            "Sur Sainte-Hélène",
+            "En Corse",
+            "À Malte"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Après sa défaite à Waterloo, il a été envoyé sur Sainte-Hélène, une île très loin dans l'océan Atlantique.",
+          "explication_co": "Dopu à a so scunfitta in Waterloo, hè statu mandatu in Santa Lena, un'isula luntana assai in l'uceanu Atlanticu.",
+          "reponses_co": [
+            "Nantu à l'isula d'Elba",
+            "In Santa Lena",
+            "In Corsica",
+            "In Malta"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "angelo_mariani",
+      "nom_corse": "Angelo Mariani",
+      "epoque": "RATTACHEMENT",
+      "ordre_apparition": 16,
+      "surnom": "L'ispiradore di u Coca-Cola",
+      "naissance": "17 décembre 1838, à Pero-Casevecchie",
+      "naissance_co": "17 di dicembre 1838, à Peru è Casevechje",
+      "mort": "1ᵉʳ avril 1914, à Saint-Raphaël",
+      "mort_co": "1u d'aprile 1914, à Saint-Raphaël",
+      "origine": "Pero-Casevecchie, Haute-Corse",
+      "origine_co": "Peru è Casevechje, Cismonte",
+      "connu_pour": "Pharmacien corse, inventeur du Vin Mariani, boisson à base de feuilles de coca, célèbre dans le monde entier.",
+      "connu_pour_co": "Furmacista corsu, inventore di u Vinu Mariani, bienda à basa di fronde di cocà, famosa in u mondu sanu.",
+      "salutation_fr": "Bonjour, jeune curieux. Je suis Angelo Mariani. À la fin du XIXᵉ siècle, j'ai inventé une boisson qui a fait le tour du monde et a inspiré le célèbre Coca-Cola !",
+      "salutation_co": "Bonghjornu, ghjovanu curiosu. Sò Angelo Mariani. À a fine di u XIXu seculu, aghju inventatu una bienda chì hà fattu u giru di u mondu è chì hà ispiratu u famosu Coca-Cola !",
+      "biographie_fr": "Je suis né en 1838 dans le village corse de Pero-Casevecchie. Dans ma famille, on était souvent médecin ou pharmacien. Très jeune, j'ai voulu suivre la même voie.\n\nÀ 21 ans, je suis parti m'installer à Paris pour travailler comme préparateur en pharmacie. Là, j'ai entendu parler d'une plante d'Amérique du Sud qui rendait les gens plus toniques quand on en buvait : la feuille de coca. En 1863, j'ai eu une idée : faire infuser ces feuilles dans du vin de Bordeaux. C'est ainsi qu'est né le « Vin Mariani ».\n\nMon vin a eu un succès énorme. Le pape Léon XIII, la reine Victoria d'Angleterre, l'écrivain Émile Zola en buvaient ! En 1885, un pharmacien américain nommé John Pemberton a copié ma recette pour créer sa propre boisson. Quand l'alcool a été interdit dans sa ville, il a remplacé le vin par de l'eau gazeuse et du sucre… et son sirop est devenu le Coca-Cola. C'est ma boisson corse qui en est l'ancêtre.",
+      "biographie_co": "Sò natu in u 1838 in u paese corsu di Peru è Casevechje. In a mo famiglia, eramu aspessu duttore o farmacistu. Assai ghjovanu, aghju vulsutu piglià u listessu caminu.\n\nÀ 21 anni, sò partutu à stallà mi in Parigi per travaglià cum'è priparatore in farmacia. Quallà, aghju intesu parlà di una pianta d'America Suttana chì rendia a ghjente più tonica quand’omu a cunsumava : a fronda di cocà. In u 1863, aghju avutu un'idea : fà infusà ste fronde in u vinu di Bordeaux. Hè cusì ch'ellu hè natu u « Vinu Mariani ».\n\nU mo vinu hà avutu un successu tamantu. U papa Leone XIII, a regina Vittoria d'Inghilterra, u scrittore Émile Zola ne biianu ! In u 1885, un farmacistu americanu chjamatu John Pemberton s'hè ispiratu di a mo ricetta per creà a so propria bienda. Quandu l'alcolu hè statu pruibitu in a so cità, hà rimpiazzatu u vinu cù l'acqua acitosa è u zuccheru… tandu u so sciroppu hè duvintatu u Coca-Cola. Ghjè a mo bienda corsa chì ne hè l'antenata.",
+      "anecdotes": [
+        "Sur les étiquettes de mon vin, je collais les portraits et les remerciements de centaines de personnes célèbres : artistes, écrivains, présidents, même un pape ! C'était une publicité moderne avant l'heure.",
+        "Le Coca-Cola d'aujourd'hui est sans alcool et sans cocaïne, mais à l'origine, c'est bien ma boisson corse à la feuille de coca qui l'a inspiré. Pendant longtemps, Coca-Cola a refusé de le reconnaître mais aujourd'hui, c'est admis.",
+        "Le village de Pero-Casevecchie où je suis né est tout petit. Pourtant, c'est au cœur de ce petit village corse qu'une des boissons les plus célèbres au monde trouve ses origines."
+      ],
+      "anecdotes_co": [
+        "Nantu à e tichette di u mo vinu, appiccicava i ritratti è i ringrazi di centinaie di parsone famose : artisti, scrittori, presidenti, ancu un papa ! Era una publicità muderna in avanzu !",
+        "U Coca-Cola d'oghje hè senza alcolu è senza cocaina, ma à l'origine, hè propiu a mo bienda corsa, infusata cù vere fronde di cocà chì l'hà ispiratu. Durante anni è anni Coca-Cola ùn la vulia micca ricunosce, ma oghje, hè adimessu.",
+        "U paese di Peru è Casevechje induve sò natu hè chjucu chjucu. Eppuru, ghjè in core à stu picculu paese corsu chì una di e biende più famose di u mondu trova a so origine."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Quelle boisson Angelo Mariani a-t-il inventée ?",
+          "question_co": "Chì bienda hà inventatu Angelo Mariani ?",
+          "reponses": [
+            "Le pastis",
+            "Un vin tonique à base de feuilles de coca",
+            "Le sirop de myrte",
+            "La limonade"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "En 1863, Mariani fait infuser des feuilles de coca du Pérou dans du vin de Bordeaux. Le « Vin Mariani » connaîtra un succès mondial.",
+          "explication_co": "In u 1863, Mariani face infusà fronde di cocà di u Perù in u vinu di Bordeaux. U « Vinu Mariani » hà da cunnosce un successu mundiale.",
+          "reponses_co": [
+            "U pastizzu",
+            "Un vinu tonicu à basa di fronde di cocà",
+            "U sciroppu di mirtu",
+            "A limunata"
+          ]
+        },
+        {
+          "question_fr": "Quelle célèbre boisson s'est inspirée de la sienne ?",
+          "question_co": "Chì bienda famosa s'hè ispirata di a soia ?",
+          "reponses": [
+            "Le Pepsi",
+            "Le Coca-Cola",
+            "Le Schweppes",
+            "L'Orangina"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "L'Américain John Pemberton a copié le Vin Mariani en 1885, puis a remplacé le vin par de l'eau gazeuse après la prohibition. Le Coca-Cola était né.",
+          "explication_co": "L'Americanu John Pemberton hà cupiatu u Vinu Mariani in u 1885, eppò hà rimpiazzatu u vinu incù l'acqua acitosa dop'à a pruibizione. U Coca-Cola era natu.",
+          "reponses_co": [
+            "U Pepsi",
+            "U Coca-Cola",
+            "U Schweppes",
+            "L'Orangina"
+          ]
+        },
+        {
+          "question_fr": "Où Angelo Mariani s'est-il installé pour vendre son invention ?",
+          "question_co": "Induve s'hè installatu Angelo Mariani per vende a so invenzione ?",
+          "reponses": [
+            "Bastia",
+            "Marseille",
+            "Paris",
+            "New York"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Mariani s'est installé à Paris, où il a ouvert une officine boulevard Haussmann. Son vin était bu par les célébrités du monde entier.",
+          "explication_co": "Mariani s'hè stallatu in Parigi, induve hà apertu un'officina boulevard Haussmann. U so vinu era betu da e celebrità di u mondu sanu.",
+          "reponses_co": [
+            "Bastia",
+            "Marseglia",
+            "Parigi",
+            "New York"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "casanova",
+      "nom_corse": "Danielle Casanova",
+      "epoque": "GUERRES_MONDIALES",
+      "ordre_apparition": 7,
+      "surnom": "L'eroina di a Resistenza",
+      "naissance": "9 janvier 1909, Ajaccio",
+      "naissance_co": "9 di ghjennaghju 1909, Aiacciu",
+      "mort": "9 mai 1943, Auschwitz-Birkenau",
+      "mort_co": "9 di maghju 1943, Auschwitz-Birkenau",
+      "origine": "Ajaccio (famille originaire de Piana)",
+      "origine_co": "Aiacciu (famiglia urigginaria di Piana)",
+      "connu_pour": "Résistante française, dentiste, fondatrice de l'Union des Jeunes Filles de France",
+      "connu_pour_co": "Resistente è militante cumunista, dipurtata è morta in campu di cuncentrazione, eroina di a Resistenza.",
+      "salutation_fr": "Bonjour, jeune ami. Mon vrai nom est Vincentella, mais on me connaît sous le nom de Danielle Casanova. J'ai donné ma vie pour la liberté…",
+      "salutation_co": "Salute, ghjovanu amicu. U mo veru nome hè Vincentella, ma ognunu mi cunnosce sottu à u nome di Danielle Casanova. Aghju datu a mio vita per a libertà…",
+      "biographie_fr": "Je m'appelle vraiment Vincentella Perini. Je suis née le 9 janvier 1909 à Ajaccio. Mes parents étaient instituteurs. Quand j'étais jeune, je suis partie à Paris pour devenir dentiste.\n\nLà-bas, je me suis engagée pour mes idées. En 1936, j'ai créé une grande association de jeunes filles. Nous étions plus de vingt mille à vouloir lutter contre les injustices. À l'école communiste, on m'a donné le nom de « Danielle ».\n\nQuand les Allemands ont occupé la France, je suis entrée dans la Résistance. J'ai aidé en secret de nombreuses personnes. En 1942, la police m'a arrêtée. On m'a envoyée dans le camp d'Auschwitz, en Pologne. J'y soignais les autres prisonnières comme dentiste. Une maladie terrible, le typhus, m'a emportée en 1943. J'avais 34 ans.",
+      "biographie_co": "U mo nome cuplettu hè Vincentella Perini. Sò nata u 9 di ghjennaghju di u 1909 in Aiacciu. I mo parenti eranu maestri. Quand'era ghjovana, sò partuta in Parigi per diventà dintista.\n\nQuallà mi sò impegnata per e mo idee. In u 1936, aghju creatu un grande associu di zitelle. Eramu più di 20.000 à vulè luttà contr'à l'inghjustizie. À a scola cumunista, m'anu datu u nome di « Danielle ».\n\nQuandu l'alemani anu occupatu a Francia, sò intrata in a Resistenza. Aghju aiutatu in sicretu assai ghjente. In u 1942, a pulizza m'hà chjappa. M'anu mandata in u campu d'Auschwitz, in Pulonia. Ci curava l'altre prigiunere chì facia a dintista. Una malatia terribule, u tifu, m'hà pigliata in u 1943. Avia 34 anni.",
+      "anecdotes": [
+        "Dès mon arrivée au camp d'Auschwitz, j'ai fait chanter La Marseillaise à mes camarades pour leur redonner du courage.",
+        "Ma famille en Corse n'a appris ma mort que des mois plus tard, par une lettre secrète d'une autre déportée.",
+        "Dans le train qui m'a emmenée au camp, nous étions 230 femmes. Seules 49 sont rentrées vivantes après la guerre."
+      ],
+      "anecdotes_co": [
+        "Appena ghjunta à u campu d'Auschwitz, aghju fattu cantà a Marsigliesa à e mo cumpagne, da dà li torna fiatu è curagiu.",
+        "A mo famiglia in Corsica ùn hà amparatu a mo morte chè mesi dopu, per via di una lettera sicreta d'un'altra dipurtata.",
+        "In u trenu chì m'hà purtata à u campu, eramu 230 donne. Solu 49 sò vultate vive dopu à a guerra."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Quel était le vrai prénom de Danielle Casanova ?",
+          "question_co": "Chì ghjera u veru nome di Danielle Casanova ?",
+          "reponses": [
+            "Vincentella",
+            "Catherine",
+            "Marie",
+            "Pauline"
+          ],
+          "bonne_reponse": 0,
+          "explication_fr": "Son vrai prénom était Vincentella Perini. Le nom « Danielle » lui a été donné plus tard.",
+          "explication_co": "U so veru nome era Vincentella Perini. U nome « Danielle » li serà datu più tardi.",
+          "reponses_co": [
+            "Vincentella",
+            "Caterina",
+            "Maria",
+            "Paulina"
+          ]
+        },
+        {
+          "question_fr": "Quel métier exerçait-elle ?",
+          "question_co": "Chì ghjera u so mistieru ?",
+          "reponses": [
+            "Institutrice",
+            "Dentiste",
+            "Infirmière",
+            "Journaliste"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Elle était dentiste. C'est ce métier qui lui a permis de soigner ses camarades au camp.",
+          "explication_co": "Era dintista. Ghjè 'ssu mistieru chì l'hà permessu di curà i so cumpagni in u campu.",
+          "reponses_co": [
+            "Maestra",
+            "Dentista",
+            "Infermiera",
+            "Ghjurnalista"
+          ]
+        },
+        {
+          "question_fr": "Pourquoi est-elle célèbre aujourd'hui ?",
+          "question_co": "Perchè ch'ella hè famosa oghje ?",
+          "reponses": [
+            "Pour son rôle dans la Résistance",
+            "Pour ses chansons",
+            "Pour ses peintures",
+            "Pour ses livres de cuisine"
+          ],
+          "bonne_reponse": 0,
+          "explication_fr": "Elle est célèbre pour son combat dans la Résistance contre les nazis pendant la Seconde Guerre mondiale.",
+          "explication_co": "Hè famosa per a so lotta in a Resistenza contr'à i nazisti durante a Siconda Guerra Mundiale.",
+          "reponses_co": [
+            "Per u so rollu in a Resistenza",
+            "Per e so canzone",
+            "Per e so pitture",
+            "Per i so libri di cucina"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tino_rossi",
+      "nom_corse": "Tinò Rossi",
+      "epoque": "GUERRES_MONDIALES",
+      "ordre_apparition": 17,
+      "surnom": "L'anima di Natale",
+      "naissance": "29 avril 1907, à Ajaccio",
+      "naissance_co": "29 d'aprile 1907, à Aiacciu",
+      "mort": "27 septembre 1983, à Neuilly-sur-Seine",
+      "mort_co": "27 di sittembre 1983, à Neuilly-sur-Seine",
+      "origine": "Ajaccio, Corse-du-Sud",
+      "origine_co": "Aiacciu, Corsica suttana",
+      "connu_pour": "Chanteur corse mondialement célèbre, interprète de « Petit Papa Noël »",
+      "connu_pour_co": "Cantante è attore corsu di rinumata internaziunale, voce d'oru di a canzona francesa è corsa.",
+      "salutation_fr": "Bonghjornu ! Je suis Tino Rossi. Je chantais « Petit Papa Noël » : plus de 30 millions d'exemplaires vendus dans le monde !",
+      "salutation_co": "Bonghjornu ! Sò Tinò Rossi. Cantava « Petit Papa Noël » : più di 30 milioni d'esemplari venduti in u mondu !",
+      "biographie_fr": "Mon vrai prénom, c'est Constantin. Je suis né en 1907 à Ajaccio, dans une famille corse de huit enfants. Mon père était tailleur. Dès l'enfance, je chantais tout le temps, partout : à l'école, dans la rue, dans la cour de la maison.\n\nJ'ai quitté la Corse jeune pour aller en Provence, puis à Paris. À 25 ans, en 1932, j'ai enregistré mon premier disque. Très vite, mes chansons d'amour et mes airs corses ont conquis toute la France. Je suis devenu une grande star de la radio.\n\nEn 1946, juste après la fin de la Seconde Guerre mondiale, j'ai enregistré une berceuse : « Petit Papa Noël ». La chanson est devenue un classique pour tous les Noëls de France et de Belgique. Au total, j'ai chanté plus de mille chansons et je suis le premier chanteur français à avoir reçu un disque d'or. J'ai participé à faire connaître la Corse dans le monde entier.",
+      "biographie_co": "U mo veru nome hè Custantinu. Sò natu in u 1907 in Aiacciu, in una famiglia corsa d'ottu figlioli. U mo babbu era sartore. Digià quand'era zitellu, passava u mo tempu à cantà, in ogni locu : à a scola, in carrughju, in a corte di a casa.\n\nAghju lasciatu a Corsica ghjovanu per andà in Pruvenza eppò in Parigi. À 25 anni, in u 1932, aghju arregistratu u mo primu discu. Assai prestu, e mo canzone d'amore è e mo arie corse anu cunquistatu tutta a Francia. Sò duvintatu una grande « star » di a radiu.\n\nIn u 1946, appena finita a Siconda Guerra Mundiale, aghju arregistratu una nanna : « Petit Papa Noël ». A canzona hè duvintata un classicu per tutti i Natali di Francia è di Belgica. In tuttu, aghju cantatu più di mille canzone è sò u primu cantadore francese à avè ricevutu un discu d'oru. Aghju participatu à fà cunnosce a Corsica in u mondu sanu.",
+      "anecdotes": [
+        "Mon prénom de scène, « Tino », me vient de l'évêque d'Ajaccio. Lors de ma confirmation, il avait détaché les syllabes de mon prénom : « Constant-tino ». Des années plus tard, en choisissant mon nom d'artiste, je m'en suis souvenu.",
+        "« Petit Papa Noël », ma chanson la plus célèbre, a été vendue à plus de 30 millions d'exemplaires dans le monde. Aucune chanson française n'a fait mieux.",
+        "Je repose aujourd'hui au cimetière marin d'Ajaccio, ma ville natale, face à la mer."
+      ],
+      "anecdotes_co": [
+        "U mo nome di scena, « Tinò », mi vene da u vescu d'Aiacciu. À a mio cunfirmazione, avia spartutu e silabe di u mo nome : « Constant-tino ». Anni dopu, quandu m'hè tuccatu à sceglie u mo nome d'artistu, mi ne sò arricurdatu.",
+        "« Petit Papa Noël », a mo canzona a più famosa, hè stata vinduta à più di 30 milioni d'esemplari in u mondu. Nisuna canzona francese hà fattu di più.",
+        "Riposu oghje in u cimiteriu marinu d'Aiacciu, a mo cità nativa, di pettu à u mare."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Dans quelle ville corse Tino Rossi est-il né ?",
+          "question_co": "In chì cità corsa hè natu Tinò Rossi ?",
+          "reponses": [
+            "Bastia",
+            "Ajaccio",
+            "Calvi",
+            "Sartène"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Tino Rossi est né au 43 rue Fesch, à Ajaccio, en 1907. Il y est aujourd'hui enterré au cimetière marin.",
+          "explication_co": "Tino Rossi hè natu à u 43 carrughju Fesch, in Aiacciu, in u 1907. Ci hè intarratu oghje à u cimiteriu marinu.",
+          "reponses_co": [
+            "Bastia",
+            "Aiacciu",
+            "Calvi",
+            "Sartè"
+          ]
+        },
+        {
+          "question_fr": "Quelle chanson reste la plus vendue de l'histoire de France ?",
+          "question_co": "Chì canzona ferma a più venduta di a storia di Francia ?",
+          "reponses": [
+            "La Marseillaise",
+            "Petit Papa Noël",
+            "Marinella",
+            "La Vie en rose"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "« Petit Papa Noël », interprété par Tino Rossi en 1946, s'est vendu à plus de 30 millions d'exemplaires : un record absolu en France.",
+          "explication_co": "« Petit Papa Noël », interpretatu da Tinò Rossi in u 1946, s'hè vindutu à più di 30 milioni d'esemplari : un ricordu assolutu in Francia.",
+          "reponses_co": [
+            "A Marsegliese",
+            "Petit Papa Noël",
+            "Marinella",
+            "La Vie en rose"
+          ]
+        },
+        {
+          "question_fr": "Quel était son vrai prénom ?",
+          "question_co": "Chì era u so veru nome ?",
+          "reponses": [
+            "Tino",
+            "Antoine",
+            "Constantin",
+            "Christian"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Son vrai prénom était Constantin. « Tino » vient de « Constantino », le surnom affectueux que lui donnait l'évêque d'Ajaccio qui l'avait baptisé.",
+          "explication_co": "U so veru nome era Constantinu. « Tinò » vene da « Constantino », u cugnome affettuosu chì li dava u vescu d'Aiacciu chì l'avia battizatu.",
+          "reponses_co": [
+            "Tinò",
+            "Antone",
+            "Custantinu",
+            "Cristianu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "guelfucci",
+      "nom_corse": "Patrizia Gattaceca è Petru Guelfucci",
+      "epoque": "RIACQUISTU",
+      "ordre_apparition": 8,
+      "surnom": "E voci di u Riacquistu",
+      "naissance": "Patrizia Gattaceca en 1957, Penta-Acquatella · Petru Guelfucci en 1955, Sermano",
+      "naissance_co": "Patrizia Gattaceca in u 1957, Penta-Acquatella · Petru Guelfucci in u 1955, Sermanu",
+      "mort": "Petru Guelfucci s'est éteint en 2021 · Patrizia Gattaceca est toujours en activité",
+      "mort_co": "Petru Guelfucci si n'hè andatu in u 2021 · Patrizia Gattaceca hè sempre attiva",
+      "origine": "Penta-Acquatella (Haute-Corse) pour Patrizia · Sermano (Haute-Corse) pour Petru",
+      "origine_co": "Penta-Acquatella (Cismonte) per Patrizia · Sermanu (Cismonte) per Petru",
+      "connu_pour": "Deux voix emblématiques du Riacquistu, la renaissance culturelle corse",
+      "connu_pour_co": "Duie voci emblematiche di u Riacquistu, a rinascita culturale corsa.",
+      "salutation_fr": "Bonjour, ami de la musique corse. Je suis Patrizia Gattaceca, et avec moi vous reconnaissez la voix de Petru Guelfucci. Pendant des décennies, nos chants ont porté la langue corse de village en village, sur toutes les scènes, dans tous les cœurs. Aujourd'hui, c'est à votre tour d'écouter, d'apprendre, et de transmettre…",
+      "salutation_co": "Bonghjornu, amicu di a musica corsa. Sò Patrizia Gattaceca è cù mè ricunniscite di sicuru a voce di Petru Guelfucci. Durante anni è anni, i nostri canti anu purtatu a lingua di paese in paese, nant'à tutte e scene è inde tutti i cori. Avà tocca à voi à sente, à amparà è à trasmette...",
+      "biographie_fr": "Nous sommes Patrizia Gattaceca et Petru Guelfucci, deux voix qui se sont élevées dans les années 1970 pour défendre la langue et la culture corses.\n\nPetru, je suis né en 1955 à Sermano, un village du centre de la Corse réputé pour sa tradition musicale. Mon père jouait du violon. En 1973, à 18 ans, j'ai cofondé « Canta U Populu Corsu » avec mes amis, dans mon village de Sermano. C'était le début du « Riacquistu » : la reconquête de notre culture. Nous allions de village en village pour enregistrer les vieux chants avant qu'ils ne soient oubliés. Plus tard, ma voix a porté la Corse jusqu'au Québec, où j'ai reçu un disque d'or en 1993.\n\nPatrizia, je suis née en 1957 à Penta-Acquatella. Je suis chanteuse, mais aussi poétesse, écrivaine et comédienne. En 1990, j'ai cofondé avec Patrizia Poli « Les Nouvelles Polyphonies Corses ». En 1992, nous avons gagné une Victoire de la musique, et nous avons chanté devant le monde entier à la cérémonie d'ouverture des Jeux olympiques d'Albertville ! Depuis, je n'ai jamais cessé de créer : je publie des recueils de poèmes, j'écris pour le théâtre, et je continue à chanter : mon dernier album, « U Cantu di i Canti », est paru en 2025. Pour moi, chanter et écrire en corse, c'est faire vivre notre île.\n\nEnsemble, nous portons le même message : la langue corse est vivante, elle est belle, elle est l'avenir.",
+      "biographie_co": "Simu Patrizia Gattaceca è Petru Guelfucci, duie voci chì si sò alzate in l'anni 1970 per difende a lingua è a cultura corsa.\n\nEiu, Petru, sò natu in u 1955 in Sermanu, paese di u centru Corsica famosu per a so tradizione musicale. U mo babbu era viulunistu. In u 1973, à 18 anni, aghju cofundatu « Canta U Populu Corsu » cù i mo amichi, in u mio paese di Sermanu. Hè u principiu di u « Riacquistu » : a ricunquista di a nostra cultura. Giravamu di paese in paese à arregistrà i vechji canti nanzu ch'elli fussinu sminticati. Dopu, a mo voce hà purtatu a Corsica sin'à u Quebec, induve aghju ricevutu un discu d'oru in u 1993.\n\nÈ eiu, Patrizia, sò nata in u 1957 in Penta-Acquatella. Sò una cantatrice, ma dinò puetessa, scrittore è cumediante. In u 1990 aghju creatu, incù Patrizia Poli « Les Nouvelles Polyphonies Corses ». In u 1992, avemu vintu una Vittoria di a musica è avemu cantatu davanti à u mondu sanu pè a ceremonia d'apertura di i Ghjochi Olimpichi d'Albertville ! Dapoi 'ssu tempu, ùn aghju mai piantatu di creà : publicheghju racolte di puemi, scrivu pè u teatru è cantu sempre avà : u mo ultim'albomu, « U Cantu di i Canti » hè isciutu in u 2025. Pè mè, cantà è scrive in corsu hè una manera di fà campa a nostr'isula.\n\nInseme, purtemu u listessu missaghju : a lingua corsa hè viva, hè bella, hè l'avvene.",
+      "anecdotes": [
+        "Patrizia a chanté devant le monde entier à la cérémonie d'ouverture des Jeux olympiques d'Albertville en 1992, avec les Nouvelles Polyphonies Corses.",
+        "Grâce à un long combat porté par Petru et ses amis dès 2005, le chant en paghjella est inscrit au patrimoine immatériel de l'UNESCO depuis 2009.",
+        "Patrizia est aussi poétesse, écrivaine et comédienne : elle publie régulièrement des recueils, écrit pour le théâtre, et son dernier album « U Cantu di i Canti » est paru en 2025."
+      ],
+      "anecdotes_co": [
+        "Patrizia hà cantatu davanti à u mondu sanu pè a ceremonia d'apertura di i Ghjochi Olimpichi d'Albertville in u 1992, cù « Les Nouvelles Polyphonies Corses »",
+        "Dopu à una lotta tremenda purtata da Petru è i so amichi, a paghjella hè stata iscritta à u patrimoniu immateriale di l'UNESCO in u 2009.",
+        "Patrizia hè dinò puetessa, scrittore è cumediante : publicheghja aspessu racolte, scritti teatrini è u so ultim'albomu, « U Cantu di i Canti » hè isciutu in u 2025,"
+      ],
+      "quiz": [
+        {
+          "question_fr": "Quel groupe Petru Guelfucci a-t-il co-fondé en 1973, à l'origine du Riacquistu ?",
+          "question_co": "Chì gruppu hà cofundatu Petru Guelfucci in u 1973, à l'origine di u Riacquistu ?",
+          "reponses": [
+            "I Muvrini",
+            "Canta U Populu Corsu",
+            "A Filetta",
+            "Voce Ventu"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "En 1973, dans son village natal de Sermano, Petru Guelfucci a cofondé « Canta U Populu Corsu » avec Jean-Paul Poletti et Alain Bitton dit Minicale. Le groupe est devenu l'emblème du Riacquistu, la renaissance culturelle corse.",
+          "explication_co": "In u 1973, in u so paese nativu di Sermanu, Petru Guelfucci hà cofundatu « Canta U Populu Corsu » cù Ghjuvan Paulu Poletti è Alanu Bitton dettu Minicale. U gruppu hè duvintatu u simbulu di u Riacquistu, a rinascita culturale corsa.",
+          "reponses_co": [
+            "I Muvrini",
+            "Canta U Populu Corsu",
+            "A Filetta",
+            "Voce Ventu"
+          ]
+        },
+        {
+          "question_fr": "À quel grand événement mondial Patrizia Gattaceca a-t-elle chanté en 1992 ?",
+          "question_co": "À chì grande avvenimentu mundiale hà cantatu Patrizia Gattaceca in u 1992?",
+          "reponses": [
+            "La Coupe du monde de football",
+            "Les Jeux olympiques d'Albertville",
+            "Le Festival de Cannes",
+            "L'Eurovision"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "En 1992, Patrizia a chanté avec les Nouvelles Polyphonies Corses à la cérémonie d'ouverture des Jeux olympiques d'hiver d'Albertville. La voix de la Corse a alors résonné devant le monde entier.",
+          "explication_co": "In u 1992, Patrizia hà cantatu cù e \"Nouvelles Polyphonies Corses\" à a ceremonia d'apertura di i Ghjochi Olimpichi d'inguernu d'Albertville. A voce di a Corsica davanti à u mondu sanu !",
+          "reponses_co": [
+            "A Cuppa di u mondu di ballò",
+            "I Ghjochi olimpichi d'Albertville",
+            "U festivale di Cannes",
+            "L'Eurovisione"
+          ]
+        },
+        {
+          "question_fr": "Comment s'appelle le mouvement culturel des années 1970 que Patrizia et Petru ont défendu ?",
+          "question_co": "Cumu si chjama u muvimentu culturale di l'anni 1970 à u quale Patrizia è Petru anu partecipatu ?",
+          "reponses": [
+            "Le Renouveau",
+            "Le Riacquistu",
+            "La Renaissance",
+            "Le Risorgimento"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Le « Riacquistu » signifie « la reconquête ». C'est un moment de renaissance de la culture et de la langue corses dans les années 1970. Patrizia et Petru y ont activement contribué.",
+          "explication_co": "U « Riacquistu » significheghja « a ricunquista ». Ghjè un mumentu di rinascita di a cultura è di a lingua corsa in l'anni 1970. Patrizia è Petru ci anu partecipatu di manera maiò.",
+          "reponses_co": [
+            "U Rinnovu",
+            "U Riacquistu",
+            "A Rinascita",
+            "U Risorgimentu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "simeoni",
+      "nom_corse": "Edimondu Simeoni",
+      "epoque": "RIACQUISTU",
+      "ordre_apparition": 9,
+      "surnom": "U naziunalistu rivultatu",
+      "naissance": "6 août 1934, Corte",
+      "naissance_co": "6 d'aostu 1934, Corti",
+      "mort": "14 décembre 2018, Ajaccio",
+      "mort_co": "14 di dicembre 2018, Aiacciu",
+      "origine": "Corte (enfance à Francardu, commune d'Omessa)",
+      "origine_co": "Corti (zitellina à Francardu, cumuna d'Omessa)",
+      "connu_pour": "Figure majeure du Riacquistu et de l'autonomisme corse. À l'origine de l'occupation de la cave d'Aleria en 1975.",
+      "connu_pour_co": "Figura maiò di u Riacquistu è di l'autunumisimu corsu. À l'origine di l'occupazione di a cantina d'Aleria in u 1975.",
+      "salutation_fr": "Salut, citoyen de la nation corse. Je suis Edmond Simeoni, médecin et défenseur de la Corse. En 1975, à Aleria, mon combat a changé l'histoire de notre île…",
+      "salutation_co": "Salute amicu di a Corsica. Sò Edimondu Simeoni, medicu è difensore di a Corsica. In u 1975, in Aleria, a mo lotta a scambiatu a storia di l'isula…",
+      "biographie_fr": "Je suis né en 1934 à Corte. J'ai grandi dans un petit village du centre de la Corse. Plus tard, je suis parti à Marseille pour devenir médecin. En 1965, je suis revenu en Corse, à Bastia.\n\nEn 1970, j'ai créé avec mon frère Max une association : l'ARC. Je voulais défendre notre langue, notre terre, notre identité. Je n'aimais pas la violence, mais je voulais qu'on écoute la voix des Corses.\n\nEn 1975, j'ai mené une grande action à Aleria. Avec une dizaine d'hommes, j'ai occupé une cave de vins pour protester contre les injustices faites aux corses. Mais l'attaque des gendarmes a très mal tourné : deux d'entre eux y ont laissé la vie. J'ai été emprisonné 18 mois. Ce jour-là a marqué le début du nationalisme corse moderne. Je suis mort en 2018, à Ajaccio en ayant eu la chance de voir les nationalistes triompher aux éléctions.",
+      "biographie_co": "Sò natu in u 1934 in Corti. Sò cresciutu in Francardu, paese chjuculettu di u centru di a Corsica. Più tardi, sò partutu in Marsiglia da diventà medicu. In u 1965, sò vultatu in Corsica, in Bastia.\n\nIn u 1970, aghju creatu un associu incù u mo fratellu Max : l'ARC. Vulia difende a nostra lingua, a nostra terra, a nostra identità. Ùn mi piacia micca a viulenza, ma vulia ch'ella fussi intesa a voce di i corsi.\n\nIn u 1975, aghju partecipatu à un'azzione di primura in Aleria. Incù una decina d'omi, aghju occupatu una cantina viticula per prutestà contr'à l'inghjustizie fatte à i Corsi. Ma l'assaltu di i gendarmi hà giratu assai male : trà elli, dui ci anu persu a vita. Sò statu incarceratu 18 mesi. Quellu ghjornu hà marcatu u principiu di u naziunalisimu corsu mudernu. Sò mortu in u 2018, in Aiacciu, cù a furtuna d'avè vistu i naziunalisti vince l'elezzione in Corsica.",
+      "anecdotes": [
+        "Dans ma vie, ma première passion a été la médecine, pas la politique. Je n'ai jamais cessé de soigner mes patients.",
+        "Mon fils Gilles est devenu président du Conseil exécutif de Corse en 2015. Mon combat continue avec lui.",
+        "J'ai écrit plusieurs livres pour partager mes idées, dont « Le piège d'Aleria » et « Lettre aux femmes corses »."
+      ],
+      "anecdotes_co": [
+        "Inde a mo vita, a mo prima passione hè stata a medicina, micca a pulitica. Ùn aghju mai piantatu di curà i mo pazienti.",
+        "U mo figliolu Ghjilormu (Gilles) hè duvintatu presidente di u Cunsigliu esecutivu di Corsica in u 2015. A mo lotta cuntinueghja cun ellu.",
+        "Aghju scrittu unepochi libri pè sparte e mo idee, frà i quali \"A trappula d'Aleria\" è \"Lettera à e donne corse\"."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Quelle était sa vraie passion ?",
+          "question_co": "Chì ghjera a so vera passione ?",
+          "reponses": [
+            "La médecine",
+            "La politique",
+            "La cuisine",
+            "Le football"
+          ],
+          "bonne_reponse": 0,
+          "explication_fr": "Il était médecin, spécialiste de l'estomac. Il disait que la médecine était sa vraie passion.",
+          "explication_co": "Era duttore, spezialistu di u stomacu. Dicia chì a medicina era a so vera passione.",
+          "reponses_co": [
+            "A medicina",
+            "A pulitica",
+            "A cucina",
+            "U ballò"
+          ]
+        },
+        {
+          "question_fr": "Quel grand événement de 1975 est lié à son nom ?",
+          "question_co": "Chì avvenimentu maiò di u 1975 hè assuciatu à u so nome ?",
+          "reponses": [
+            "La grève d'Ajaccio",
+            "L'occupation de la cave d'Aleria",
+            "L'incendie de Bastia",
+            "Le sit-in de Calvi"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Le 21 août 1975, il a occupé une cave à Aleria. L'attaque des gendarmes a fait deux morts. Cet évènement est généralement considéré comme un point de départ du nationalisme insulaire.",
+          "explication_co": "U 21 d'aostu di u 1975, hà occupatu una cantina in Aleria. L'attaccu di i gendarmi hà fattu dui morti. Stu drama hè aspessu cunsideratu cume un puntu di partenza di u naziunalisimu isulanu.",
+          "reponses_co": [
+            "A manifestazione d'Aiacciu",
+            "L'occupazione di a cantina d'Aleria",
+            "L'incendiu di Bastia",
+            "U sit-in di Calvi"
+          ]
+        },
+        {
+          "question_fr": "Avec qui Edmond a-t-il fondé son association ?",
+          "question_co": "Cù quale hà fundatu Edimondu u so associu ?",
+          "reponses": [
+            "Avec son ami d'école",
+            "Avec sa femme",
+            "Avec son frère Max",
+            "Avec son fils Gilles"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Il a fondé l'ARC en 1970 avec son frère Max. Ils défendaient ensemble l'identité corse.",
+          "explication_co": "Hà fundatu l'ARC in u 1970 cù u so fratellu Max. Difendianu inseme l'identità corsa.",
+          "reponses_co": [
+            "Cù u so amicu di scola",
+            "Cù a so moglia",
+            "Cù u so fratellu Max",
+            "Cù u so figliolu Gilles"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rocchiccioli",
+      "nom_corse": "Natale Rochiccioli",
+      "epoque": "LANGUE",
+      "ordre_apparition": 18,
+      "surnom": "L'esopu corsu",
+      "naissance": "1911, à Cargèse",
+      "naissance_co": "1911, à Carghjese",
+      "mort": "Décembre 2002, à Cargèse",
+      "mort_co": "Dicembre 2002, à Carghjese",
+      "origine": "Cargèse, Corse-du-Sud",
+      "origine_co": "Carghjese, Corsica suttana",
+      "connu_pour": "Poète, conteur et fabuliste en langue corse, gardien de l'humour populaire",
+      "connu_pour_co": "Pueta, autore è figura di a cultura corsa urale, guardianu di u spiritu è di a macagna di l'isula.",
+      "salutation_fr": "Salute Gallu rossu ! Je suis Natale Rochiccioli, de Cargèse. Le jour, j'étais dentiste. La nuit, j'écrivais des fables et des contes en langue corse, pour faire rire et faire réfléchir.",
+      "salutation_co": "Salute Gallu rossu ! Sò Natale Rochiccioli, di Carghjese. U ghjornu, era dentistu. A notte, scrivia favule è conti in lingua corsa, da fà ride è da fà riflette.",
+      "biographie_fr": "Je suis né en 1911 à Cargèse, un village du sud de la Corse fondé autrefois par des Grecs. Toute ma vie, j'ai gardé deux passions : la médecine dentaire, qui était mon vrai métier, et la langue corse, que j'écrivais et que je récitais.\n\nJ'ai écrit des centaines de fables en corse, à la manière du grand poète grec Ésope ou de Jean de la Fontaine. Mes histoires mettaient en scène des animaux qui parlent (un renard rusé, un singe malicieux, un coq trop sûr de lui) et toujours, à la fin, une leçon pour les humains. Je faisais rire les gens, mais je leur apprenais aussi à réfléchir.\n\nPendant toute une époque, la langue corse risquait d'être oubliée. Avec d'autres écrivains, j'ai voulu la garder vivante, en écrivant des livres que les Corses pouvaient lire et que les enfants pouvaient répéter. Aujourd'hui, le centre culturel de Cargèse a choisi de porter mon nom. Quelle fierté!",
+      "biographie_co": "Sò natu in u 1911 in Carghjese, un paese di u meziornu (sudu) di a Corsica fundatu tempi fà da i Grechi. Tutta a mo vita, aghju avutu duie passione : a medicina dentaria, chì era u mo veru mistieru, è a lingua corsa, ch'o scrivia è cuntava.\n\nAghju scrittu centinaie di favule in corsu, à a manera di u gran'pueta grecu Esopu o di Jean de la Fontaine. E mo storie mettenu in ballu animali chì parlanu (una volpe astuta, una scimia maliziosa, un gallu chì si muntava a sega) è sempre, à a fine, una lezziò per l'omi. Facia ride a ghjente, ma li permettia dinò di riflette à a so cundizione.\n\nDurante un'epica sana, a lingua corsa si ne stava pè sparisce. Cù d'altri scrittori, aghju vulsutu mantene la viva, scrivendu libri chì i Corsi pudianu leghje è chì i zitelli pudianu ripiglià. Oghje, u centru culturale di Carghjese hà sceltu di purtà u mo nome. Chì putenza !",
+      "anecdotes": [
+        "Mes fables s'inspirent souvent de la vie d'un village corse : on y voit des bergers, des prêtres, des animaux, et des situations très drôles qui n'arrivent qu'en Corse.",
+        "Pour écrire mes fables, je m'inspirais des gens et des situations de mon village. J'adaptais mes écrits pour qu'ils correspondent à la réalité corse et à notre macagna.",
+        "Le centre culturel de Cargèse (le « Spaziu Culturale Natale Rochiccioli ») porte mon nom depuis ma mort. Beaucoup de spectacles en langue corse y sont joués."
+      ],
+      "anecdotes_co": [
+        "E mo favule s'arrembanu aspessu à a vita d'un paese corsu : ci si trovanu pastori, preti, animali, è situazione scherzose assai chì ùn si vedenu chè in Corsica.",
+        "Per scrive e mo favule, m'ispirava di a ghjente è di e situazione di u mo paese. Addattava i mo scritti dà fà li currisponde à a realità corsa è à a nostra macagna.",
+        "U centru culturale di Carghjese (u « Spaziu Culturale Natale Rochiccioli ») porta u mo nome dapoi chì sò mortu. Parechji spettaculi in lingua corsa ci sò dati."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Quel surnom Natale Rochiccioli a-t-il reçu ?",
+          "question_co": "Chì cugnome hà ricevutu Natale Rochiccioli ?",
+          "reponses": [
+            "Le Molière corse",
+            "Le Voltaire corse",
+            "L'Ésope corse",
+            "L'Orwell corse"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Comme le poète grec Ésope il y a 2 500 ans, Natale Rochiccioli a écrit des centaines de fables avec des animaux et une morale.",
+          "explication_co": "Cum'è u pueta grecu Esopu 2 500 anni fà, Natale Rochiccioli hà scrittu centinaie di favule cù animali è una murale.",
+          "reponses_co": [
+            "U Molière corsu",
+            "U Voltaire corsu",
+            "L'Esopu corsu",
+            "L'Orwell corsu"
+          ]
+        },
+        {
+          "question_fr": "De quel village Natale Rochiccioli est-il originaire ?",
+          "question_co": "Di chì paese hè uriginariu Natale Rochiccioli ?",
+          "reponses": [
+            "De Cargèse",
+            "D'Arridavu",
+            "D'Occi",
+            "De Muna"
+          ],
+          "bonne_reponse": 0,
+          "explication_fr": "Natale Rochiccioli est né en 1911 à Cargèse, un village de Corse-du-Sud fondé par des Grecs en exil.",
+          "explication_co": "Natale Rochiccioli hè natu in u 1911 in Carghjese, un paese di Corsica suttana fundatu da Grechi in esiliu.",
+          "reponses_co": [
+            "Di Carghjese",
+            "D'Arridavu",
+            "D'Occi",
+            "Di Muna"
+          ]
+        },
+        {
+          "question_fr": "Quelle forme littéraire a-t-il surtout écrite ?",
+          "question_co": "Chì forma litteraria averà scrittu sopratuttu ?",
+          "reponses": [
+            "Des romans",
+            "Des fables et des romans",
+            "Des pièces de théâtre",
+            "Des opéras"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Il a écrit des centaines de fables et de romans en langue corse, devenant l'un des plus grands écrivains de l'île.",
+          "explication_co": "Hà scrittu centinaie di favule è di rumanzi in lingua corsa, diventendu unu di i più grandi scrittori di l'isula.",
+          "reponses_co": [
+            "Rumanzi",
+            "Favule è rumanzi",
+            "Pezzi di teatru",
+            "Opere"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "mazzeru_signadora",
+      "nom_corse": "U Mazzeru è A Signadora",
+      "epoque": "LANGUE",
+      "ordre_apparition": 19,
+      "surnom": "E Leghjende sempre vive",
+      "naissance": "Figures de la Corse traditionnelle, présentes depuis des siècles",
+      "naissance_co": "Figure di a Corsica tradiziunale, dapoi seculi",
+      "mort": "Toujours présents dans certains villages",
+      "mort_co": "Sempre prisenti in certe famiglie, in certi paesi",
+      "origine": "Toute la Corse, partout où la tradition s'est transmise",
+      "origine_co": "Tutta a Corsica, induve a tradizione s'hè trasmessa",
+      "connu_pour": "Personnages traditionnels du monde invisible corse : le mazzeru voit les présages en rêve, la signadora soigne le mauvais œil",
+      "connu_pour_co": "U Mazzeru sunnieghja di a morte, A Signadora caccia l'ochju : duie figure antiche di u paganisimu corsu.",
+      "salutation_fr": "Bonsoir, enfant. Nous sommes deux. Lui, c'est le Mazzeru et ses rêves annoncent une mort prochaine. Moi, je suis la Signadora et mes prières guérissent depuis des siècles. Tous deux nous vivons au cœur des villages corses depuis des temps immémoriaux.",
+      "salutation_co": "Bonasera zitellu. Simu dui. Ellu, hè u Mazzeru è i so sogni annunzianu una morte da quì à pocu. Eiu, sò a Signadora è e mo preghere guariscenu dapoi seculi. Tramindui campemu in core à i paesi corsi dapoi tempi immemuriali.",
+      "biographie_fr": "Moi, le Mazzeru, je suis un homme du village. Le jour, je vis comme tout le monde : je travaille, je parle peu, je regarde souvent au loin. Mais la nuit, dans mes rêves, je pars dans la montagne. Là, j'y chasse des animaux et parfois il arrive que la dépouille d'un animal prenne les traits d'une personne que je connais. Alors je comprends que cette personne mourra bientôt. Je ne choisis pas mes rêves, ce sont eux qui viennent à moi. Je suis triste bien souvent mais sans moi, le village ne pourrait préparer le deuil à venir.\n\nMoi, la Signadora, vous me trouverez au village. Je suis souvent une femme : une mère, une tante ou une grand-mère. J'ai reçu un don d'une autre femme de ma famille, et je l'ai reçu une nuit de Noël, à minuit, en récitant tout bas une vieille prière. Mon don consiste à soigner. Lorsque quelqu'un est triste, fatigué ou malade à cause du « mauvais œil », je verse une goutte d'huile dans une assiette d'eau, je récite mes prières en secret et le mal s'en va.\n\nTous deux nous ne sommes pas des sorciers, nous sommes des gens du village qui nous mêlons aux autres. Moi la signadora je n'accepte jamais d'argent : mon don est un cadeau, pas un métier. Et moi en tant que mazzeru je porte un fardeau : mon rêve que je n'ai pas demandé. Aujourd'hui encore, l'aventurier curieux saura où nous trouver.",
+      "biographie_co": "Eiu, u Mazzeru, sò un omu di u paese. U ghjornu, campu cum'è tuttu u mondu : travagliu, parlu pocu, u mo sguardu si pò perde di tant'intantu. Ma a notte, in i mo sogni, mi ne vocu in muntagna. Quallà, caccieghju l'animali è qualchì volta m'accade chì a faccia d'un animale pigliessi i tratti di una persona ch'o cunnoscu. Tandu capiscu chì sta persona hà da more da quì à pocu. Ùn scelgu micca i mo sogni, sò elli chì s'affaccanu. Aspessu sò tristu ma senza mè, u paese ùn si puderebbe micca appruntà à u dolu da vene.\n\nEiu, a Signadora, mi truverete in paese dinò. Sò aspessu una donna : una mamma, una zia o una caccara. Aghju ricevutu u mo donu da un'altra donna di a mo famiglia. È l'aghju ricevutu una notte di Natale, à mezanotte, recitendu pianu pianu una vechja preghera. U mo donu cunsiste à curà. Quandu qualchissia hè tristu, stancu o malatu per via di u « mal'ochju », lampu una goccia d'oliu in un piattu d'acqua, facciu e mo preghere in secretu è u male si ne và.\n\nTramindui ùn simu micca stregoni, simu ghjente di u paese chì s'imbuleghjanu à l'altri. Eiu, a signadora, ùn accettu mai i soldi : u mo donu hè un rigalu, micca un mistieru. È eiu, cum'è mazzeru, portu un pesu : u mo sognu ch'ùn aghju micca dumandatu. Oghje torna, i curiosi a saperanu induve truvà ci.",
+      "anecdotes": [
+        "La signadora ne parle jamais de ses prières secrètes. Elles se transmettent uniquement entre membres d'une famille, et toujours la nuit de Noël à minuit.",
+        "Quand le mazzeru rêve d'un animal pendant la nuit c'est tout une communauté qui commence à s'inquiéter, car cela signifie que la mort viendra pour l'un d'entre eux dans l'année.",
+        "Dans les villages, on évoque ces pratiques \"sottuvoce\", à voix basse, par respect pour ces traditions ancestrales qui appartiennent à toute la Corse."
+      ],
+      "anecdotes_co": [
+        "A signadora ùn parla mai di e so preghere secrete. Si trasmettenu solu trà membri d'una stessa famiglia, è sempre a notte di Natale à mezanotte.",
+        "Quandu u mazzeru sunnieghja d'un animale durante a notte, hè una cumunità sana chì principia à inchietà si, chì vole dì chì a morte hà da vene per qualchissia inde l'annu.",
+        "In i paesi, sò mintuvate ste pratiche « sottuvoce », à voce bassa, in segnu di rispettu à ste tradizione antiche chì appartenenu à a Corsica sana."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Que voit le mazzeru dans ses rêves ?",
+          "question_co": "Chì vede u mazzeru in i so sogni ?",
+          "reponses": [
+            "Le futur du monde",
+            "Des animaux qui annoncent une mort",
+            "Des trésors cachés",
+            "La météo"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Le mazzeru rêve d'animaux qui portent le visage d'une personne du village. C'est un signe que cette personne va bientôt mourir.",
+          "explication_co": "U mazzeru sunnieghja à l'animali chì anu a faccia d'una persona di u paese. Hè un segnu chì sta persona hà da more da quì à pocu.",
+          "reponses_co": [
+            "U futuru di u mondu",
+            "Animali chì annunzianu una morte",
+            "Tesori piattati",
+            "U tempu"
+          ]
+        },
+        {
+          "question_fr": "Contre quoi la signadora protège-t-elle les gens ?",
+          "question_co": "A signadora, contr'à cosa prutege a ghjente ?",
+          "reponses": [
+            "Les voleurs",
+            "Le mauvais œil",
+            "Les tempêtes",
+            "Les chiens errants"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "La signadora soigne le « mauvais œil » (l'ochju) avec une prière secrète et un rituel à base d'eau et d'huile. Elle n'accepte jamais d'argent.",
+          "explication_co": "A signadora guarisce u « mal'ochju » (l'ochju) cù una prighera sicreta è un rituale à basa d'acqua è d'oliu. Ùn accetta mai i soldi.",
+          "reponses_co": [
+            "I ladri",
+            "U mal'ochju",
+            "E timpeste",
+            "I cani andacciani"
+          ]
+        },
+        {
+          "question_fr": "À quelle occasion la signadora transmet-elle son don ?",
+          "question_co": "A signadora, quand'hè ch'ella trasmette u so donu ?",
+          "reponses": [
+            "Le jour de Pâques",
+            "Le 14 juillet",
+            "La nuit de Noël à minuit",
+            "Le jour de son mariage"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Le don se transmet uniquement la nuit de Noël à minuit, par une vieille prière chuchotée. C'est un secret de famille très ancien.",
+          "explication_co": "U donu si trasmette solu a notte di Natale à mezanotte, cù una vechja prighera sussurata. Hè un sicretu di famiglia anticu assai.",
+          "reponses_co": [
+            "U ghjornu di Pasqua",
+            "U 14 di lugliu",
+            "A notte di Natale à mezanotte",
+            "U ghjornu di u so matrimoniu"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tzek_pido",
+      "nom_corse": "Claude Papi",
+      "epoque": "AUJOURD_HUI",
+      "ordre_apparition": 10,
+      "surnom": "U ghjucadore di u seculu",
+      "naissance": "16 avril 1949, à Porto-Vecchio",
+      "naissance_co": "16 d'aprile di u 1949 in Purtivechju",
+      "mort": "28 janvier 1983, à 33 ans",
+      "mort_co": "28 di ghjennaghju di u 1983, à 33 anni",
+      "origine": "Porto-Vecchio, Corse-du-Sud",
+      "origine_co": "Purtivechju, Corsica suttana",
+      "connu_pour": "Meneur de jeu du Sporting Club de Bastia, finaliste de la Coupe UEFA 1978",
+      "connu_pour_co": "Capisquadra di u Sporting Club de Bastia, finalistu di a Cuppa UEFA 1978",
+      "salutation_fr": "Salut à toi le lion ! Je m'appelle Claude Papi. J'ai joué au football toute ma vie dans un seul club : le Sporting Club de Bastia. On disait de moi que j'étais le meneur de jeu. Moi, je dirais plutôt que j'aimais faire vivre le ballon entouré des autres.",
+      "salutation_co": "Salute à tè, o liò ! Mi chjamu Claude Papi. Aghju ghjucatu à ballò tutta a mo vita ind'una sola squadra : u Sporting Club di Bastia. Si dicia di mè chì era u capighjocu. Eiu, dicerebbi piuttostu chì mi piacia à fà campà u ballò incù l'altri.",
+      "biographie_fr": "Je suis né à Porto-Vecchio en 1949. À dix-huit ans, j'ai rejoint le Sporting Club de Bastia, et je n'en suis jamais reparti : j'y ai joué quinze saisons, de 1967 à 1982. Un seul club dans toute une carrière, c'était déjà rare à mon époque. Aujourd'hui ça n'arrive quasiment plus.\n\nLe printemps 1978 reste mon plus beau souvenir. Notre petit club corse a été une des premières équipes d'un championnat français à jouer une finale de coupe d'Europe, la Coupe UEFA. Le match aller s'est joué chez nous, à Furiani, le 26 avril, devant quinze mille personnes : 0-0 sous une pluie diluvienne. Au retour, à Eindhoven, nous avons perdu 3-0. Nous n'avons pas gagné la coupe, mais pendant toute cette aventure j'ai marqué sept buts, et toute la Corse a été derrière nous !\n\nJ'ai porté trois fois le maillot de l'équipe de France et j'ai fait partie du groupe de la Coupe du monde 1978. Je suis mort le 28 janvier 1983, à trente-trois ans, emporté par une rupture d'anévrisme. Plus tard, on m'a élu footballeur corse du siècle et une tribune, dans mon stade de Furiani adoré, porte mon nom.",
+      "biographie_co": "Sò natu in Purtivechju in u 1949. À diciottu anni, aghju raghjuntu u Sporting Club di Bastia, è ùn ne sò mai ripartutu : ci aghju ghjucatu quindici stagione, da u 1967 sin'à u 1982. Una sola squadra ind'è tutta una carriera, era digià assai raru à a mo epica. Oghje ùn accade quasi più.\n\nU veranu di u 1978 ferma u mo più bellu ricordu. A nostra piccula squadra corsa hè stata una di i primi raprisentanti d'un campiunatu francese à ghjucà una finale di cuppa Auropea, a Cuppa UEFA. U primu scontru s'hè ghjucatu ind'è noi, in Furiani, u 26 d'aprile davanti à quindici mila persone : 0-0 sottu à una piossa tremenda. À u ritornu, in Eindhoven, avemu persu 3-0. Ùn avemu micca vintu a cuppa, ma durante tuttu stu percorsu aghju marcatu sette but, è tutta a Corsica hè stata daretu à noi !\n\nTrè volte aghju purtatu a maglia di a squadra francese è aghju fattu parte di u gruppu di u Mundiale di u 1978. Sò mortu u 28 di ghjennaghju di u 1983, à trentatrè anni, toccu da una ruttura d'anevrisimu. Più tardi, sò statu elettu ghjucadore corsu di u seculu è una tribuna, inde u mo stadiu di Furiani caru, porta u mo nome.",
+      "anecdotes": [
+        "Je n'ai joué que pour un seul club professionnel dans toute ma carrière, de dix-huit ans à trente-trois ans. Ça ne se voit presque plus aujourd'hui et c'est aussi ça qui a forgé ma légende.",
+        "En 1981, le Sporting a gagné la Coupe de France contre Saint-Étienne, 2-1. Moi j'étais blessé ce jour-là et j'ai regardé la finale depuis les tribunes. Ce fut la plus belle victoire du club mais malheureusement je n'ai pas pu être sur le terrain.",
+        "Je jouais au milieu du terrain, le poste de celui qui ne marque pas toujours mais qui fait jouer les autres. Pourtant dans la seule campagne européenne de 1978, j'ai marqué sept buts."
+      ],
+      "anecdotes_co": [
+        "Ùn aghju ghjucatu chì per una sola squadra prufessiunale inde tutta a mo carriera, da diciottu à trentatrè anni. Ghjè qualcosa chì oghje ùn si vede quasi più è ghjè què dinò chì hà fattu a mo legenda.",
+        "In u 1981, u Sporting hà vintu a Cuppa di Francia contr'à Saint-Étienne, 2-1. Eiu era feritu quellu ghjornu è aghju fighjatu a finale da e tribune. Fù a più bella vittoria di u Sporting ma pè disgrazia, eiu ùn aghju micca pussutu esse nant'à u terrenu.",
+        "Ghjucava tramezu à u terrenu, u postu di quellu chì ùn marca micca sempre ma chì face ghjucà à l'altri. Eppuru inde a sola campagna auropea di u 1978, aghju marcatu sette but."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Dans combien de clubs Claude Papi a-t-il joué pendant sa carrière ?",
+          "question_co": "Inde quante squadre hà ghjucatu Claude Papi durante a so carriera ?",
+          "reponses": [
+            "Un seul",
+            "Deux",
+            "Quatre",
+            "Six"
+          ],
+          "bonne_reponse": 0,
+          "explication_fr": "Claude Papi a joué de 1967 à 1982 au Sporting Club de Bastia et nulle part ailleurs. Quinze saisons dans le même club.",
+          "explication_co": "Claude Papi hà ghjucatu da u 1967 à u 1982 pè u Sporting Club di Bastia è in nisun'altra squadra. Quindici stagione inde u listessu club.",
+          "reponses_co": [
+            "Una sola",
+            "Duie",
+            "Quattru",
+            "Sei"
+          ]
+        },
+        {
+          "question_fr": "En 1978, de quelle compétition européenne le Sporting Club de Bastia a-t-il disputé la finale ?",
+          "question_co": "In u 1978, di chì cumpetizione auropea u Sporting Club di Bastia hà ghjucatu a finale ?",
+          "reponses": [
+            "La Coupe des clubs champions",
+            "La Coupe UEFA",
+            "La Coupe des coupes",
+            "Le Championnat de France"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Bastia a atteint la finale de la Coupe UEFA en 1978. 0 à 0 à Furiani, puis 3 à 0 pour Eindhoven au retour.",
+          "explication_co": "Bastia hà raghjuntu a finale di a Cuppa UEFA in u 1978. 0-0 in Furiani, eppò 3-0 pè Eindhoven à u ritornu.",
+          "reponses_co": [
+            "A Cuppa di i clubs campioni",
+            "A Cuppa UEFA",
+            "A Cuppa di e cuppe",
+            "U Campiunatu di Francia"
+          ]
+        },
+        {
+          "question_fr": "Dans quelle ville de Corse Claude Papi est-il né ?",
+          "question_co": "In chì città di Corsica hè natu Claude Papi ?",
+          "reponses": [
+            "Bastia",
+            "Ajaccio",
+            "Porto-Vecchio",
+            "Corte"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Il est né à Porto-Vecchio le 16 avril 1949, même s'il a joué toute sa carrière à Bastia, de l'autre côté de l'île.",
+          "explication_co": "Hè natu in Purtivechju u 16 d'aprile di u 1949, ancu s'ellu hà ghjucatu tutta a so carriera in Bastia, da l'altru cantu di l'isula.",
+          "reponses_co": [
+            "Bastia",
+            "Aiacciu",
+            "Purtivechju",
+            "Corti"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "maupertuis",
+      "nom_corse": "Nanette Maupertuis",
+      "epoque": "AUJOURD_HUI",
+      "ordre_apparition": 20,
+      "surnom": "A Maestra di l'Assemblea",
+      "naissance": "10 avril 1967",
+      "naissance_co": "10 d'aprile 1967",
+      "mort": "Toujours en activité",
+      "mort_co": "Sempre in attività",
+      "origine": "Nesce, Balagne",
+      "origine_co": "Nesce, Balagna",
+      "connu_pour": "Économiste et professeure des universités, présidente de l'Assemblée de Corse depuis 2021.",
+      "connu_pour_co": "Ecunumista è prufessore d'università, prisidente di l'Assemblea di Corsica dapoi u 2021.",
+      "salutation_fr": "Salute ! Je suis Nanette Maupertuis. Je suis économiste et professeure à l'Université de Corse. Et depuis 2021, je préside l'Assemblée de Corse : la première femme à ce poste !",
+      "salutation_co": "Salute ! Sò Nanette Maupertuis. Sò ecunumista è prufessore à l'Università di Corsica. È dapoi u 2021, presidiu l'Assemblea di Corsica : a prima donna à 'ssu postu !",
+      "biographie_fr": "Je m'appelle Marie-Antoinette mais en Corse, tout le monde m'appelle « Nanette ». Je suis née en 1967 et j'ai passé mon enfance entre Corte et la Balagne, dans le nord de l'île. Mon enfance a baigné dans le Riacquistu, ce grand mouvement au cours duquel la Corse s'est réapproprié sa langue, ses chants et sa culture.\n\nJ'ai étudié l'économie, je suis devenue professeure à l'Université de Corse, et j'ai dirigé pendant douze ans un grand laboratoire de recherche. J'aime prendre le temps de discuter du monde et réfléchir à la place que notre île peut y trouver.\n\nEn 2015, j'ai accepté de me lancer en politique aux côtés de Gilles Simeoni. J'ai d'abord été conseillère exécutive, chargée des affaires européennes et présidente de l'Agence du Tourisme de la Corse (ATC). Puis, le 1ᵉʳ juillet 2021, j'ai été élue présidente de l'Assemblée de Corse. C'était la première fois qu'une femme accédait à ce poste : un moment important pour toute la Corse, et pour toutes les filles qui rêvent de servir leur pays.",
+      "biographie_co": "Mi chjamu Marie-Antoinette ma in Corsica, assai mi chjamanu « Nanette ». Sò nata in u 1967 è aghju passatu a mo zitellina trà Corti è a Balagna, in u nordu di l'isula. A mo zitellina hà bagnatu inde u Riacquistu, stu grande muvimentu quandu a Corsica s'hè rimpatrunita di a so lingua, di i so canti è di a so cultura.\n\nAghju studiatu l'ecunumia, sò diventata prufessore à l'Università di Corsica, è aghju cundottu durante dodeci anni un gran' laburatoriu di ricerca. Mi piace à piglià u tempu per discorre di u mondu è riflette à a piazza chì a nostra isula ci pò truvà.\n\nIn u 2015, aghju accittatu di lancià mi in pulitica à fiancu à Gilles Simeoni. Prima sò stata cunsigliera esecutiva, incaricata di l'affari auropei è presidente di l'Agenza di u Turismu di a Corsica (ATC). Dopu, u 1u di lugliu di u 2021, sò stata eletta presidente di l'Assemblea di Corsica. Ghjera a prima volta chì una donna accedia à issu postu : un mumentu impurtante per tutta a Corsica, è per tutte e zitelle chì sunnieghjanu di serve u so paese.",
+      "anecdotes": [
+        "Avant la politique, j'étais surtout connue à l'université : j'ai dirigé pendant 12 ans le premier grand laboratoire de recherche en sciences humaines de la Corse, en partenariat avec le CNRS.",
+        "Le jour de mon élection à la présidence de l'Assemblée, en 2021, toute la salle s'est levée et m'a applaudie longtemps. J'ai dit : « Donna sò, donna stò » (« Femme je suis, femme je reste »).",
+        "Je représente la Corse à Bruxelles, au Comité européen des régions. Là-bas, je défends notre île et toutes les autres îles d'Europe."
+      ],
+      "anecdotes_co": [
+        "Nanzu à la pulitica, era sopratuttu cunnisciuta à l'università : aghju cundottu durante 12 anni u primu laburatoriu di ricerca in scienze umane di a Corsica, in partenariatu cù u CNRS,",
+        "U ghjornu di a mo elezzione à a presidenza di l'Assemblea, in u 2021, tutta a sala s'hè arrizzata è hà sciaccamanatu per un pezzu. Aghju dettu : « Donna sò, donna stò ».",
+        "Raprisentu a Corsica in Brusselle, à u Cumitatu auropeu di e regione. Quallà, difendu a nostr'isula è tutte l'altre isule d'Auropa."
+      ],
+      "quiz": [
+        {
+          "question_fr": "Qu'a fait Nanette Maupertuis de remarquable en 2021 ?",
+          "question_co": "Ch'averà fattu Nanette Maupertuis di rimarchevule in u 2021?",
+          "reponses": [
+            "Elle a été élue maire d'Ajaccio",
+            "Elle est devenue la première femme présidente de l'Assemblée de Corse",
+            "Elle a remporté le prix Nobel d'économie",
+            "Elle a été élue députée européenne"
+          ],
+          "bonne_reponse": 1,
+          "explication_fr": "Le 1ᵉʳ juillet 2021, Nanette Maupertuis devient la première femme élue présidente de l'Assemblée de Corse. Une étape historique.",
+          "explication_co": "U 1u di lugliu di u 2021, Nanette Maupertuis diventa a prima donna eletta presidente di l'Assemblea di Corsica. Una tappa storica.",
+          "reponses_co": [
+            "Hè stata eletta merre d'Aiacciu",
+            "Hè diventata a prima donna presidente di l'Assemblea di Corsica",
+            "Hà vintu u premiu Nobel d'ecunumia",
+            "Hè stata eletta deputata auropea"
+          ]
+        },
+        {
+          "question_fr": "Quel est son vrai métier d'origine ?",
+          "question_co": "Chì hè u so veru mistieru à l'origine ?",
+          "reponses": [
+            "Avocate",
+            "Médecin",
+            "Professeure d'économie à l'université",
+            "Journaliste"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Nanette Maupertuis est économiste et enseigne à l'Université de Corse depuis 1996. Elle a aussi dirigé un grand laboratoire de recherche du CNRS.",
+          "explication_co": "Nanette Maupertuis hè ecunumista è hà insegnatu à l'Università di Corsica dapoi u 1996. Hà cundottu dinò un grande laburatoriu di ricerca di u CNRS.",
+          "reponses_co": [
+            "Avucata",
+            "Medica",
+            "Prufessore d'ecunumia à l'università",
+            "Ghjurnalista"
+          ]
+        },
+        {
+          "question_fr": "De quoi était-elle chargée lorsqu'elle était conseillère exécutive ?",
+          "question_co": "Di chè era incaricata quand'ella era cunsigliera esecutiva ?",
+          "reponses": [
+            "Des transports",
+            "De la culture",
+            "Des affaires européennes",
+            "De la santé"
+          ],
+          "bonne_reponse": 2,
+          "explication_fr": "Conseillère exécutive de la Collectivité de Corse à partir de 2015 aux côtés de Gilles Simeoni, Nanette Maupertuis avait en charge les affaires européennes avant d'accéder à la présidence de l'Assemblée en 2021.",
+          "explication_co": "Cunsigliera esecutiva di a Cullettività di Corsica dapoi u 2015 à fiancu à Gilles Simeoni, Nanette Maupertuis era incaricata di l'affari auropei nanzu d'accede à a presidenza di l'Assemblea in u 2021.",
+          "reponses_co": [
+            "di i trasporti",
+            "di a cultura",
+            "di l'affari auropei",
+            "di a salute"
+          ]
+        }
+      ]
+    }
+  ]
+}

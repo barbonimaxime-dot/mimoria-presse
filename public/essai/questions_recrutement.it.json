@@ -1,0 +1,2768 @@
+{
+  "_meta": {
+    "langue": "it",
+    "source": "questions_recrutement.json"
+  },
+  "entrees": {
+    "lang_003": {
+      "statut": "traduit",
+      "hash_source": "910350c98c2ddeca",
+      "source_fr": {
+        "question": "Comment dit-on « je te remercie » en corse ?",
+        "reponses": [
+          "Prego",
+          "À ringrazià ti",
+          "Sì",
+          "Bona furtuna"
+        ],
+        "explication": "« Grazie » suffit pour merci ; « À ringrazià ti » est plus emphatique."
+      },
+      "traduction": {
+        "question": "Come si dice « ti ringrazio » in corso ?",
+        "reponses": [
+          "Prego",
+          "À ringrazià ti",
+          "Sì",
+          "Bona furtuna"
+        ],
+        "explication": "« Grazie » basta per ringraziare ; « À ringrazià ti » è più enfatico."
+      }
+    },
+    "lang_005": {
+      "statut": "traduit",
+      "hash_source": "b04798576ab39bd5",
+      "source_fr": {
+        "question": "Quelle langue est la plus proche du corse ?",
+        "reponses": [
+          "L'espagnol",
+          "Le français",
+          "L'italien",
+          "L'anglais"
+        ],
+        "explication": "Le corse est particulièrement proche du toscan."
+      },
+      "traduction": {
+        "question": "Quale lingua è più vicina al corso ?",
+        "reponses": [
+          "Lo spagnolo",
+          "Il francese",
+          "L'italiano",
+          "L'inglese"
+        ],
+        "explication": "Il corso è particolarmente vicino al toscano."
+      }
+    },
+    "lang_007": {
+      "statut": "traduit",
+      "hash_source": "013433528f7d51d1",
+      "source_fr": {
+        "question": "Que signifie l'expression corse « Pace e Salute » ?",
+        "reponses": [
+          "Bonne chance",
+          "Paix et Santé",
+          "Bon appétit",
+          "À bientôt"
+        ],
+        "explication": "Formule traditionnelle de vœux pour la nouvelle année."
+      },
+      "traduction": {
+        "question": "Cosa significa l'espressione corsa « Pace e Salute » ?",
+        "reponses": [
+          "Buona fortuna",
+          "Pace e Salute",
+          "Buon appetito",
+          "A presto"
+        ],
+        "explication": "Formula tradizionale di auguri per l'anno nuovo."
+      }
+    },
+    "lang_008": {
+      "statut": "traduit",
+      "hash_source": "63b661f33057ef81",
+      "source_fr": {
+        "question": "Comment appelle-t-on les deux grands dialectes du corse ?",
+        "reponses": [
+          "Le nord et le sud",
+          "Le cismuntincu et le pumuntincu",
+          "Le bastiais et l'ajaccien",
+          "Le côtier et le montagnard"
+        ],
+        "explication": "Cismuntincu au nord, pumuntincu au sud."
+      },
+      "traduction": {
+        "question": "Come si chiamano i due grandi dialetti del corso ?",
+        "reponses": [
+          "Il nord e il sud",
+          "Il cismuntincu e il pumuntincu",
+          "Il bastiese e l'aiaccino",
+          "Il costiero e il montano"
+        ],
+        "explication": "Cismuntincu al nord, pumuntincu al sud."
+      }
+    },
+    "lang_012": {
+      "statut": "traduit",
+      "hash_source": "b6aa02cbcaa931eb",
+      "source_fr": {
+        "question": "Comment dit-on « je t'aime » en corse ?",
+        "reponses": [
+          "Ti odiu",
+          "Ti tengu caru",
+          "Ti salutu",
+          "Ti ringraziu"
+        ],
+        "explication": "Littéralement « je te tiens cher » ; « cara » au féminin."
+      },
+      "traduction": {
+        "question": "Come si dice « ti amo » in corso ?",
+        "reponses": [
+          "Ti odiu",
+          "Ti tengu caru",
+          "Ti salutu",
+          "Ti ringraziu"
+        ],
+        "explication": "Letteralmente « ti tengo caro » ; « cara » al femminile."
+      }
+    },
+    "lang_013": {
+      "statut": "traduit",
+      "hash_source": "538c980e3cd58277",
+      "source_fr": {
+        "question": "Que signifie le mot « maquis » pour les Corses ?",
+        "reponses": [
+          "Une plage",
+          "La végétation dense et odorante de l'île",
+          "Un quartier de ville",
+          "Un type de fromage"
+        ],
+        "explication": "Le maquis mêle ciste, romarin, arbouse et immortelle."
+      },
+      "traduction": {
+        "question": "Cosa significa la parola « maquis » per i Corsi ?",
+        "reponses": [
+          "Una spiaggia",
+          "La vegetazione fitta e profumata dell'isola",
+          "Un quartiere di città",
+          "Un tipo di formaggio"
+        ],
+        "explication": "La macchia mischia cisto, rosmarino, corbezzolo e elicriso."
+      }
+    },
+    "lang_014": {
+      "statut": "traduit",
+      "hash_source": "33ade61193e9159c",
+      "source_fr": {
+        "question": "Comment dit-on « au revoir » en corse ?",
+        "reponses": [
+          "Bonghjornu",
+          "Bona sera",
+          "Avvedeci",
+          "Grazie"
+        ],
+        "explication": "« À prestu » pour « à bientôt », « Addiu » pour un adieu définitif."
+      },
+      "traduction": {
+        "question": "Come si dice « arrivederci » in corso ?",
+        "reponses": [
+          "Bonghjornu",
+          "Bona sera",
+          "Avvedeci",
+          "Grazie"
+        ],
+        "explication": "« À prestu » per « a presto », « Addiu » per un addio definitivo."
+      }
+    },
+    "lang_016": {
+      "statut": "traduit",
+      "hash_source": "708fb6e864dc9d54",
+      "source_fr": {
+        "question": "En quelle année la loi a-t-elle inscrit l'enseignement du corse dans l'horaire normal des écoles primaires de Corse ?",
+        "reponses": [
+          "1974",
+          "1991",
+          "2002",
+          "2016"
+        ],
+        "explication": "L'offre est obligatoire pour l'État ; les familles peuvent refuser pour leurs enfants."
+      },
+      "traduction": {
+        "question": "In quale anno la legge ha inserito l'insegnamento del corso nell'orario normale delle scuole primarie della Corsica ?",
+        "reponses": [
+          "1974",
+          "1991",
+          "2002",
+          "2016"
+        ],
+        "explication": "L'offerta è obbligatoria per lo Stato; le famiglie possono rifiutarla per i loro figli."
+      }
+    },
+    "lang_018": {
+      "statut": "traduit",
+      "hash_source": "1d438f0406cb2345",
+      "source_fr": {
+        "question": "Outre « Île de Beauté », quel autre surnom donne-t-on à la Corse ?",
+        "reponses": [
+          "Atlantide",
+          "Kalliste",
+          "Hespérie",
+          "Ogygie"
+        ],
+        "explication": "« La plus belle » en grec ancien, chez Diodore de Sicile."
+      },
+      "traduction": {
+        "question": "Oltre a « Isola di Bellezza », quale altro soprannome si dà alla Corsica ?",
+        "reponses": [
+          "Atlantide",
+          "Kalliste",
+          "Esperia",
+          "Ogigia"
+        ],
+        "explication": "« La più bella » in greco antico, da Diodoro Siculo."
+      }
+    },
+    "lang_019": {
+      "statut": "traduit",
+      "hash_source": "b6be8ba07b3f8a69",
+      "source_fr": {
+        "question": "Comment s'appelle le chant traditionnel corse à plusieurs voix ?",
+        "reponses": [
+          "A paghjella",
+          "A canzona",
+          "U lamentu",
+          "A serenata"
+        ],
+        "explication": "Chant à trois voix masculines, classé à l'UNESCO."
+      },
+      "traduction": {
+        "question": "Come si chiama il canto tradizionale corso a più voci ?",
+        "reponses": [
+          "A paghjella",
+          "A canzona",
+          "U lamentu",
+          "A serenata"
+        ],
+        "explication": "Canto a tre voci maschili, iscritto all'UNESCO."
+      }
+    },
+    "hist_001": {
+      "statut": "traduit",
+      "hash_source": "e4c1774fbe89eb5e",
+      "source_fr": {
+        "question": "En quelle année Pascal Paoli a-t-il rédigé la Constitution corse ?",
+        "reponses": [
+          "1735",
+          "1755",
+          "1768",
+          "1789"
+        ],
+        "explication": "Précède de 34 ans la Révolution française."
+      },
+      "traduction": {
+        "question": "In quale anno Pasquale Paoli redasse la Costituzione corsa ?",
+        "reponses": [
+          "1735",
+          "1755",
+          "1768",
+          "1789"
+        ],
+        "explication": "Precede di 34 anni la Rivoluzione francese."
+      }
+    },
+    "hist_003": {
+      "statut": "traduit",
+      "hash_source": "12f675546750f9ac",
+      "source_fr": {
+        "question": "Qui a fondé la colonie grecque d'Aléria en Corse vers 565 avant J.-C. ?",
+        "reponses": [
+          "Les Athéniens",
+          "Les Phocéens",
+          "Les Spartiates",
+          "Les Romains"
+        ],
+        "explication": "Originaires de Phocée, en Asie Mineure."
+      },
+      "traduction": {
+        "question": "Chi fondò la colonia greca di Aleria in Corsica verso il 565 a.C. ?",
+        "reponses": [
+          "Gli Ateniesi",
+          "I Focesi",
+          "Gli Spartani",
+          "I Romani"
+        ],
+        "explication": "Originari di Focea, in Asia Minore."
+      }
+    },
+    "hist_004": {
+      "statut": "traduit",
+      "hash_source": "8cf7b4deb4092282",
+      "source_fr": {
+        "question": "En quelle année la Corse a-t-elle été rattachée à la France ?",
+        "reponses": [
+          "1755",
+          "1768",
+          "1789",
+          "1815"
+        ],
+        "explication": "Par le traité de Versailles, signé par Gênes."
+      },
+      "traduction": {
+        "question": "In quale anno la Corsica fu annessa alla Francia ?",
+        "reponses": [
+          "1755",
+          "1768",
+          "1789",
+          "1815"
+        ],
+        "explication": "Con il Trattato di Versailles, firmato da Genova."
+      }
+    },
+    "hist_005": {
+      "statut": "traduit",
+      "hash_source": "7ac8b3b16ad6b3e1",
+      "source_fr": {
+        "question": "Quel peuple a construit les tours sur le littoral corse ?",
+        "reponses": [
+          "Les Pisans",
+          "Les Romains",
+          "Les Génois",
+          "Les Aragonais"
+        ],
+        "explication": "Plus de 90 tours bâties entre les XVe et XVIe siècles."
+      },
+      "traduction": {
+        "question": "Quale popolo costruì le torri sul litorale corso ?",
+        "reponses": [
+          "I Pisani",
+          "I Romani",
+          "I Genovesi",
+          "Gli Aragonesi"
+        ],
+        "explication": "Più di 90 torri costruite tra il XV e il XVI secolo."
+      }
+    },
+    "hist_006": {
+      "statut": "traduit",
+      "hash_source": "1209fce4a0cc622b",
+      "source_fr": {
+        "question": "Quel est le surnom de Pascal Paoli en corse ?",
+        "reponses": [
+          "U Rè di a Corsica",
+          "U Babbu di a Patria",
+          "U Guerrieru",
+          "U Liberatore"
+        ],
+        "explication": "« Le Père de la Patrie » en français."
+      },
+      "traduction": {
+        "question": "Qual è il soprannome di Pasquale Paoli in corso ?",
+        "reponses": [
+          "U Rè di a Corsica",
+          "U Babbu di a Patria",
+          "U Guerrieru",
+          "U Liberatore"
+        ],
+        "explication": "« Il Padre della Patria » in italiano."
+      }
+    },
+    "hist_007": {
+      "statut": "traduit",
+      "hash_source": "d0075717bec32b80",
+      "source_fr": {
+        "question": "Quelle bataille mit fin à l'indépendance corse en 1769 ?",
+        "reponses": [
+          "Bataille d'Aléria",
+          "Bataille de Corte",
+          "Bataille de Ponte-Novu",
+          "Bataille de Bastia"
+        ],
+        "explication": "8 mai 1769, face à l'armée française."
+      },
+      "traduction": {
+        "question": "Quale battaglia pose fine all'indipendenza corsa nel 1769 ?",
+        "reponses": [
+          "Battaglia di Aleria",
+          "Battaglia di Corte",
+          "Battaglia di Ponte-Novu",
+          "Battaglia di Bastia"
+        ],
+        "explication": "8 maggio 1769, contro l'esercito francese."
+      }
+    },
+    "hist_008": {
+      "statut": "traduit",
+      "hash_source": "e3c3472c8b463f92",
+      "source_fr": {
+        "question": "Quel peuple a construit les magnifiques églises romanes de Corse au Moyen Âge ?",
+        "reponses": [
+          "Les Génois",
+          "Les Pisans",
+          "Les Byzantins",
+          "Les Sarrasins"
+        ],
+        "explication": "Reconnaissables à leurs bandes de marbre vert et blanc."
+      },
+      "traduction": {
+        "question": "Quale popolo costruì le magnifiche chiese romaniche della Corsica nel Medioevo ?",
+        "reponses": [
+          "I Genovesi",
+          "I Pisani",
+          "I Bizantini",
+          "I Saraceni"
+        ],
+        "explication": "Riconoscibili dalle loro bande di marmo verde e bianco."
+      }
+    },
+    "hist_009": {
+      "statut": "traduit",
+      "hash_source": "bdd30de111eb3259",
+      "source_fr": {
+        "question": "Où se trouve le site préhistorique de Filitosa ?",
+        "reponses": [
+          "Dans le nord de la Corse",
+          "Près de Bastia",
+          "Dans le sud de la Corse",
+          "Sur la côte orientale"
+        ],
+        "explication": "Vallée du Taravo, célèbre pour ses statues-menhirs."
+      },
+      "traduction": {
+        "question": "Dove si trova il sito preistorico di Filitosa ?",
+        "reponses": [
+          "Nel nord della Corsica",
+          "Vicino a Bastia",
+          "Nel sud della Corsica",
+          "Sulla costa orientale"
+        ],
+        "explication": "Valle del Taravo, celebre per le sue statue-menhir."
+      }
+    },
+    "hist_010": {
+      "statut": "traduit",
+      "hash_source": "194db2596868a998",
+      "source_fr": {
+        "question": "Que signifie « U Riacquistu » dans l'histoire culturelle de la Corse ?",
+        "reponses": [
+          "La conquête militaire",
+          "La renaissance culturelle et linguistique des années 1960-70",
+          "Le rattachement à la France",
+          "La construction des tours génoises"
+        ],
+        "explication": "C'est un moment de « reconquête » vis-à-vis du français."
+      },
+      "traduction": {
+        "question": "Cosa significa « U Riacquistu » nella storia culturale della Corsica ?",
+        "reponses": [
+          "La conquista militare",
+          "La rinascita culturale e linguistica degli anni 1960-70",
+          "L'annessione alla Francia",
+          "La costruzione delle torri genovesi"
+        ],
+        "explication": "È un momento di « riconquista » nei confronti del francese."
+      }
+    },
+    "hist_011": {
+      "statut": "traduit",
+      "hash_source": "018d9d2f39c5f704",
+      "source_fr": {
+        "question": "Quelle ville était la capitale de la République corse de Paoli ?",
+        "reponses": [
+          "Ajaccio",
+          "Bastia",
+          "Corte",
+          "Bonifacio"
+        ],
+        "explication": "Aujourd'hui siège de l'Università di Corsica."
+      },
+      "traduction": {
+        "question": "Quale città era la capitale della Repubblica corsa di Paoli ?",
+        "reponses": [
+          "Aiaccio",
+          "Bastia",
+          "Corte",
+          "Bonifacio"
+        ],
+        "explication": "Oggi sede dell'Università di Corsica."
+      }
+    },
+    "hist_012": {
+      "statut": "traduit",
+      "hash_source": "5a8e5f20bf470966",
+      "source_fr": {
+        "question": "Pendant combien de siècles environ la République de Gênes a-t-elle dominé la Corse ?",
+        "reponses": [
+          "1 siècle",
+          "2 siècles",
+          "5 siècles",
+          "10 siècles"
+        ],
+        "explication": "Du XIIIe siècle jusqu'au traité de Versailles en 1768."
+      },
+      "traduction": {
+        "question": "Per quanti secoli circa la Repubblica di Genova dominò la Corsica ?",
+        "reponses": [
+          "1 secolo",
+          "2 secoli",
+          "5 secoli",
+          "10 secoli"
+        ],
+        "explication": "Dal XIII secolo fino al Trattato di Versailles nel 1768."
+      }
+    },
+    "hist_013": {
+      "statut": "traduit",
+      "hash_source": "2f091a3d5f1786c0",
+      "source_fr": {
+        "question": "Quelle est la plus ancienne université de Corse, fondée par Pascal Paoli ?",
+        "reponses": [
+          "La faculté de Casamozza",
+          "L'université de Corse, à Corte",
+          "L'université de Bastia",
+          "L'école ajaccienne"
+        ],
+        "explication": "Fondée par Paoli en 1765, refondée en 1981."
+      },
+      "traduction": {
+        "question": "Qual è la più antica università della Corsica, fondata da Pasquale Paoli ?",
+        "reponses": [
+          "La facoltà di Casamozza",
+          "L'Università di Corsica, a Corte",
+          "L'Università di Bastia",
+          "La scuola aiaccina"
+        ],
+        "explication": "Fondata da Paoli nel 1765, rifondata nel 1981."
+      }
+    },
+    "hist_014": {
+      "statut": "traduit",
+      "hash_source": "45e124fa6d6621b9",
+      "source_fr": {
+        "question": "Quel peuple a construit les Torri, grandes tours préhistoriques de la Corse ?",
+        "reponses": [
+          "Les Phéniciens",
+          "Les Torréens",
+          "Les Ligures",
+          "Les Étrusques"
+        ],
+        "explication": "Peuple de l'âge du bronze, vers 1500 av. J.-C."
+      },
+      "traduction": {
+        "question": "Quale popolo costruì le Torri, grandi torri preistoriche della Corsica ?",
+        "reponses": [
+          "I Fenici",
+          "I Torreani",
+          "I Liguri",
+          "Gli Etruschi"
+        ],
+        "explication": "Popolo dell'età del bronzo, intorno al 1500 a.C."
+      }
+    },
+    "hist_015": {
+      "statut": "traduit",
+      "hash_source": "0650aad49c3b9bcc",
+      "source_fr": {
+        "question": "Quand les Romains ont-ils conquis la Corse pour la première fois ?",
+        "reponses": [
+          "En 559 av. J.-C.",
+          "En 259 av. J.-C.",
+          "En 100 av. J.-C.",
+          "En 50 ap. J.-C."
+        ],
+        "explication": "L'île resta romaine plus de 500 ans."
+      },
+      "traduction": {
+        "question": "Quando i Romani conquistarono la Corsica per la prima volta ?",
+        "reponses": [
+          "Nel 559 a.C.",
+          "Nel 259 a.C.",
+          "Nel 100 a.C.",
+          "Nel 50 d.C."
+        ],
+        "explication": "L'isola rimase romana per più di 500 anni."
+      }
+    },
+    "hist_016": {
+      "statut": "traduit",
+      "hash_source": "ff1aa1d7cbf5222e",
+      "source_fr": {
+        "question": "Quel célèbre bandit d'honneur corse du XIXe siècle est devenu une figure légendaire populaire ?",
+        "reponses": [
+          "Sampiero Corso",
+          "Théodore de Neuhoff",
+          "Giacomoni",
+          "Théodore Poli"
+        ],
+        "explication": "Surnommé « le Roi du maquis » ou de la montagne."
+      },
+      "traduction": {
+        "question": "Quale celebre bandito d'onore corso del XIX secolo divenne una figura leggendaria popolare ?",
+        "reponses": [
+          "Sampiero Corso",
+          "Theodore de Neuhoff",
+          "Giacomoni",
+          "Théodore Poli"
+        ],
+        "explication": "Soprannominato « il Re della macchia » o della montagna."
+      }
+    },
+    "hist_017": {
+      "statut": "traduit",
+      "hash_source": "94427ed1b891b0fb",
+      "source_fr": {
+        "question": "Qui était Sampiero Corso ?",
+        "reponses": [
+          "Un pape corse",
+          "Un héros militaire corse du XVIe siècle",
+          "Un roi génois",
+          "Un explorateur corse"
+        ],
+        "explication": "Combattit toute sa vie pour libérer l'île du joug génois."
+      },
+      "traduction": {
+        "question": "Chi era Sampiero Corso ?",
+        "reponses": [
+          "Un papa corso",
+          "Un eroe militare corso del XVI secolo",
+          "Un re genovese",
+          "Un esploratore corso"
+        ],
+        "explication": "Combatté tutta la vita per liberare l'isola dal giogo genovese."
+      }
+    },
+    "hist_018": {
+      "statut": "traduit",
+      "hash_source": "e2ca84dd654b387b",
+      "source_fr": {
+        "question": "Quel est le nom corse d'Ajaccio, capitale de la Corse ?",
+        "reponses": [
+          "Agiacciu",
+          "Aiacciu",
+          "Acacciu",
+          "Achjacciu"
+        ],
+        "explication": "Aiacciu est aussi la ville natale de Napoléon."
+      },
+      "traduction": {
+        "question": "Qual è il nome corso di Aiaccio, capitale della Corsica ?",
+        "reponses": [
+          "Agiacciu",
+          "Aiacciu",
+          "Acacciu",
+          "Achjacciu"
+        ],
+        "explication": "Ajaccio è anche la città natale di Napoleone."
+      }
+    },
+    "hist_019": {
+      "statut": "traduit",
+      "hash_source": "374c4f88a8dd32b8",
+      "source_fr": {
+        "question": "En quelle période a eu lieu le mouvement culturel du Riacquistu ?",
+        "reponses": [
+          "Années 1900-1910",
+          "Années 1930-1940",
+          "Années 1960-1970",
+          "Années 1990-2000"
+        ],
+        "explication": "Réaction au déclin de la langue et de la culture corses."
+      },
+      "traduction": {
+        "question": "In quale periodo ebbe luogo il movimento culturale del Riacquistu ?",
+        "reponses": [
+          "Anni 1900-1910",
+          "Anni 1930-1940",
+          "Anni 1960-1970",
+          "Anni 1990-2000"
+        ],
+        "explication": "Reazione al declino della lingua e della cultura corse."
+      }
+    },
+    "hist_020": {
+      "statut": "traduit",
+      "hash_source": "ab8a56d63de44b77",
+      "source_fr": {
+        "question": "Quel philosophe célèbre s'est inspiré de la Constitution corse de Paoli pour ses travaux ?",
+        "reponses": [
+          "Voltaire",
+          "Rousseau",
+          "Montesquieu",
+          "Diderot"
+        ],
+        "explication": "Rousseau écrivit un « Projet de Constitution pour la Corse » en 1765."
+      },
+      "traduction": {
+        "question": "Quale celebre filosofo si ispirò alla Costituzione corsa di Paoli per i suoi lavori ?",
+        "reponses": [
+          "Voltaire",
+          "Rousseau",
+          "Montesquieu",
+          "Diderot"
+        ],
+        "explication": "Rousseau scrisse un « Progetto di Costituzione per la Corsica » nel 1765."
+      }
+    },
+    "hist_021": {
+      "statut": "traduit",
+      "hash_source": "ac29a07b43af75c0",
+      "source_fr": {
+        "question": "Quelle avancée démocratique majeure la Constitution corse de Paoli (1755) introduit-elle pour les femmes ?",
+        "reponses": [
+          "Le droit de propriété sans autorisation maritale",
+          "Le droit de vote pour les femmes chefs de famille",
+          "L'accès aux études universitaires",
+          "Le droit d'exercer la magistrature"
+        ],
+        "explication": "La France n'accordera ce droit qu'en 1944."
+      },
+      "traduction": {
+        "question": "Quale importante progresso democratico introduce la Costituzione corsa di Paoli (1755) per le donne ?",
+        "reponses": [
+          "Il diritto di proprietà senza autorizzazione maritale",
+          "Il diritto di voto per le donne capofamiglia",
+          "L'accesso agli studi universitari",
+          "Il diritto di esercitare la magistratura"
+        ],
+        "explication": "La Francia concederà questo diritto solo nel 1944."
+      }
+    },
+    "hist_022": {
+      "statut": "traduit",
+      "hash_source": "37fd8598c3bb7c10",
+      "source_fr": {
+        "question": "Quelle victoire corse précède de quelques mois la défaite finale de Ponte-Novu en 1769 ?",
+        "reponses": [
+          "La bataille de Borgo (octobre 1768)",
+          "La bataille de Calenzana (1745)",
+          "La bataille de Furiani (1763)",
+          "La bataille de Sartène (1767)"
+        ],
+        "explication": "Une victoire éphémère : Ponte-Novu suivra en mai 1769."
+      },
+      "traduction": {
+        "question": "Quale vittoria corsa precede di qualche mese la sconfitta finale di Ponte-Novu nel 1769 ?",
+        "reponses": [
+          "La battaglia di Borgo (ottobre 1768)",
+          "La battaglia di Calenzana (1745)",
+          "La battaglia di Furiani (1763)",
+          "La battaglia di Sartène (1767)"
+        ],
+        "explication": "Una vittoria effimera: Ponte-Novu seguirà nel maggio 1769."
+      }
+    },
+    "hist_023": {
+      "statut": "traduit",
+      "hash_source": "220aa911d2c0ed53",
+      "source_fr": {
+        "question": "Quel pharmacien corse né à Pero-Casevecchie a inventé un vin tonique à la coca qui inspira le Coca-Cola ?",
+        "reponses": [
+          "Pascal Casanova",
+          "Angelo Mariani",
+          "Antoine Sebastiani",
+          "Joseph Bonelli"
+        ],
+        "explication": "Son Vin Mariani inspira la recette originelle du Coca-Cola en 1884."
+      },
+      "traduction": {
+        "question": "Quale farmacista corso nato a Pero-Casevecchie inventò un vino tonico alla coca che ispirò la Coca-Cola ?",
+        "reponses": [
+          "Pascal Casanova",
+          "Angelo Mariani",
+          "Antoine Sebastiani",
+          "Joseph Bonelli"
+        ],
+        "explication": "Il suo Vin Mariani ispirò la ricetta originale della Coca-Cola nel 1884."
+      }
+    },
+    "hist_024": {
+      "statut": "traduit",
+      "hash_source": "e1a8429869e7971e",
+      "source_fr": {
+        "question": "Comment appelle-t-on les somptueuses demeures construites au Cap Corse au XIXe siècle par des Corses ayant fait fortune en Amérique latine ?",
+        "reponses": [
+          "Les villas pisanes",
+          "Les maisons d'Américains",
+          "Les palais génois",
+          "Les manoirs paolins"
+        ],
+        "explication": "Surtout nombreuses au Cap Corse (Rogliano, Centuri, Morsiglia)."
+      },
+      "traduction": {
+        "question": "Come si chiamano le sontuose dimore costruite a Capo Corso nel XIX secolo da Corsi arricchitisi in America latina ?",
+        "reponses": [
+          "Le ville pisane",
+          "Le case d'Americani",
+          "I palazzi genovesi",
+          "I manieri paolini"
+        ],
+        "explication": "Soprattutto numerose al Capo Corso (Rogliano, Centuri, Morsiglia)."
+      }
+    },
+    "hist_025": {
+      "statut": "traduit",
+      "hash_source": "94535599a0cc60de",
+      "source_fr": {
+        "question": "Quel pays d'Amérique latine eut deux présidents d'origine corse au XXe siècle ?",
+        "reponses": [
+          "Argentine",
+          "Mexique",
+          "Venezuela",
+          "Colombie"
+        ],
+        "explication": "Raul Leoni (1964-69) et Jaime Lusinchi (1984-89), tous deux d'ascendance corse."
+      },
+      "traduction": {
+        "question": "Quale paese dell'America latina ebbe due presidenti di origine corsa nel XX secolo ?",
+        "reponses": [
+          "Argentina",
+          "Messico",
+          "Venezuela",
+          "Colombia"
+        ],
+        "explication": "Raul Leoni (1964-69) e Jaime Lusinchi (1984-89), entrambi di origine corsa."
+      }
+    },
+    "hist_026": {
+      "statut": "traduit",
+      "hash_source": "9bf4ce8619e8f9f8",
+      "source_fr": {
+        "question": "Quel palais emblématique du Cap Corse, situé à Rogliano, fut construit grâce à une fortune ramenée des Amériques ?",
+        "reponses": [
+          "U Palazzu Nicrosi",
+          "U Palazzu Lantivy",
+          "U Palazzu Fesch",
+          "U Palazzu Caraffa"
+        ],
+        "explication": "À Rogliano, dans le Cap Corse."
+      },
+      "traduction": {
+        "question": "Quale palazzo emblematico di Capo Corso, situato a Rogliano, fu costruito grazie a una fortuna riportata dalle Americhe ?",
+        "reponses": [
+          "U Palazzu Nicrosi",
+          "U Palazzu Lantivy",
+          "U Palazzu Fesch",
+          "U Palazzu Caraffa"
+        ],
+        "explication": "A Rogliano, nel Capo Corso."
+      }
+    },
+    "hist_027": {
+      "statut": "traduit",
+      "hash_source": "7bbbe3c1483bf563",
+      "source_fr": {
+        "question": "Quel bâtiment industriel du Cap Corse, devenu une icône publicitaire, servait à produire un célèbre apéritif à base de quinquina ?",
+        "reponses": [
+          "Le Phare de la Giraglia",
+          "Le Moulin Mattei",
+          "La Tour de Sénèque",
+          "La Citerne de Pino"
+        ],
+        "explication": "Une icône visuelle du Cap, près de Centuri-Ersa."
+      },
+      "traduction": {
+        "question": "Quale edificio industriale di Capo Corso, divenuto un'icona pubblicitaria, serviva a produrre un celebre aperitivo a base di china ?",
+        "reponses": [
+          "Il Faro della Giraglia",
+          "Il Mulino Mattei",
+          "La Torre di Seneca",
+          "La Cisterna di Pino"
+        ],
+        "explication": "Un'icona visiva del Capo, vicino a Centuri-Ersa."
+      }
+    },
+    "hist_028": {
+      "statut": "traduit",
+      "hash_source": "3256131dc3ca9648",
+      "source_fr": {
+        "question": "Quelle exploitation industrielle du Cap Corse, fermée en 1965, a profondément marqué l'environnement de la côte ?",
+        "reponses": [
+          "La mine de cuivre de Brando",
+          "L'usine d'amiante de Canari",
+          "La cimenterie de Patrimonio",
+          "La raffinerie de Macinaghju"
+        ],
+        "explication": "Ses rejets sont à l'origine de la plage noire de Nonza."
+      },
+      "traduction": {
+        "question": "Quale attività industriale di Capo Corso, chiusa nel 1965, ha profondamente segnato l'ambiente della costa ?",
+        "reponses": [
+          "La miniera di rame di Brando",
+          "La fabbrica di amianto di Canari",
+          "Il cementificio di Patrimonio",
+          "La raffineria di Macinaghju"
+        ],
+        "explication": "I suoi scarichi sono all'origine della spiaggia nera di Nonza."
+      }
+    },
+    "hist_029": {
+      "statut": "traduit",
+      "hash_source": "ddaf7e82ffc43f0f",
+      "source_fr": {
+        "question": "Quel événement historique de 1975, mené par Edmond Simeoni, marque le début de la contestation nationaliste corse moderne ?",
+        "reponses": [
+          "Les barricades de Bastia",
+          "L'occupation de la cave d'Aleria",
+          "La marche d'Ajaccio",
+          "Les émeutes de Corte"
+        ],
+        "explication": "Le 21 août 1975 ; l'assaut des gendarmes fera deux morts."
+      },
+      "traduction": {
+        "question": "Quale evento storico del 1975, guidato da Edmond Simeoni, segna l'inizio della contestazione nazionalista corsa moderna ?",
+        "reponses": [
+          "Le barricate di Bastia",
+          "L'occupazione della cantina di Aleria",
+          "La marcia di Aiaccio",
+          "I tumulti di Corte"
+        ],
+        "explication": "Il 21 agosto 1975; l'assalto dei gendarmi farà due morti."
+      }
+    },
+    "hist_030": {
+      "statut": "traduit",
+      "hash_source": "caf49a0903ba7a03",
+      "source_fr": {
+        "question": "Quand la communauté grecque s'est-elle installée à Cargèse, fuyant l'oppression ottomane du Magne ?",
+        "reponses": [
+          "1576",
+          "1676",
+          "1776",
+          "1876"
+        ],
+        "explication": "Ils fuyaient l'oppression ottomane du Magne (région du sud du Péloponnèse en Grèce)."
+      },
+      "traduction": {
+        "question": "Quando la comunità greca si stabilì a Cargèse, fuggendo l'oppressione ottomana del Mani ?",
+        "reponses": [
+          "1576",
+          "1676",
+          "1776",
+          "1876"
+        ],
+        "explication": "Fuggivano l'oppressione ottomana del Mani (regione del sud del Peloponneso, in Grecia)."
+      }
+    },
+    "hist_031": {
+      "statut": "traduit",
+      "hash_source": "b225a285ab3f14bc",
+      "source_fr": {
+        "question": "Dans quel village de la Castagniccia est né Pascal Paoli en 1725 ?",
+        "reponses": [
+          "Casabianca",
+          "Morosaglia",
+          "La Porta",
+          "Piedicroce"
+        ],
+        "explication": "En Castagniccia ; ses cendres y ont été rapatriées en 1889."
+      },
+      "traduction": {
+        "question": "In quale villaggio della Castagniccia nacque Pasquale Paoli nel 1725 ?",
+        "reponses": [
+          "Casabianca",
+          "Morosaglia",
+          "La Porta",
+          "Piedicroce"
+        ],
+        "explication": "In Castagniccia; le sue ceneri vi sono state riportate nel 1889."
+      }
+    },
+    "geo_003": {
+      "statut": "traduit",
+      "hash_source": "93727eb136dc271c",
+      "source_fr": {
+        "question": "Quel fleuve est le plus long de Corse ?",
+        "reponses": [
+          "Le Tavignanu",
+          "Le Golu",
+          "Le Fium'Orbu",
+          "Le Rizzanese"
+        ],
+        "explication": "89 km de long."
+      },
+      "traduction": {
+        "question": "Quale fiume è il più lungo della Corsica ?",
+        "reponses": [
+          "Il Tavignanu",
+          "Il Golu",
+          "Il Fium'Orbu",
+          "Il Rizzanese"
+        ],
+        "explication": "Lungo 89 km."
+      }
+    },
+    "geo_004": {
+      "statut": "traduit",
+      "hash_source": "d31954de7d67c39d",
+      "source_fr": {
+        "question": "Quel animal sauvage emblématique vit uniquement en Corse et en Sardaigne ?",
+        "reponses": [
+          "Le bouquetin",
+          "Le mouflon",
+          "Le chamois",
+          "L'ibex"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "Quale animale selvatico emblematico vive unicamente in Corsica e in Sardegna ?",
+        "reponses": [
+          "Lo stambecco",
+          "Il muflone",
+          "Il camoscio",
+          "L'ibex"
+        ],
+        "explication": ""
+      }
+    },
+    "geo_005": {
+      "statut": "traduit",
+      "hash_source": "86fd06130eebbc4e",
+      "source_fr": {
+        "question": "Quel est le plus grand lac naturel de Corse ?",
+        "reponses": [
+          "Lac de Ninu",
+          "Lac de Crenu",
+          "Lac de Melu",
+          "Lac d'Oriente"
+        ],
+        "explication": "À 1 760 m d'altitude, célèbre pour ses pozzine."
+      },
+      "traduction": {
+        "question": "Qual è il più grande lago naturale della Corsica ?",
+        "reponses": [
+          "Lago di Ninu",
+          "Lago di Crenu",
+          "Lago di Melu",
+          "Lago d'Oriente"
+        ],
+        "explication": "A 1 760 m di altitudine, famoso per le sue pozzine."
+      }
+    },
+    "geo_006": {
+      "statut": "traduit",
+      "hash_source": "66805e9141d1d3b5",
+      "source_fr": {
+        "question": "Quel arbre produit les célèbres fruits qui ont nourri les Corses pendant des siècles ?",
+        "reponses": [
+          "Le chêne-liège",
+          "Le châtaignier",
+          "Le pin laricciu",
+          "L'olivier"
+        ],
+        "explication": "Surnommé « l'arbre à pain » en Corse."
+      },
+      "traduction": {
+        "question": "Quale albero produce i celebri frutti che hanno nutrito i Corsi per secoli ?",
+        "reponses": [
+          "La quercia da sughero",
+          "Il castagno",
+          "Il pino laricio",
+          "L'olivo"
+        ],
+        "explication": "Soprannominato « l'albero del pane » in Corsica."
+      }
+    },
+    "geo_008": {
+      "statut": "traduit",
+      "hash_source": "4073e694b18065da",
+      "source_fr": {
+        "question": "Combien de kilomètres de côtes possède la Corse environ ?",
+        "reponses": [
+          "500 km",
+          "1000 km",
+          "2000 km",
+          "3000 km"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "Quanti chilometri di coste possiede la Corsica circa ?",
+        "reponses": [
+          "500 km",
+          "1000 km",
+          "2000 km",
+          "3000 km"
+        ],
+        "explication": ""
+      }
+    },
+    "geo_009": {
+      "statut": "traduit",
+      "hash_source": "66f7956b47c97f32",
+      "source_fr": {
+        "question": "Quelle plante aromatique jaune parfume tout le maquis corse ?",
+        "reponses": [
+          "La lavande",
+          "L'immortelle de Corse",
+          "Le romarin",
+          "La menthe"
+        ],
+        "explication": "Parfum unique mêlant curry et agrumes."
+      },
+      "traduction": {
+        "question": "Quale pianta aromatica gialla profuma tutta la macchia corsa?",
+        "reponses": [
+          "La lavanda",
+          "L'elicriso di Corsica",
+          "Il rosmarino",
+          "La menta"
+        ],
+        "explication": "Profumo unico che mescola curry e agrumi."
+      }
+    },
+    "geo_010": {
+      "statut": "traduit",
+      "hash_source": "f87c0ba7491a1122",
+      "source_fr": {
+        "question": "Quel rapace emblématique niche dans les falaises corses et est en voie de disparition ?",
+        "reponses": [
+          "L'aigle royal",
+          "Le gypaète barbu",
+          "Le balbuzard pêcheur",
+          "Le faucon pèlerin"
+        ],
+        "explication": "L'un des rapaces les plus rares d'Europe."
+      },
+      "traduction": {
+        "question": "Quale rapace emblematico nidifica nelle falesie corse ed è in via di estinzione ?",
+        "reponses": [
+          "L'aquila reale",
+          "Il gipeto",
+          "Il falco pescatore",
+          "Il falco pellegrino"
+        ],
+        "explication": "Uno dei rapaci più rari d'Europa."
+      }
+    },
+    "geo_011": {
+      "statut": "traduit",
+      "hash_source": "26309588b99aa766",
+      "source_fr": {
+        "question": "Quel est le plus grand parc naturel régional de France ?",
+        "reponses": [
+          "Parc naturel régional de Corse",
+          "Parc du Mercantour",
+          "Parc des Écrins",
+          "Parc de la Vanoise"
+        ],
+        "explication": "Couvre environ 40 % du territoire insulaire."
+      },
+      "traduction": {
+        "question": "Qual è il più grande parco naturale regionale di Francia ?",
+        "reponses": [
+          "Parco naturale regionale di Corsica",
+          "Parco del Mercantour",
+          "Parco degli Écrins",
+          "Parco della Vanoise"
+        ],
+        "explication": "Copre circa il 40 % del territorio isolano."
+      }
+    },
+    "geo_012": {
+      "statut": "traduit",
+      "hash_source": "883172b8434f985d",
+      "source_fr": {
+        "question": "Quel arbre endémique de Corse est utilisé pour la construction navale depuis l'Antiquité ?",
+        "reponses": [
+          "Le châtaignier",
+          "Le pin laricciu de Corse",
+          "Le chêne-liège",
+          "L'aulne"
+        ],
+        "explication": "Peut vivre jusqu'à 1 000 ans."
+      },
+      "traduction": {
+        "question": "Quale albero endemico della Corsica è usato per la costruzione navale fin dall'Antichità ?",
+        "reponses": [
+          "Il castagno",
+          "Il pino laricio di Corsica",
+          "La quercia da sughero",
+          "L'ontano"
+        ],
+        "explication": "Può vivere fino a 1 000 anni."
+      }
+    },
+    "geo_013": {
+      "statut": "traduit",
+      "hash_source": "fbc38d9138f15e06",
+      "source_fr": {
+        "question": "Quelle est la deuxième ville de Corse après Ajaccio ?",
+        "reponses": [
+          "Corte",
+          "Bastia",
+          "Porto-Vecchio",
+          "Calvi"
+        ],
+        "explication": "Principal port commercial de l'île."
+      },
+      "traduction": {
+        "question": "Qual è la seconda città della Corsica dopo Aiaccio ?",
+        "reponses": [
+          "Corte",
+          "Bastia",
+          "Porto-Vecchio",
+          "Calvi"
+        ],
+        "explication": "Principale porto commerciale dell'isola."
+      }
+    },
+    "geo_014": {
+      "statut": "traduit",
+      "hash_source": "b478b3cdaf6fb924",
+      "source_fr": {
+        "question": "Quelle mer baigne les côtes ouest de la Corse ?",
+        "reponses": [
+          "Mer Adriatique",
+          "Mer Égée",
+          "Mer Tyrrhénienne",
+          "Mer Ligurienne"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "Quale mare bagna le coste occidentali della Corsica ?",
+        "reponses": [
+          "Mare Adriatico",
+          "Mar Egeo",
+          "Mar Tirreno",
+          "Mar Ligure"
+        ],
+        "explication": ""
+      }
+    },
+    "geo_015": {
+      "statut": "traduit",
+      "hash_source": "e16b23e06a5c8745",
+      "source_fr": {
+        "question": "Combien d'espèces végétales endémiques possède la Corse ?",
+        "reponses": [
+          "Moins de 10",
+          "Environ 30",
+          "Plus de 100",
+          "Plus de 300"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "Quante specie vegetali endemiche possiede la Corsica ?",
+        "reponses": [
+          "Meno di 10",
+          "Circa 30",
+          "Più di 100",
+          "Più di 300"
+        ],
+        "explication": ""
+      }
+    },
+    "geo_016": {
+      "statut": "traduit",
+      "hash_source": "b9441aed48a01d3f",
+      "source_fr": {
+        "question": "Combien de marches comptent les Escaliers du Roi d'Aragon, taillés dans la falaise de Bonifacio ?",
+        "reponses": [
+          "87",
+          "187",
+          "287",
+          "387"
+        ],
+        "explication": "Selon la légende, creusés en une seule nuit en 1420."
+      },
+      "traduction": {
+        "question": "Quanti gradini contano le Scale del Re d'Aragona, scavate nella falesia di Bonifacio ?",
+        "reponses": [
+          "87",
+          "187",
+          "287",
+          "387"
+        ],
+        "explication": "Secondo la leggenda, scavati in una sola notte nel 1420."
+      }
+    },
+    "geo_017": {
+      "statut": "traduit",
+      "hash_source": "82e3c841ce210fb3",
+      "source_fr": {
+        "question": "Quel site corse a la particularité d'avoir une plage de galets sombres, conséquence des rejets industriels d'une ancienne usine d'amiante ?",
+        "reponses": [
+          "Saint-Florent",
+          "Centuri",
+          "Nonza",
+          "Erbalunga"
+        ],
+        "explication": "Plage noircie par les rejets de l'usine d'amiante de Canari (1948-1965)."
+      },
+      "traduction": {
+        "question": "Quale sito corso ha la particolarità di avere una spiaggia di ciottoli scuri, conseguenza degli scarichi industriali di un'antica fabbrica di amianto ?",
+        "reponses": [
+          "Saint-Florent",
+          "Centuri",
+          "Nonza",
+          "Erbalunga"
+        ],
+        "explication": "Spiaggia annerita dagli scarichi della fabbrica d'amianto di Canari (1948-1965)."
+      }
+    },
+    "geo_018": {
+      "statut": "traduit",
+      "hash_source": "0ea6159333a55dbe",
+      "source_fr": {
+        "question": "Quel rocher anthropomorphe, surnommé « l'Homme de Cagna », culmine dans l'Alta Rocca ?",
+        "reponses": [
+          "L'Incudine",
+          "L'Omu di Cagna",
+          "Bavella",
+          "U Cintu"
+        ],
+        "explication": "Culmine à 1 217 m dans l'Alta Rocca."
+      },
+      "traduction": {
+        "question": "Quale roccia antropomorfa, soprannominata « l'Uomo di Cagna », domina l'Alta Rocca ?",
+        "reponses": [
+          "L'Incudine",
+          "L'Omu di Cagna",
+          "Bavella",
+          "U Cintu"
+        ],
+        "explication": "Culmina a 1 217 m nell'Alta Rocca."
+      }
+    },
+    "geo_019": {
+      "statut": "traduit",
+      "hash_source": "7f1fdac0ed2511c7",
+      "source_fr": {
+        "question": "Quel rocher emblématique, près de Sartène, surplombe la mer et évoque un fauve couché ?",
+        "reponses": [
+          "Le Lion de Roccapina",
+          "Le Sanglier de Bonifacio",
+          "L'Aigle de Porto",
+          "Le Cheval de Calvi"
+        ],
+        "explication": "Sculpté par l'érosion, au sud-ouest de Sartène."
+      },
+      "traduction": {
+        "question": "Quale roccia emblematica, vicino a Sartène, sovrasta il mare e ricorda una fiera sdraiata?",
+        "reponses": [
+          "Il Leone di Roccapina",
+          "Il Cinghiale di Bonifacio",
+          "L'Aquila di Porto",
+          "Il Cavallo di Calvi"
+        ],
+        "explication": "Scolpito dall'erosione, a sud-ovest di Sartène."
+      }
+    },
+    "geo_020": {
+      "statut": "traduit",
+      "hash_source": "bbb2358d7b40da34",
+      "source_fr": {
+        "question": "Quel site corse de roches de porphyre rouge est classé au Patrimoine mondial de l'UNESCO depuis 1983 ?",
+        "reponses": [
+          "Les aiguilles de Bavella",
+          "Les Calanches de Piana",
+          "Les falaises de Bonifacio",
+          "Le Cirque de la Solitude"
+        ],
+        "explication": "Roches rouges sculptées par l'érosion."
+      },
+      "traduction": {
+        "question": "Quale sito corso di rocce di porfido rosso è iscritto al Patrimonio mondiale dell'UNESCO dal 1983 ?",
+        "reponses": [
+          "Gli aghi di Bavella",
+          "Le Calanche di Piana",
+          "Le falesie di Bonifacio",
+          "Il Circo della Solitudine"
+        ],
+        "explication": "Rocce rosse scolpite dall'erosione."
+      }
+    },
+    "geo_021": {
+      "statut": "traduit",
+      "hash_source": "05d858c0715c4100",
+      "source_fr": {
+        "question": "Quelle est la plus grande réserve naturelle de France métropolitaine, située à l'extrême sud de la Corse entre l'île et la Sardaigne ?",
+        "reponses": [
+          "La réserve de Scandola",
+          "La réserve des Bouches de Bonifacio",
+          "La réserve de l'étang de Biguglia",
+          "La réserve des Tre Padule"
+        ],
+        "explication": "Près de 80 000 hectares."
+      },
+      "traduction": {
+        "question": "Qual è la più grande riserva naturale della Francia metropolitana, situata all'estremo sud della Corsica tra l'isola e la Sardegna ?",
+        "reponses": [
+          "La riserva di Scandola",
+          "La riserva delle Bocche di Bonifacio",
+          "La riserva dello stagno di Biguglia",
+          "La riserva delle Tre Padule"
+        ],
+        "explication": "Quasi 80 000 ettari."
+      }
+    },
+    "geo_022": {
+      "statut": "traduit",
+      "hash_source": "9c94de481de3fac0",
+      "source_fr": {
+        "question": "Dans quelle ville se trouve le Musée de la Corse, principale institution muséale dédiée au patrimoine insulaire ?",
+        "reponses": [
+          "Bastia",
+          "Ajaccio",
+          "Corte",
+          "Calvi"
+        ],
+        "explication": "Installé dans la citadelle, inauguré en 1997."
+      },
+      "traduction": {
+        "question": "In quale città si trova il Museo della Corsica, principale istituzione museale dedicata al patrimonio insulare ?",
+        "reponses": [
+          "Bastia",
+          "Aiaccio",
+          "Corte",
+          "Calvi"
+        ],
+        "explication": "Allestito nella cittadella, inaugurato nel 1997."
+      }
+    },
+    "cult_001": {
+      "statut": "traduit",
+      "hash_source": "ad42b60f5da23b85",
+      "source_fr": {
+        "question": "Comment s'appelle le fromage corse le plus célèbre, au lait de brebis ?",
+        "reponses": [
+          "Le brocciu",
+          "Le casgiu vechju",
+          "Le fiadone",
+          "Le canistrellu"
+        ],
+        "explication": "AOC depuis 1983."
+      },
+      "traduction": {
+        "question": "Come si chiama il formaggio corso più celebre, a latte di pecora ?",
+        "reponses": [
+          "Il brocciu",
+          "Il casgiu vechju",
+          "Il fiadone",
+          "Il canistrellu"
+        ],
+        "explication": "AOC dal 1983."
+      }
+    },
+    "cult_002": {
+      "statut": "traduit",
+      "hash_source": "ce513dca6288324b",
+      "source_fr": {
+        "question": "Quel groupe corse a contribué à faire connaître la musique corse dans le monde entier ?",
+        "reponses": [
+          "I Muvrini",
+          "I Pidochji Rifatti",
+          "Grossu Minutu",
+          "E Cardelline"
+        ],
+        "explication": "Fondés en 1980, ils mêlent polyphonie et musiques du monde."
+      },
+      "traduction": {
+        "question": "Quale gruppo corso ha contribuito a far conoscere la musica corsa nel mondo intero ?",
+        "reponses": [
+          "I Muvrini",
+          "I Pidochji Rifatti",
+          "Grossu Minutu",
+          "E Cardelline"
+        ],
+        "explication": "Fondati nel 1980, mescolano polifonia e musiche del mondo."
+      }
+    },
+    "cult_003": {
+      "statut": "traduit",
+      "hash_source": "f85542c19ef39140",
+      "source_fr": {
+        "question": "Qu'est-ce que la vendetta dans la tradition corse ?",
+        "reponses": [
+          "Un plat traditionnel",
+          "Une danse folklorique",
+          "Un code d'honneur lié à la vengeance familiale",
+          "Un instrument de musique"
+        ],
+        "explication": "Tradition pratiquement disparue au XXe siècle."
+      },
+      "traduction": {
+        "question": "Cos'è la vendetta nella tradizione corsa ?",
+        "reponses": [
+          "Un piatto tradizionale",
+          "Una danza folkloristica",
+          "Un codice d'onore legato alla vendetta familiare",
+          "Uno strumento musicale"
+        ],
+        "explication": "Tradizione quasi scomparsa nel XX secolo."
+      }
+    },
+    "cult_005": {
+      "statut": "traduit",
+      "hash_source": "7cbff30ae1988c0c",
+      "source_fr": {
+        "question": "Qu'est-ce que la charcuterie corse a de particulier ?",
+        "reponses": [
+          "Elle est à base de bœuf",
+          "Les porcs sont élevés en semi-liberté dans le maquis (porc nustrale)",
+          "Elle est produite uniquement en hiver",
+          "C'est une appellation générique"
+        ],
+        "explication": "Le porc nustrale se nourrit de châtaignes et de glands."
+      },
+      "traduction": {
+        "question": "Cosa ha di particolare la salumeria corsa ?",
+        "reponses": [
+          "È a base di manzo",
+          "I maiali sono allevati in semilibertà nella macchia (porc nustrale)",
+          "È prodotta unicamente d'inverno",
+          "È una denominazione generica"
+        ],
+        "explication": "Il porco nustrale si nutre di castagne e ghiande."
+      }
+    },
+    "cult_006": {
+      "statut": "traduit",
+      "hash_source": "0c3621892b308c63",
+      "source_fr": {
+        "question": "Quel instrument de musique traditionnel corse est l'ancêtre de la cornemuse ?",
+        "reponses": [
+          "La cetera",
+          "La pirula",
+          "La surdulina",
+          "La zampugna"
+        ],
+        "explication": "Famille des cornemuses, jouée traditionnellement à la veillée."
+      },
+      "traduction": {
+        "question": "Quale strumento musicale tradizionale corso è l’antenato della cornamusa?",
+        "reponses": [
+          "La cetera",
+          "La pirula",
+          "La surdulina",
+          "La zampugna"
+        ],
+        "explication": "Della famiglia delle cornamuse, suonata tradizionalmente nelle veglie."
+      }
+    },
+    "cult_007": {
+      "statut": "traduit",
+      "hash_source": "212390f3b65b0099",
+      "source_fr": {
+        "question": "Qu’est-ce que la « paghjella » ?",
+        "reponses": [
+          "Une danse traditionnelle corse",
+          "Un chant polyphonique à trois voix",
+          "Un poème épique corse",
+          "Un instrument de musique"
+        ],
+        "explication": "Classé à l'UNESCO depuis 2009."
+      },
+      "traduction": {
+        "question": "Che cos’è la « paghjella »?",
+        "reponses": [
+          "Una danza tradizionale corsa",
+          "Un canto polifonico a tre voci",
+          "Un poema epico corso",
+          "Uno strumento musicale"
+        ],
+        "explication": "Iscritto all'UNESCO dal 2009."
+      }
+    },
+    "cult_008": {
+      "statut": "traduit",
+      "hash_source": "b94da439a67e4420",
+      "source_fr": {
+        "question": "Quel groupe de polyphonie corse porte le nom d'une plante du maquis ?",
+        "reponses": [
+          "I Muvrini",
+          "A Filetta",
+          "Canta u Populu Corsu",
+          "Voce di Corsica"
+        ],
+        "explication": "« Filetta » signifie « fougère » en corse."
+      },
+      "traduction": {
+        "question": "Quale gruppo di polifonia corsa porta il nome di una pianta della macchia ?",
+        "reponses": [
+          "I Muvrini",
+          "A Filetta",
+          "Canta u Populu Corsu",
+          "Voce di Corsica"
+        ],
+        "explication": "« Filetta » significa « felce » in corso."
+      }
+    },
+    "cult_009": {
+      "statut": "traduit",
+      "hash_source": "ef13612872b82b4f",
+      "source_fr": {
+        "question": "À quoi le brocciu est-il traditionnellement utilisé ?",
+        "reponses": [
+          "Des pâtes",
+          "Des fiadone et des fritelle",
+          "Du pain",
+          "Des boissons"
+        ],
+        "explication": "Aussi en omelette, en cannelloni et autres douceurs..."
+      },
+      "traduction": {
+        "question": "Per cosa viene tradizionalmente usato il brocciu ?",
+        "reponses": [
+          "Pasta",
+          "Fiadone e fritelle",
+          "Pane",
+          "Bevande"
+        ],
+        "explication": "Anche in frittata, nei cannelloni e in altri dolci..."
+      }
+    },
+    "cult_010": {
+      "statut": "traduit",
+      "hash_source": "150451b43648dc6b",
+      "source_fr": {
+        "question": "Quel est le nom de la grande foire religieuse et populaire du Niolu en septembre ?",
+        "reponses": [
+          "A Santa di u Niolu",
+          "A Fiera di u Casgiu",
+          "A Festa di a Vergine",
+          "A Festa di San Roccu"
+        ],
+        "explication": "Célébrée le 8 septembre à Casamaccioli pour la Nativité de la Vierge."
+      },
+      "traduction": {
+        "question": "Qual è il nome della grande fiera religiosa e popolare del Niolu a settembre ?",
+        "reponses": [
+          "A Santa di u Niolu",
+          "A Fiera di u Casgiu",
+          "A Festa di a Vergine",
+          "A Festa di San Roccu"
+        ],
+        "explication": "Celebrata l'8 settembre a Casamaccioli per la Natività della Vergine."
+      }
+    },
+    "cult_011": {
+      "statut": "traduit",
+      "hash_source": "039fa89b4ea5b57c",
+      "source_fr": {
+        "question": "Quelle liqueur violette est produite à partir des fruits d'un arbuste du maquis ?",
+        "reponses": [
+          "La Pietra",
+          "La myrte",
+          "L'eau de vie",
+          "Le Rappu"
+        ],
+        "explication": "Élaborée à partir des baies de myrte du maquis."
+      },
+      "traduction": {
+        "question": "Quale liquore violetto è prodotto a partire dai frutti di un arbusto della macchia ?",
+        "reponses": [
+          "La Pietra",
+          "Il mirto",
+          "L'acquavite",
+          "Il Rappu"
+        ],
+        "explication": "Elaborata a partire dalle bacche di mirto della macchia."
+      }
+    },
+    "cult_012": {
+      "statut": "traduit",
+      "hash_source": "79afc9e8658f48c4",
+      "source_fr": {
+        "question": "Quel est le nom de la bière corse la plus connue, brassée avec de la châtaigne ?",
+        "reponses": [
+          "Gloria",
+          "Pietra",
+          "Colomba",
+          "Ribella"
+        ],
+        "explication": "Brassée à Furiani depuis 1996."
+      },
+      "traduction": {
+        "question": "Qual è il nome della birra corsa più conosciuta, prodotta con la castagna ?",
+        "reponses": [
+          "Gloria",
+          "Pietra",
+          "Colomba",
+          "Ribella"
+        ],
+        "explication": "Prodotta a Furiani dal 1996."
+      }
+    },
+    "cult_013": {
+      "statut": "traduit",
+      "hash_source": "04dc1afce69a66e9",
+      "source_fr": {
+        "question": "Qu'est-ce que le « Chjam'è rispondi » dans la tradition corse ?",
+        "reponses": [
+          "Un jeu de cartes traditionnel",
+          "Une joute poétique chantée entre deux improvisateurs",
+          "Un type de polyphonie sacrée",
+          "Une danse de mariage"
+        ],
+        "explication": "Les improvisateurs se répondent en vers sur un thème imposé."
+      },
+      "traduction": {
+        "question": "Cos'è il « Chjam'è rispondi » nella tradizione corsa ?",
+        "reponses": [
+          "Un gioco di carte tradizionale",
+          "Una tenzone poetica cantata tra due improvvisatori",
+          "Un tipo di polifonia sacra",
+          "Una danza di matrimonio"
+        ],
+        "explication": "Gli improvvisatori si rispondono in versi su un tema imposto."
+      }
+    },
+    "cult_014": {
+      "statut": "traduit",
+      "hash_source": "e797d1d7cd2bb0df",
+      "source_fr": {
+        "question": "Quelle célèbre source d'eau gazeuse de Corse est réputée pour ses vertus médicinales ?",
+        "reponses": [
+          "Saint-Georges",
+          "Orezza",
+          "Perrier corse",
+          "Zilia"
+        ],
+        "explication": "Source naturellement gazeuse, connue dès le XVIe siècle."
+      },
+      "traduction": {
+        "question": "Quale celebre sorgente d'acqua gassata della Corsica è rinomata per le sue virtù medicinali ?",
+        "reponses": [
+          "Saint-Georges",
+          "Orezza",
+          "Perrier corso",
+          "Zilia"
+        ],
+        "explication": "Sorgente naturalmente gassata, nota fin dal XVI secolo."
+      }
+    },
+    "cult_015": {
+      "statut": "traduit",
+      "hash_source": "5a37a4179e33d2bf",
+      "source_fr": {
+        "question": "Quel vin corse bénéficie de l'une des plus anciennes AOC de France ?",
+        "reponses": [
+          "Sartène",
+          "Ajaccio",
+          "Patrimonio",
+          "Porto-Vecchio"
+        ],
+        "explication": "AOC depuis 1968, la plus ancienne de Corse."
+      },
+      "traduction": {
+        "question": "Quale vino corso beneficia di una delle più antiche AOC di Francia ?",
+        "reponses": [
+          "Sartène",
+          "Aiaccio",
+          "Patrimonio",
+          "Porto-Vecchio"
+        ],
+        "explication": "AOC dal 1968, la più antica della Corsica."
+      }
+    },
+    "cult_016": {
+      "statut": "traduit",
+      "hash_source": "474b255028762506",
+      "source_fr": {
+        "question": "Quel chant religieux, devenu hymne national corse, fut adopté en 1735 à la consulte de Sant'Antone della Casabianca ?",
+        "reponses": [
+          "Sub tuum praesidium",
+          "Dio vi salvi Regina",
+          "Salve Regina",
+          "Ave Maria stella"
+        ],
+        "explication": "Cantique marial italien du XVIIe siècle, devenu hymne corse."
+      },
+      "traduction": {
+        "question": "Quale canto religioso, divenuto inno nazionale corso, fu adottato nel 1735 alla consulta di Sant'Antone della Casabianca ?",
+        "reponses": [
+          "Sub tuum praesidium",
+          "Dio vi salvi Regina",
+          "Salve Regina",
+          "Ave Maria stella"
+        ],
+        "explication": "Cantico mariano italiano del XVII secolo, divenuto inno corso."
+      }
+    },
+    "cult_017": {
+      "statut": "traduit",
+      "hash_source": "7dba6ac0120ffdfc",
+      "source_fr": {
+        "question": "Sous quelle figure religieuse la nation corse s'est-elle placée lors de la consulte de Casabianca en 1735 ?",
+        "reponses": [
+          "Saint Joseph",
+          "Saint Roch",
+          "La Vierge Marie",
+          "Saint Antoine"
+        ],
+        "explication": "Le 30 janvier 1735, à la consulte de Sant'Antone della Casabianca."
+      },
+      "traduction": {
+        "question": "Sotto quale figura religiosa si pose la nazione corsa durante la consulta di Casabianca nel 1735 ?",
+        "reponses": [
+          "San Giuseppe",
+          "San Rocco",
+          "La Vergine Maria",
+          "Sant'Antonio"
+        ],
+        "explication": "Il 30 gennaio 1735, alla consulta di Sant'Antone della Casabianca."
+      }
+    },
+    "cult_018": {
+      "statut": "traduit",
+      "hash_source": "0b09c85bcbe5c30c",
+      "source_fr": {
+        "question": "Quel ténor corse, né à Bastia en 1888, fut surnommé « le Merle blanc » par les critiques de son temps ?",
+        "reponses": [
+          "José Luccioni",
+          "César Vezzani",
+          "Henri Tomasi",
+          "Georges Liccioni"
+        ],
+        "explication": "Triompha à l'Opéra-Comique dès 1912."
+      },
+      "traduction": {
+        "question": "Quale tenore corso, nato a Bastia nel 1888, fu soprannominato « il Merlo bianco » dai critici del suo tempo ?",
+        "reponses": [
+          "José Luccioni",
+          "César Vezzani",
+          "Henri Tomasi",
+          "Georges Liccioni"
+        ],
+        "explication": "Trionfò all'Opéra-Comique dal 1912."
+      }
+    },
+    "cult_019": {
+      "statut": "traduit",
+      "hash_source": "e5e75ac6bf1be81d",
+      "source_fr": {
+        "question": "Quel célèbre chanteur corse, né à Ajaccio en 1907, popularisa des centaines de chansons dont « Marinella » ?",
+        "reponses": [
+          "Antoine Ciosi",
+          "Tino Rossi",
+          "Charles Trenet",
+          "Pierre Bachelet"
+        ],
+        "explication": "Aussi connu pour « Petit Papa Noël » (1946)."
+      },
+      "traduction": {
+        "question": "Quale celebre cantante corso, nato a Aiaccio nel 1907, rese popolari centinaia di canzoni tra cui « Marinella » ?",
+        "reponses": [
+          "Antoine Ciosi",
+          "Tino Rossi",
+          "Charles Trenet",
+          "Pierre Bachelet"
+        ],
+        "explication": "Conosciuto anche per « Petit Papa Noël » (1946)."
+      }
+    },
+    "cult_020": {
+      "statut": "traduit",
+      "hash_source": "df03bf19fd9ff4bf",
+      "source_fr": {
+        "question": "Quel chanteur corse, membre de Canta u Populu Corsu, est notamment connu pour sa chanson « Corsica » ?",
+        "reponses": [
+          "Jean-Paul Poletti",
+          "Antoine Ciosi",
+          "Petru Guelfucci",
+          "Jean-François Bernardini"
+        ],
+        "explication": "Originaire de Sermano, voix majeure du Riacquistu."
+      },
+      "traduction": {
+        "question": "Quale cantante corso, membro di Canta u Populu Corsu, è noto in particolare per la sua canzone « Corsica » ?",
+        "reponses": [
+          "Jean-Paul Poletti",
+          "Antoine Ciosi",
+          "Petru Guelfucci",
+          "Jean-François Bernardini"
+        ],
+        "explication": "Originario di Sermano, voce maggiore del Riacquistu."
+      }
+    },
+    "cult_021": {
+      "statut": "traduit",
+      "hash_source": "ee795af6721f5380",
+      "source_fr": {
+        "question": "Quel humoriste corse, originaire de Ville-di-Pietrabugno, est célèbre pour ses sketchs et blagues racontées en langue corse ?",
+        "reponses": [
+          "Tintin Pasqualini",
+          "Pierre Tomasi",
+          "Marc'Antone",
+          "Ange Suzzoni"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "Quale comico corso, originario di Ville-di-Pietrabugno, è celebre per le sue gag e barzellette raccontate in lingua corsa ?",
+        "reponses": [
+          "Tintin Pasqualini",
+          "Pierre Tomasi",
+          "Marc'Antone",
+          "Ange Suzzoni"
+        ],
+        "explication": ""
+      }
+    },
+    "cult_022": {
+      "statut": "traduit",
+      "hash_source": "64b109886a9d78f4",
+      "source_fr": {
+        "question": "Quel duo d'humoristes corses (formé par Éric Fraticelli et Jacques Leporati) doit son nom à deux petits insectes piquants ?",
+        "reponses": [
+          "Pulgu è Mosca",
+          "Tzek et Pido",
+          "Zinzala è Tafano",
+          "Vespa è Rondula"
+        ],
+        "explication": "« A zecca » (la tique) et « pidochju » (le pou): deux insectes qui piquent."
+      },
+      "traduction": {
+        "question": "Quale duo di comici corsi (formato da Éric Fraticelli e Jacques Leporati) deve il suo nome a due piccoli insetti pungenti ?",
+        "reponses": [
+          "Pulgu è Mosca",
+          "Tzek et Pido",
+          "Zinzala è Tafano",
+          "Vespa è Rondula"
+        ],
+        "explication": "« A zecca » (la zecca) e « pidochju » (il pidocchio): due insetti che pungono."
+      }
+    },
+    "cult_023": {
+      "statut": "traduit",
+      "hash_source": "ace8008cc99775fe",
+      "source_fr": {
+        "question": "Quel humoriste corse, originaire de Calenzana en Balagne, a fondé en 1981 la troupe qui porte son nom de scène ?",
+        "reponses": [
+          "Teatru Mascone",
+          "Tintin Pasqualini",
+          "Tzek",
+          "Antoine Bonelli"
+        ],
+        "explication": "Nicou Maraninchi, fondateur de la troupe en 1981."
+      },
+      "traduction": {
+        "question": "Quale comico corso, originario di Calenzana in Balagna, fondò nel 1981 la compagnia che porta il suo nome d'arte ?",
+        "reponses": [
+          "Teatru Mascone",
+          "Tintin Pasqualini",
+          "Tzek",
+          "Antoine Bonelli"
+        ],
+        "explication": "Nicou Maraninchi, fondatore della compagnia nel 1981."
+      }
+    },
+    "cult_024": {
+      "statut": "traduit",
+      "hash_source": "85fd174ded1ee3f3",
+      "source_fr": {
+        "question": "Contre quelle équipe le Sporting Club de Bastia a-t-il perdu la finale de la Coupe UEFA en 1978, seule finale européenne d'un club corse ?",
+        "reponses": [
+          "Juventus Turin",
+          "PSV Eindhoven",
+          "Liverpool FC",
+          "FC Barcelone"
+        ],
+        "explication": "0-0 à Furiani, 0-3 à Eindhoven."
+      },
+      "traduction": {
+        "question": "Contro quale squadra lo Sporting Club di Bastia perse la finale di Coppa UEFA nel 1978, unica finale europea di un club corso ?",
+        "reponses": [
+          "Juventus Torino",
+          "PSV Eindhoven",
+          "Liverpool FC",
+          "FC Barcellona"
+        ],
+        "explication": "0-0 a Furiani, 0-3 a Eindhoven."
+      }
+    },
+    "cult_025": {
+      "statut": "traduit",
+      "hash_source": "910f3c698ba190aa",
+      "source_fr": {
+        "question": "Quel est le plus ancien squelette humain découvert en Corse, datant d'environ 6500 av. J.-C. ?",
+        "reponses": [
+          "L'Homme de Cucuruzzu",
+          "La Dame de Bonifacio",
+          "L'Enfant d'Aleria",
+          "Le Berger de Filitosa"
+        ],
+        "explication": "Découverte en 1972 à Araguina-Sennola ; exposée au musée de Levie."
+      },
+      "traduction": {
+        "question": "Qual è il più antico scheletro umano scoperto in Corsica, risalente a circa il 6500 a.C. ?",
+        "reponses": [
+          "L'Uomo di Cucuruzzu",
+          "La Dama di Bonifacio",
+          "Il Bambino di Aleria",
+          "Il Pastore di Filitosa"
+        ],
+        "explication": "Scoperta nel 1972 ad Araguina-Sennola; esposta al museo di Levie."
+      }
+    },
+    "cult_026": {
+      "statut": "traduit",
+      "hash_source": "4aeb8b90d23068e3",
+      "source_fr": {
+        "question": "Quelle citadelle génoise corse revendique être le lieu de naissance de Christophe Colomb ?",
+        "reponses": [
+          "Bastia",
+          "Calvi",
+          "Bonifacio",
+          "Saint-Florent"
+        ],
+        "explication": "Tradition locale ; les historiens reconnaissent unanimement Gênes."
+      },
+      "traduction": {
+        "question": "Quale cittadella genovese corsa rivendica di essere il luogo di nascita di Cristoforo Colombo ?",
+        "reponses": [
+          "Bastia",
+          "Calvi",
+          "Bonifacio",
+          "Saint-Florent"
+        ],
+        "explication": "Tradizione locale; gli storici riconoscono unanimemente Genova."
+      }
+    },
+    "cult_027": {
+      "statut": "traduit",
+      "hash_source": "af56f7d700f416cf",
+      "source_fr": {
+        "question": "Trouve dans cette liste un représentant de la culture « Pop’Art » insulaire (les trois autres ne le sont pas) :",
+        "reponses": [
+          "Dumè",
+          "Antò",
+          "O Pè",
+          "Fratè"
+        ],
+        "explication": "Représentant de la nouvelle scène pop insulaire comme Marcè Lepidi, Dumè Reginensi, Piompu, Pierre Farel, Hugo W2CJ, Candice, Géraldine Rimbaud, Isabelle Carbuccia, Rinata Shaka et tant d'autres…"
+      },
+      "traduction": {
+        "question": "Trova in questo elenco un rappresentante della cultura « Pop’Art » isolana (gli altri tre non lo sono) :",
+        "reponses": [
+          "Dumè",
+          "Antò",
+          "O Pè",
+          "Fratè"
+        ],
+        "explication": "Rappresentante della nuova scena pop isolana come Marcè Lepidi, Dumè Reginensi, Piompu, Pierre Farel, Hugo W2CJ, Candice, Géraldine Rimbaud, Isabelle Carbuccia, Rinata Shaka e tanti altri…"
+      }
+    },
+    "cult_028": {
+      "statut": "traduit",
+      "hash_source": "b0d17cc1b40ca190",
+      "source_fr": {
+        "question": "Dans la tradition corse, comment appelle-t-on une femme dotée de pouvoirs surnaturels capable de jeter des sorts ?",
+        "reponses": [
+          "A signadora",
+          "A strega",
+          "A mazzera",
+          "A cumara"
+        ],
+        "explication": "Distincte du mazzeru, qui subit ses pouvoirs sans les choisir."
+      },
+      "traduction": {
+        "question": "Nella tradizione corsa, come si chiama una donna dotata di poteri soprannaturali capace di lanciare malefici ?",
+        "reponses": [
+          "A signadora",
+          "A strega",
+          "A mazzera",
+          "A cumara"
+        ],
+        "explication": "Distinta dal mazzeru, che subisce i suoi poteri senza sceglierli."
+      }
+    },
+    "cult_029": {
+      "statut": "traduit",
+      "hash_source": "b3a2524a7afe94d3",
+      "source_fr": {
+        "question": "À l'occasion de quelle célébration religieuse cuisine-t-on le caccaveddu ou le campanile ?",
+        "reponses": [
+          "Pâques",
+          "Noël",
+          "La Toussaint",
+          "La Saint-Roch"
+        ],
+        "explication": "Pain en forme de couronne dans laquelle un œuf dur est incrusté."
+      },
+      "traduction": {
+        "question": "In occasione di quale celebrazione religiosa si cucina il caccaveddu o il campanile ?",
+        "reponses": [
+          "Pasqua",
+          "Natale",
+          "Ognissanti",
+          "San Rocco"
+        ],
+        "explication": "Pane a forma di corona con un uovo sodo incastonato."
+      }
+    },
+    "cult_030": {
+      "statut": "traduit",
+      "hash_source": "b05a96826ca552d0",
+      "source_fr": {
+        "question": "Quelle spécialité corse, surnommée « le caviar de Corse », est produite à partir d'œufs de mulet séchés ?",
+        "reponses": [
+          "Le brocciu",
+          "La boutargue",
+          "Le lonzu",
+          "La coppa"
+        ],
+        "explication": "Œufs de mulet salés et séchés pendant plusieurs semaines."
+      },
+      "traduction": {
+        "question": "Quale specialità corsa, soprannominata « il caviale di Corsica », è prodotta a partire da uova di muggine essiccate ?",
+        "reponses": [
+          "Il brocciu",
+          "La bottarga",
+          "Il lonzu",
+          "La coppa"
+        ],
+        "explication": "Uova di muggine salate ed essiccate per diverse settimane."
+      }
+    },
+    "cult_031": {
+      "statut": "traduit",
+      "hash_source": "2ca733e978feb37e",
+      "source_fr": {
+        "question": "Quelle est la procession en spirale, traditionnelle de plusieurs fêtes religieuses corses, qui se déroule notamment à Casamaccioli pour la Santa di u Niolu ?",
+        "reponses": [
+          "A Cumbita",
+          "A Granitula",
+          "A Caracolata",
+          "A Spirulata"
+        ],
+        "explication": "Tourne « comme la coquille d'un bigorneau », d'où son nom."
+      },
+      "traduction": {
+        "question": "Qual è la processione a spirale, tradizionale di varie feste religiose corse, che si svolge in particolare a Casamaccioli per la Santa di u Niolu ?",
+        "reponses": [
+          "A Cumbita",
+          "A Granitula",
+          "A Caracolata",
+          "A Spirulata"
+        ],
+        "explication": "Gira « come la conchiglia di una littorina », da qui il nome."
+      }
+    },
+    "cult_032": {
+      "statut": "traduit",
+      "hash_source": "02e09d33e1b5e5bd",
+      "source_fr": {
+        "question": "Comment appelle-t-on, dans la tradition corse, le chant funèbre improvisé par les femmes lors d'une veillée mortuaire ?",
+        "reponses": [
+          "U voceru",
+          "A paghjella",
+          "U lamentu",
+          "A barcarola"
+        ],
+        "explication": "Dénonçait parfois le meurtrier, entretenant la vendetta."
+      },
+      "traduction": {
+        "question": "Come si chiama, nella tradizione corsa, il canto funebre improvvisato dalle donne durante una veglia funebre ?",
+        "reponses": [
+          "U voceru",
+          "A paghjella",
+          "U lamentu",
+          "A barcarola"
+        ],
+        "explication": "Talvolta denunciava l'assassino, alimentando la vendetta."
+      }
+    },
+    "cult_033": {
+      "statut": "traduit",
+      "hash_source": "83f6d1da1f7f82be",
+      "source_fr": {
+        "question": "Quel fromage corse frais, fait à partir du petit-lait de brebis ou de chèvre, bénéficie d'une AOP depuis 1998 ?",
+        "reponses": [
+          "U casgiu merzu",
+          "U brocciu",
+          "U pecurinu",
+          "U venachese"
+        ],
+        "explication": "Première AOP corse, en 1998."
+      },
+      "traduction": {
+        "question": "Quale formaggio corso fresco, fatto a partire dal siero di pecora o di capra, beneficia di una DOP dal 1998 ?",
+        "reponses": [
+          "U casgiu merzu",
+          "U brocciu",
+          "U pecurinu",
+          "U venachese"
+        ],
+        "explication": "Prima DOP corsa, nel 1998."
+      }
+    },
+    "cult_034": {
+      "statut": "traduit",
+      "hash_source": "f295c26c678fbf98",
+      "source_fr": {
+        "question": "Quelle veillée traditionnelle corse réunissait les habitants d'un village autour du feu pour conter, chanter et transmettre les traditions orales ?",
+        "reponses": [
+          "A Festa",
+          "A Veghja",
+          "A Cumbita",
+          "A Ghjurnata"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "Quale veglia tradizionale corsa riuniva gli abitanti di un villaggio attorno al fuoco per raccontare, cantare e trasmettere le tradizioni orali ?",
+        "reponses": [
+          "A Festa",
+          "A Veghja",
+          "A Cumbita",
+          "A Ghjurnata"
+        ],
+        "explication": ""
+      }
+    },
+    "cult_035": {
+      "statut": "traduit",
+      "hash_source": "dbb51b44c469a512",
+      "source_fr": {
+        "question": "Quel groupe polyphonique corse, né à Bastia en 1977 autour des frères Pesce, mêle chant traditionnel et engagement ?",
+        "reponses": [
+          "I Muvrini",
+          "A Filetta",
+          "Chjami Aghjalesi",
+          "Tavagna"
+        ],
+        "explication": "Pilier du chant polyphonique corse moderne."
+      },
+      "traduction": {
+        "question": "Quale gruppo polifonico corso, nato a Bastia nel 1977 attorno ai fratelli Pesce, unisce canto tradizionale e impegno ?",
+        "reponses": [
+          "I Muvrini",
+          "A Filetta",
+          "Chjami Aghjalesi",
+          "Tavagna"
+        ],
+        "explication": "Pilastro del canto polifonico corso moderno."
+      }
+    },
+    "cult_036": {
+      "statut": "traduit",
+      "hash_source": "6e1de5b9c103379e",
+      "source_fr": {
+        "question": "Quelle fête traditionnelle corse, célébrée le 17 janvier, honore le saint patron des animaux et donne lieu à des feux et bénédictions de troupeaux ?",
+        "reponses": [
+          "A Sant'Antone di Petra",
+          "A Sant'Antone Abbate",
+          "A Madonna di e Bestie",
+          "A Festa di a Muntagnera"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "Quale festa tradizionale corsa, celebrata il 17 gennaio, onora il santo patrono degli animali e dà luogo a falò e benedizioni di greggi ?",
+        "reponses": [
+          "A Sant'Antone di Petra",
+          "A Sant'Antone Abbate",
+          "A Madonna di e Bestie",
+          "A Festa di a Muntagnera"
+        ],
+        "explication": ""
+      }
+    },
+    "hist_032": {
+      "statut": "traduit",
+      "hash_source": "5758e55de38afec5",
+      "source_fr": {
+        "question": "Quel mouvement clandestin corse a été créé en 1976, un an après les événements d'Aleria ?",
+        "reponses": [
+          "L'ARC",
+          "Le FLNC",
+          "Le SCB",
+          "I Veri Corsi"
+        ],
+        "explication": "Fondé en mai 1976, dans le sillage des événements d'Aleria."
+      },
+      "traduction": {
+        "question": "Quale movimento clandestino corso fu creato nel 1976, un anno dopo gli eventi di Aleria ?",
+        "reponses": [
+          "L'ARC",
+          "Il FLNC",
+          "Lo SCB",
+          "I Veri Corsi"
+        ],
+        "explication": "Fondato nel maggio 1976, nella scia degli eventi di Aleria."
+      }
+    },
+    "hist_033": {
+      "statut": "traduit",
+      "hash_source": "f1c5531928e3bb4a",
+      "source_fr": {
+        "question": "Quel département français a été le premier libéré de l'occupation pendant la Seconde Guerre mondiale ?",
+        "reponses": [
+          "Les Alpes-Maritimes",
+          "La Corse",
+          "Le Var",
+          "La Haute-Savoie"
+        ],
+        "explication": "Le 4 octobre 1943, grâce à la Résistance corse et au débarquement français libre."
+      },
+      "traduction": {
+        "question": "Quale dipartimento francese fu il primo liberato dall'occupazione durante la Seconda guerra mondiale ?",
+        "reponses": [
+          "Le Alpi Marittime",
+          "La Corsica",
+          "Il Varo",
+          "L'Alta Savoia"
+        ],
+        "explication": "Il 4 ottobre 1943, grazie alla Resistenza corsa e allo sbarco francese libero."
+      }
+    },
+    "hist_034": {
+      "statut": "traduit",
+      "hash_source": "c98b5901ffae6b66",
+      "source_fr": {
+        "question": "À quelle bataille navale, en 1284, Gênes a-t-elle écrasé la flotte pisane et pris le contrôle définitif de la Corse ?",
+        "reponses": [
+          "Bataille de Lépante",
+          "Bataille de la Meloria",
+          "Bataille de Préveza",
+          "Bataille de Trafalgar"
+        ],
+        "explication": "6 août 1284 : fin de la puissance maritime pisane."
+      },
+      "traduction": {
+        "question": "In quale battaglia navale, nel 1284, Genova schiacciò la flotta pisana e prese il controllo definitivo della Corsica ?",
+        "reponses": [
+          "Battaglia di Lepanto",
+          "Battaglia della Meloria",
+          "Battaglia di Prevesa",
+          "Battaglia di Trafalgar"
+        ],
+        "explication": "6 agosto 1284: fine della potenza marittima pisana."
+      }
+    },
+    "hist_035": {
+      "statut": "traduit",
+      "hash_source": "270c34953d98a975",
+      "source_fr": {
+        "question": "Quel aventurier allemand fut couronné roi de Corse en 1736, dans le couvent d'Alesani ?",
+        "reponses": [
+          "Théodore de Neuhoff",
+          "Frédéric de Saxe",
+          "Charles d'Orléans",
+          "Maximilien de Habsbourg"
+        ],
+        "explication": "Son règne ne durera que quelques mois."
+      },
+      "traduction": {
+        "question": "Quale avventuriero tedesco fu incoronato re di Corsica nel 1736, nel convento di Alesani ?",
+        "reponses": [
+          "Theodore di Neuhoff",
+          "Federico di Sassonia",
+          "Carlo d'Orléans",
+          "Massimiliano d'Asburgo"
+        ],
+        "explication": "Il suo regno durerà solo alcuni mesi."
+      }
+    },
+    "hist_036": {
+      "statut": "traduit",
+      "hash_source": "f7bbacb97fd0226b",
+      "source_fr": {
+        "question": "Qui était le capitaine du SC Bastia lors de la finale de la Coupe de France remportée en 1981 ?",
+        "reponses": [
+          "Roger Milla",
+          "Paul Marchioni",
+          "Claude Papi",
+          "Charles Orlanducci"
+        ],
+        "explication": "Particularité : Claude Papi, le maître à jouer corse, était blessé et regardait le match depuis les tribunes."
+      },
+      "traduction": {
+        "question": "Chi era il capitano dello SC Bastia nella finale di Coppa di Francia vinta nel 1981 ?",
+        "reponses": [
+          "Roger Milla",
+          "Paul Marchioni",
+          "Claude Papi",
+          "Charles Orlanducci"
+        ],
+        "explication": "Particolarità : Claude Papi, il regista corso, era infortunato e guardava la partita dalle tribune."
+      }
+    },
+    "geo_023": {
+      "statut": "traduit",
+      "hash_source": "29a7ebf977fd654c",
+      "source_fr": {
+        "question": "Quel golfe corse, célèbre pour ses falaises rouges et ses calanche, est inscrit au Patrimoine mondial de l'UNESCO depuis 1983 ?",
+        "reponses": [
+          "Golfe d'Ajaccio",
+          "Golfe de Porto",
+          "Golfe de Saint-Florent",
+          "Golfe de Sagone"
+        ],
+        "explication": "Inclut aussi les calanche de Piana et la réserve de Scandola."
+      },
+      "traduction": {
+        "question": "Quale golfo corso, celebre per le sue falesie rosse e le sue calanche, è iscritto al Patrimonio mondiale dell'UNESCO dal 1983 ?",
+        "reponses": [
+          "Golfo di Aiaccio",
+          "Golfo di Porto",
+          "Golfo di Saint-Florent",
+          "Golfo di Sagone"
+        ],
+        "explication": "Include anche le calanche di Piana e la riserva di Scandola."
+      }
+    },
+    "geo_024": {
+      "statut": "traduit",
+      "hash_source": "12f81ecde1744b80",
+      "source_fr": {
+        "question": "Quel massif corse aux cimes pointues de granite, dans le sud-est de l'île, est traversé par le GR20 ?",
+        "reponses": [
+          "Le Monte Cintu",
+          "Les Aiguilles de Bavella",
+          "Le Renosu",
+          "Le Monte d'Oru"
+        ],
+        "explication": "Culminent à 1 855 m, célèbres pour leurs voies d'escalade."
+      },
+      "traduction": {
+        "question": "Quale massiccio corso dalle cime aguzze di granito, nel sud-est dell'isola, è attraversato dal GR20 ?",
+        "reponses": [
+          "Il Monte Cintu",
+          "Gli Aghi di Bavella",
+          "Il Renosu",
+          "Il Monte d'Oru"
+        ],
+        "explication": "Culminano a 1 855 m, famose per le loro vie di arrampicata."
+      }
+    },
+    "geo_025": {
+      "statut": "traduit",
+      "hash_source": "d08c47ddbb34d271",
+      "source_fr": {
+        "question": "Comment appelle-t-on la vaste zone semi-désertique aux paysages lunaires entre Saint-Florent et Casta, dans le nord de la Corse ?",
+        "reponses": [
+          "Le désert des Agriates",
+          "La plaine d'Aleria",
+          "Le maquis du Niolu",
+          "La forêt de Vizzavona"
+        ],
+        "explication": "15 000 hectares ; abrite les plages de Saleccia et du Lotu."
+      },
+      "traduction": {
+        "question": "Come si chiama la vasta zona semidesertica dai paesaggi lunari tra Saint-Florent e Casta, nel nord della Corsica ?",
+        "reponses": [
+          "Il deserto degli Agriates",
+          "La piana di Aleria",
+          "La macchia del Niolu",
+          "La foresta di Vizzavona"
+        ],
+        "explication": "15 000 ettari; ospita le spiagge di Saleccia e del Lotu."
+      }
+    },
+    "geo_026": {
+      "statut": "traduit",
+      "hash_source": "90c21480f6539d78",
+      "source_fr": {
+        "question": "Quelle réserve naturelle marine et terrestre corse, péninsule rougeâtre du golfe de Porto, est inscrite à l'UNESCO depuis 1983 ?",
+        "reponses": [
+          "La réserve de Scandola",
+          "La réserve des Bouches de Bonifacio",
+          "La réserve de Biguglia",
+          "La réserve du Fango"
+        ],
+        "explication": "Première réserve marine de France (1975), inaccessible par la route."
+      },
+      "traduction": {
+        "question": "Quale riserva naturale marina e terrestre corsa, penisola rossastra del golfo di Porto, è iscritta all'UNESCO dal 1983 ?",
+        "reponses": [
+          "La riserva di Scandola",
+          "La riserva delle Bocche di Bonifacio",
+          "La riserva di Biguglia",
+          "La riserva del Fango"
+        ],
+        "explication": "Prima riserva marina di Francia (1975), inaccessibile via terra."
+      }
+    },
+    "geo_027": {
+      "statut": "traduit",
+      "hash_source": "ec88fde79792dec1",
+      "source_fr": {
+        "question": "Quel étang corse, le plus grand de l'île, est une réserve naturelle protégée pour ses oiseaux migrateurs ?",
+        "reponses": [
+          "L'étang de Diana",
+          "L'étang de Biguglia",
+          "L'étang d'Urbino",
+          "L'étang de Palu"
+        ],
+        "explication": "1 450 hectares ; plus de 10 000 oiseaux migrateurs y hivernent."
+      },
+      "traduction": {
+        "question": "Quale stagno corso, il più grande dell'isola, è una riserva naturale protetta per i suoi uccelli migratori ?",
+        "reponses": [
+          "Lo stagno di Diana",
+          "Lo stagno di Biguglia",
+          "Lo stagno di Urbino",
+          "Lo stagno di Palu"
+        ],
+        "explication": "1 450 ettari; oltre 10 000 uccelli migratori vi svernano."
+      }
+    },
+    "geo_028": {
+      "statut": "traduit",
+      "hash_source": "eab152d6bbd2c93d",
+      "source_fr": {
+        "question": "Quel archipel granitique à l'extrême sud de la Corse, classé réserve naturelle, fut le théâtre du naufrage de la frégate La Sémillante en 1855 ?",
+        "reponses": [
+          "L'archipel des Sanguinaires",
+          "L'archipel des Lavezzi",
+          "Les îles Cerbicale",
+          "L'île de la Giraglia"
+        ],
+        "explication": "Théâtre du naufrage de La Sémillante en 1855 (plus de 700 morts)."
+      },
+      "traduction": {
+        "question": "Quale arcipelago granitico all'estremo sud della Corsica, classificato riserva naturale, fu teatro del naufragio della fregata La Sémillante nel 1855 ?",
+        "reponses": [
+          "L'arcipelago delle Sanguinarie",
+          "L'arcipelago dei Lavezzi",
+          "Le isole Cerbicale",
+          "L'isola della Giraglia"
+        ],
+        "explication": "Teatro del naufragio della Sémillante nel 1855 (oltre 700 morti)."
+      }
+    },
+    "calc_001": {
+      "statut": "traduit",
+      "hash_source": "ba170a645a97794b",
+      "source_fr": {
+        "question": "Une tour génoise mesure 12 mètres de haut. Si on construit 5 tours identiques et qu'on les empile, quelle est la hauteur totale ?",
+        "reponses": [
+          "50 m",
+          "60 m",
+          "72 m",
+          "55 m"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "Una torre genovese misura 12 metri di altezza. Se si costruiscono 5 torri identiche e le si impila, qual è l'altezza totale ?",
+        "reponses": [
+          "50 m",
+          "60 m",
+          "72 m",
+          "55 m"
+        ],
+        "explication": ""
+      }
+    },
+    "calc_002": {
+      "statut": "traduit",
+      "hash_source": "cf953b326a7e71bd",
+      "source_fr": {
+        "question": "Pascal Paoli est né en 1725 et est mort en 1807. Quel âge avait-il à sa mort ?",
+        "reponses": [
+          "78 ans",
+          "82 ans",
+          "75 ans",
+          "88 ans"
+        ],
+        "explication": "Paoli vécut une longue vie, dont une grande partie en exil à Londres."
+      },
+      "traduction": {
+        "question": "Pasquale Paoli nacque nel 1725 e morì nel 1807. Quanti anni aveva alla sua morte ?",
+        "reponses": [
+          "78 anni",
+          "82 anni",
+          "75 anni",
+          "88 anni"
+        ],
+        "explication": "Paoli visse a lungo, gran parte in esilio a Londra."
+      }
+    },
+    "calc_003": {
+      "statut": "traduit",
+      "hash_source": "cc5f2c1ca1be54b1",
+      "source_fr": {
+        "question": "La Corse a environ 340 000 habitants et une superficie de 8 680 km². Quel est approximativement le nombre d'habitants par km² ?",
+        "reponses": [
+          "20 hab/km²",
+          "39 hab/km²",
+          "55 hab/km²",
+          "10 hab/km²"
+        ],
+        "explication": "L'une des régions les moins densément peuplées de France."
+      },
+      "traduction": {
+        "question": "La Corsica ha circa 340 000 abitanti e una superficie di 8 680 km². Qual è approssimativamente il numero di abitanti per km² ?",
+        "reponses": [
+          "20 ab/km²",
+          "39 ab/km²",
+          "55 ab/km²",
+          "10 ab/km²"
+        ],
+        "explication": "Una delle regioni meno densamente popolate di Francia."
+      }
+    },
+    "calc_004": {
+      "statut": "traduit",
+      "hash_source": "0bc67ef1563a13f9",
+      "source_fr": {
+        "question": "La Constitution corse de Paoli date de 1755. La Révolution française a eu lieu en 1789. Combien d'années séparent ces deux événements ?",
+        "reponses": [
+          "24 ans",
+          "34 ans",
+          "44 ans",
+          "54 ans"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "La Costituzione corsa di Paoli risale al 1755. La Rivoluzione francese ebbe luogo nel 1789. Quanti anni separano questi due eventi ?",
+        "reponses": [
+          "24 anni",
+          "34 anni",
+          "44 anni",
+          "54 anni"
+        ],
+        "explication": ""
+      }
+    },
+    "calc_005": {
+      "statut": "traduit",
+      "hash_source": "b8084ad08e3ed01a",
+      "source_fr": {
+        "question": "Le GR20 mesure 180 km. Un randonneur marche en moyenne 15 km par jour. En combien de jours termine-t-il le parcours ?",
+        "reponses": [
+          "10 jours",
+          "12 jours",
+          "15 jours",
+          "20 jours"
+        ],
+        "explication": "Selon le rythme, le GR20 se fait généralement en 12 à 15 jours."
+      },
+      "traduction": {
+        "question": "Il GR20 misura 180 km. Un escursionista cammina in media 15 km al giorno. In quanti giorni termina il percorso ?",
+        "reponses": [
+          "10 giorni",
+          "12 giorni",
+          "15 giorni",
+          "20 giorni"
+        ],
+        "explication": "A seconda del ritmo, il GR20 si percorre in 12-15 giorni."
+      }
+    },
+    "calc_006": {
+      "statut": "traduit",
+      "hash_source": "b75b5e1d9555622f",
+      "source_fr": {
+        "question": "Napoléon est né en 1769 et devint Empereur en 1804. Quel âge avait-il lors de son couronnement ?",
+        "reponses": [
+          "30 ans",
+          "35 ans",
+          "40 ans",
+          "45 ans"
+        ],
+        "explication": "Sacré à Notre-Dame de Paris le 2 décembre 1804."
+      },
+      "traduction": {
+        "question": "Napoleone nacque nel 1769 e divenne Imperatore nel 1804. Quanti anni aveva alla sua incoronazione ?",
+        "reponses": [
+          "30 anni",
+          "35 anni",
+          "40 anni",
+          "45 anni"
+        ],
+        "explication": "Incoronato a Notre-Dame de Paris il 2 dicembre 1804."
+      }
+    },
+    "calc_007": {
+      "statut": "traduit",
+      "hash_source": "9bdc82e14347b94c",
+      "source_fr": {
+        "question": "Si un berger corse possède 120 brebis et que chaque brebis produit 150 litres de lait par an, combien de litres produit-il au total ?",
+        "reponses": [
+          "12 000 L",
+          "15 000 L",
+          "18 000 L",
+          "20 000 L"
+        ],
+        "explication": "Ce lait servirait notamment à fabriquer du brocciu."
+      },
+      "traduction": {
+        "question": "Se un pastore corso possiede 120 pecore e ogni pecora produce 150 litri di latte all'anno, quanti litri produce in totale ?",
+        "reponses": [
+          "12 000 L",
+          "15 000 L",
+          "18 000 L",
+          "20 000 L"
+        ],
+        "explication": "Questo latte servirebbe soprattutto a fare il brocciu."
+      }
+    },
+    "calc_008": {
+      "statut": "traduit",
+      "hash_source": "926d6f770d7a273b",
+      "source_fr": {
+        "question": "Le détroit de Bonifacio mesure environ 12 km. Si un voilier avance à 6 km/h, combien de temps met-il à traverser ?",
+        "reponses": [
+          "30 minutes",
+          "1 heure",
+          "2 heures",
+          "3 heures"
+        ],
+        "explication": "Le détroit est réputé pour ses courants puissants."
+      },
+      "traduction": {
+        "question": "Lo stretto di Bonifacio misura circa 12 km. Se una barca a vela avanza a 6 km/h, quanto tempo impiega ad attraversarlo ?",
+        "reponses": [
+          "30 minuti",
+          "1 ora",
+          "2 ore",
+          "3 ore"
+        ],
+        "explication": "Lo stretto è famoso per le sue correnti possenti."
+      }
+    },
+    "calc_009": {
+      "statut": "traduit",
+      "hash_source": "53b50a28667a4566",
+      "source_fr": {
+        "question": "Un châtaignier corse peut vivre jusqu'à 1 000 ans. Si un arbre a 650 ans aujourd'hui, en quelle année a-t-il été planté ?",
+        "reponses": [
+          "En 1275",
+          "En 1375",
+          "En 1475",
+          "En 1575"
+        ],
+        "explication": "L'arbre était déjà centenaire à la naissance de Sampiero Corso (1498)."
+      },
+      "traduction": {
+        "question": "Un castagno corso può vivere fino a 1 000 anni. Se un albero ha 650 anni oggi, in quale anno è stato piantato ?",
+        "reponses": [
+          "Nel 1275",
+          "Nel 1375",
+          "Nel 1475",
+          "Nel 1575"
+        ],
+        "explication": "L'albero era già centenario alla nascita di Sampiero Corso (1498)."
+      }
+    },
+    "calc_010": {
+      "statut": "traduit",
+      "hash_source": "0c4baaa78270a884",
+      "source_fr": {
+        "question": "La Corse compte environ 1 000 km de côtes. Si un marin en parcourt 1/4 en une journée, quelle distance a-t-il faite ?",
+        "reponses": [
+          "150 km",
+          "200 km",
+          "250 km",
+          "300 km"
+        ],
+        "explication": ""
+      },
+      "traduction": {
+        "question": "La Corsica conta circa 1 000 km di coste. Se un marinaio ne percorre 1/4 in una giornata, quale distanza ha fatto ?",
+        "reponses": [
+          "150 km",
+          "200 km",
+          "250 km",
+          "300 km"
+        ],
+        "explication": ""
+      }
+    }
+  }
+}

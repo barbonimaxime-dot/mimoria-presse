@@ -1,0 +1,2380 @@
+[
+  {
+    "id": "prehistoire_intro",
+    "epoque": "prehistoire",
+    "titre_fr": "La Corse préhistorique",
+    "titre_co": "A Corsica preistorica",
+    "contenu_fr": "Les premiers habitants de la Corse sont arrivés il y a environ 9000 ans, à la fin de la dernière période glaciaire. Ces hommes et femmes venaient probablement d'Italie en traversant la mer sur des radeaux. Ils s'installèrent dans les grottes et les abris naturels de l'île.",
+    "contenu_co": "<f>I primi abitanti</f> <f>di a Corsica</f> sò <v>ghjunti</v> circa 9000 <v>anni fà</v>, à a fine di l'ultimu periodu glaciale. St'<v>omi</v> è <v>donne</v> <v>venianu</v> prubabilmente d'Italia, <v>traversendu</v> u mare nantu à <v>zattere</v>. <v>Si stallonu</v> in e grotte è i <v>rifugi naturali</v> di l'<v>isula</v>.",
+    "age_minimum": 8,
+    "mot_corse": "isula",
+    "traduction_mot": "île",
+    "bonus_fps": 2.0,
+    "quiz": {
+      "question_fr": "Il y a combien d'années environ les premiers hommes sont-ils arrivés en Corse ?",
+      "question_co": "Quand'hè ch'elli sò ghjunti i primi omi in Corsica à pocu pressu ?",
+      "reponses": [
+        "Il y a 2000 ans",
+        "Il y a 5000 ans",
+        "Il y a 9000 ans",
+        "Il y a 50000 ans"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "Les fouilles archéologiques montrent une présence humaine en Corse depuis environ 9000 ans avant J.-C.",
+      "explication_co": "E scuperte archeologiche dimostranu una prisenza umana in Corsica dapoi circa 9000 anni nanzu à Cristu.",
+      "reponses_co": [
+        "2000 anni fà",
+        "5000 anni fà",
+        "9000 anni fà",
+        "50000 anni fà"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "isula",
+        "trad_fr": "île"
+      },
+      {
+        "co": "ghjunti",
+        "trad_fr": "arrivés (de ghjunghje, arriver)"
+      },
+      {
+        "co": "anni fà",
+        "trad_fr": "il y a des années"
+      },
+      {
+        "co": "omi",
+        "trad_fr": "hommes"
+      },
+      {
+        "co": "donne",
+        "trad_fr": "femmes"
+      },
+      {
+        "co": "venianu",
+        "trad_fr": "ils venaient (de vene, venir)"
+      },
+      {
+        "co": "traversendu",
+        "trad_fr": "en traversant (gérondif en -endu)"
+      },
+      {
+        "co": "zattere",
+        "trad_fr": "radeaux"
+      },
+      {
+        "co": "Si stallonu",
+        "trad_fr": "ils s'installèrent (de stallà si)"
+      },
+      {
+        "co": "rifugi naturali",
+        "trad_fr": "abris naturels"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les articles définis",
+      "explication_fr": "L'article défini (Articulu definitu) précède un nom pour désigner un être ou une chose identifié précisément (le, la, les en français). Il varie en genre et en nombre :\n• u : masculin singulier (u mare = la mer)\n• a : féminin singulier (a Corsica = la Corse)\n• l' : devant une voyelle (l'isula = l'île)\n• i : masculin pluriel (i rifugi = les refuges)\n• e : féminin pluriel (e grotte = les grottes)"
+    }
+  },
+  {
+    "id": "filitosa",
+    "epoque": "prehistoire",
+    "titre_fr": "Filitosa, les statues-menhirs",
+    "titre_co": "Filitosa, e statule stantare",
+    "contenu_fr": "Il y a environ 6 000 ans, les habitants de Corse dressèrent de grandes pierres appelées menhirs. À Filitosa, dans le sud de l'île, on trouve l'un des plus beaux ensembles d'Europe. Beaucoup plus tard, vers 1500 av. J.-C., certains de ces menhirs furent retaillés pour y graver des visages, des épées et des poignards : ils devinrent alors des « statues-menhirs », uniques au monde.",
+    "contenu_co": "Circa 6 000 anni fà, <f>l'abitanti di Corsica</f> <v>drizzonu</v> grande <v>petre</v> <v>chjamate</v> <v>stantare</v>. In Filitosa, in u <v>sudu</v> di l'isula, si trova unu di i più belli inseme d'Auropa. Assai più tardi, versu u 1500 <v>nanzu à Cristu</v>, certe di ste stantare funu <v>ritagliate</v> per <v>sculpì</v> ci <v>visi</v>, <v>spade</v> è <v>pugnali</v> : diventonu tandu e « statule stantare », uniche in u mondu.",
+    "age_minimum": 8,
+    "mot_corse": "stantara",
+    "traduction_mot": "statue-menhir",
+    "bonus_fps": 5.0,
+    "quiz": {
+      "question_fr": "À Filitosa, comment certains menhirs ont-ils été transformés au fil du temps ?",
+      "question_co": "À Filitosa, cumu sò state trasfurmate certe stantare cù u tempu ?",
+      "reponses": [
+        "Ils ont été cassés en pièces",
+        "Ils ont été retaillés pour y graver visages et armes",
+        "Ils ont été repeints en plusieurs couleurs",
+        "Ils ont été déplacés vers la côte"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "Plusieurs millénaires après leur érection, certains menhirs de Filitosa ont été retaillés pour y graver des visages, des épées et des poignards : ce sont les statues-menhirs anthropomorphes (vers 1500 av. J.-C.).",
+      "explication_co": "Parechji millenni dopu à a so erezzione, certe stantare di Filitosa sò state ritagliate per sculpì ci visi, spade è pugnali. Sò e statule stantare antropomorfe (versu 1500 nanzu à Cristu).",
+      "reponses_co": [
+        "Sò state rotte in pezzi",
+        "Sò state ritagliate per sculpì ci visi è arme",
+        "Sò state ripinte di parechji culori",
+        "Sò state spiazzate versu a costa"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "drizzonu",
+        "trad_fr": "ils dressèrent (de drizzà)"
+      },
+      {
+        "co": "petre",
+        "trad_fr": "pierres"
+      },
+      {
+        "co": "chjamate",
+        "trad_fr": "appelées, nommées"
+      },
+      {
+        "co": "stantare",
+        "trad_fr": "menhirs (pierres dressées)"
+      },
+      {
+        "co": "sudu",
+        "trad_fr": "sud"
+      },
+      {
+        "co": "nanzu à Cristu",
+        "trad_fr": "avant J.-C."
+      },
+      {
+        "co": "ritagliate",
+        "trad_fr": "retaillées"
+      },
+      {
+        "co": "sculpì",
+        "trad_fr": "sculpter, graver"
+      },
+      {
+        "co": "visi",
+        "trad_fr": "visages"
+      },
+      {
+        "co": "spade",
+        "trad_fr": "épées"
+      },
+      {
+        "co": "pugnali",
+        "trad_fr": "poignards"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Le pluriel des noms",
+      "explication_fr": "Le corse forme le pluriel des noms par modification de leur voyelle finale (et non par ajout d'un -s comme en français) :\n• Noms masculins : -u ou -e → -i (u muru → i muri, u ponte → i ponti)\n• Noms féminins : -a → -e (a donna → e donne)\n\nCas particuliers :\n• Noms terminés par voyelle accentuée (-à, -ò, -ù) : invariables (u pallò → i pallò, a calamità → e calamità)\n• Modifications orthographiques pour conserver la prononciation : insertion d'un h après c ou g (u locu → i lochi, u beccu → i becchi), ou suppression du i devenu inutile (u ricciu → i ricci, a caccia → e cacce)\n• Quelques pluriels irréguliers : u bracciu → e bracce, u ditu → e dite (passage du masculin singulier au féminin pluriel)"
+    }
+  },
+  {
+    "id": "araghju",
+    "epoque": "prehistoire",
+    "titre_fr": "Les Torréens et le Casteddu d'Araghju",
+    "titre_co": "I Torri è u Casteddu d'Araghju",
+    "contenu_fr": "Les Torréens construisirent de grandes tours en pierre sèche appelées Torri. Le Casteddu d'Araghju, près de Porto-Vecchio, est l'un des plus impressionnants. Ces fortifications servaient à protéger les villages et à surveiller le territoire. Leur construction témoigne d'une société organisée.",
+    "contenu_co": "I Turreani custruiscinu grande torre di <v>petra secca</v> <v>chjamate</v> <v>Torri</v>. U <v>Casteddu</v> d'Araghju, vicinu à Purtivechju, <f>hè unu di i</f> più impressiunanti. Ste furtificazione <v>servianu à</v> prutege i <v>paesi</v> è à <v>vighjà</v> u territoriu. A so custruzzione <v>testimunieghja</v> di una <v>sucetà urganizata</v>.",
+    "age_minimum": 8,
+    "mot_corse": "torri",
+    "traduction_mot": "tour (fortifiée)",
+    "bonus_fps": 8.0,
+    "quiz": {
+      "question_fr": "Comment appelle-t-on les grandes tours en pierre construites par les Torréens ?",
+      "question_co": "Cumu si chjamanu e grande torre di petra custruite da i Turreani ?",
+      "reponses": [
+        "Les Castelli",
+        "Les Torri",
+        "Les Nuraghi",
+        "Les Dolmens"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "Les Torri sont des tours de pierre sèche construites par le peuple des Torréens, caractéristiques de la préhistoire corse.",
+      "explication_co": "I Torri sò torre di petra secca custruite da u populu di i Turreani, caratteristiche di a preistoria corsa.",
+      "reponses_co": [
+        "I Castelli",
+        "I Torri",
+        "I Nuraghi",
+        "I Dolmen"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "Torri",
+        "trad_fr": "Torri (les tours torréennes)"
+      },
+      {
+        "co": "petra secca",
+        "trad_fr": "pierre sèche (sans mortier)"
+      },
+      {
+        "co": "chjamate",
+        "trad_fr": "appelées"
+      },
+      {
+        "co": "Casteddu",
+        "trad_fr": "château fort"
+      },
+      {
+        "co": "servianu à",
+        "trad_fr": "elles servaient à"
+      },
+      {
+        "co": "paesi",
+        "trad_fr": "villages"
+      },
+      {
+        "co": "vighjà",
+        "trad_fr": "surveiller, veiller sur"
+      },
+      {
+        "co": "testimunieghja",
+        "trad_fr": "elle témoigne (de testimunià)"
+      },
+      {
+        "co": "sucetà urganizata",
+        "trad_fr": "société organisée"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Le verbe « esse » (être) au présent",
+      "explication_fr": "Le verbe « esse » (être) est un verbe fondamental en corse. Il a deux emplois :\n• verbe principal, exprimant l'état ou l'identité (Sò Corsu = Je suis Corse) ;\n• auxiliaire pour former les temps composés (passé composé, voix passive).\n\nConjugaison au présent de l'indicatif :\n• eiu sò : je suis\n• tù sì : tu es\n• ellu / ella hè : il / elle est\n• noi simu : nous sommes\n• voi site : vous êtes\n• elli / elle sò : ils / elles sont\n\nParticularité : la forme « sò » correspond à la 1ʳᵉ personne du singulier ET à la 3ᵉ personne du pluriel.\nNote orthographique : « hè » s'écrit avec un h initial pour le distinguer de « è » (conjonction) et de « e » (article ou pronom)."
+    }
+  },
+  {
+    "id": "antiquite_grecs",
+    "epoque": "antiquite",
+    "titre_fr": "Les Grecs en Corse : Aléria",
+    "titre_co": "I Grechi in Corsica : Aleria",
+    "contenu_fr": "Vers 565 avant J.-C., des marins grecs venus de la cité de Phocée (en Grèce) fondèrent Aléria sur la côte orientale de la Corse. C'était l'une des premières villes de l'île ! Ils apportèrent avec eux leur culture, leurs amphores de vin et d'huile, et leurs techniques agricoles.",
+    "contenu_co": "Versu u 565 nanzu à Cristu, <v>marinari</v> grechi <v>venuti da</v> a <v>cità</v> di Fucea (in Grecia) <v>fundonu</v> Aleria <v>nantu à</v> a <v>costa orientale</v> di a Corsica. <f>Era una di e prime</f> cità di l'isula ! <v>Purtonu</v> <v>cun elli</v> a so cultura, e so <v>anfore</v> di vinu è d'<v>oliu</v>, è e so tecniche agricule.",
+    "age_minimum": 9,
+    "mot_corse": "vinu",
+    "traduction_mot": "vin",
+    "bonus_fps": 12.0,
+    "quiz": {
+      "question_fr": "De quelle cité grecque venaient les fondateurs d'Aléria ?",
+      "question_co": "Di chì cità greca vinianu i fundatori d'Aleria ?",
+      "reponses": [
+        "Athènes",
+        "Sparte",
+        "Phocée",
+        "Corinthe"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "Les Phocéens, originaires de la ville de Phocée en Asie Mineure, fondèrent Aléria vers 565 avant J.-C.",
+      "explication_co": "I Fucei, uriginari di a cità di Fucea in Asia Minore, fundonu Aleria versu u 565 nanzu à Cristu.",
+      "reponses_co": [
+        "Atene",
+        "Sparta",
+        "Fucea",
+        "Curintu"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "marinari",
+        "trad_fr": "marins"
+      },
+      {
+        "co": "venuti da",
+        "trad_fr": "venus de"
+      },
+      {
+        "co": "cità",
+        "trad_fr": "ville, cité"
+      },
+      {
+        "co": "fundonu",
+        "trad_fr": "ils fondèrent (de fundà)"
+      },
+      {
+        "co": "nantu à",
+        "trad_fr": "sur"
+      },
+      {
+        "co": "costa orientale",
+        "trad_fr": "côte orientale"
+      },
+      {
+        "co": "Purtonu",
+        "trad_fr": "ils apportèrent (de purtà, porter)"
+      },
+      {
+        "co": "cun elli",
+        "trad_fr": "avec eux"
+      },
+      {
+        "co": "anfore",
+        "trad_fr": "amphores"
+      },
+      {
+        "co": "oliu",
+        "trad_fr": "huile"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les articles indéfinis",
+      "explication_fr": "L'article indéfini (Articulu indefinitu) précède un nom pour désigner un être ou une chose sans préciser lequel (un, une en français). En corse, il a trois formes au singulier :\n• un : masculin (un omu = un homme, un castagnu = un châtaignier)\n• una : féminin devant consonne (una capra = une chèvre, una donna = une femme)\n• un' : féminin devant voyelle, par élision (un'isula = une île, un'amica = une amie)\n\nIllustration : « Era una di e prime cità di l'isula » = « C'était l'une des premières villes de l'île ».\n\nParticularité : il n'y a pas d'article indéfini au pluriel en corse. On dit simplement « marinari » (= des marins), « capre » (= des chèvres).\n\nNB : « unu » est l'adjectif numéral cardinal (s'oppose à dui, trè), à distinguer de l'article « un »."
+    }
+  },
+  {
+    "id": "romains_corse",
+    "epoque": "antiquite",
+    "titre_fr": "La Corse romaine",
+    "titre_co": "A Corsica rumana",
+    "contenu_fr": "En 259 avant J.-C., Rome conquit la Corse. L'île devint une province romaine pendant plus de 500 ans ! Les Romains construisirent des routes, des aqueducs et développèrent l'agriculture. Aléria devint une grande ville avec un théâtre et des thermes. On a retrouvé de nombreux objets romains dans toute l'île.",
+    "contenu_co": "In u 259 nanzu à Cristu, Roma <v>cunquistò</v> a Corsica. L'isula <v>diventò</v> una pruvincia rumana per più di 500 anni ! I Rumani <v>custruiscinu</v> <v>strade</v>, <v>acquidotti</v> è <v>svilupponu</v> l'agricultura. Aleria diventò una grande cità cù un teatru è termi. <f>Omu hà ritrovu</f> parechji ogetti rumani in tutta l'isula.",
+    "age_minimum": 9,
+    "mot_corse": "strada",
+    "traduction_mot": "route, chemin",
+    "bonus_fps": 15.0,
+    "quiz": {
+      "question_fr": "Combien d'années environ la Corse est-elle restée une province romaine ?",
+      "question_co": "Quant'anni hè firmata a Corsica una pruvincia rumana à pocu pressu ?",
+      "reponses": [
+        "50 ans",
+        "100 ans",
+        "300 ans",
+        "500 ans"
+      ],
+      "bonne_reponse": 3,
+      "explication_fr": "La Corse est restée sous domination romaine pendant plus de 500 ans, de 259 avant J.-C. jusqu'à la chute de l'Empire romain d'Occident.",
+      "explication_co": "A Corsica hè firmata sottu duminazione rumana più di 500 anni, da u 259 nanzu à Cristu sin'à a caduta di l'Imperu rumanu d'Uccidente.",
+      "reponses_co": [
+        "50 anni",
+        "100 anni",
+        "300 anni",
+        "500 anni"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "cunquistò",
+        "trad_fr": "elle conquit (de cunquistà)"
+      },
+      {
+        "co": "diventò",
+        "trad_fr": "il/elle devint (de duvintà)"
+      },
+      {
+        "co": "custruiscinu",
+        "trad_fr": "ils construisirent (de custruisce)"
+      },
+      {
+        "co": "strade",
+        "trad_fr": "routes"
+      },
+      {
+        "co": "acquidotti",
+        "trad_fr": "aqueducs"
+      },
+      {
+        "co": "svilupponu",
+        "trad_fr": "ils développèrent (de sviluppà)"
+      },
+      {
+        "co": "Omu hà ritrovu",
+        "trad_fr": "on a retrouvé"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Le verbe « avè » (avoir) au présent",
+      "explication_fr": "Le verbe « avè » (avoir) est l'autre verbe fondamental en corse. Il a deux emplois :\n• verbe principal, exprimant la possession (Aghju un libru = J'ai un livre) ;\n• auxiliaire pour former les temps composés des verbes actifs transitifs et de la plupart des intransitifs (Aghju manghjatu = J'ai mangé).\n\nConjugaison au présent de l'indicatif :\n• eiu aghju : j'ai\n• tù ai : tu as\n• ellu / ella hà : il / elle a\n• noi (av)emu : nous avons\n• voi (av)ete : vous avez\n• elli / elle anu : ils / elles ont\n\nNote orthographique : « hà » s'écrit avec un h initial pour le distinguer de « à » (préposition) et de « a » (article)."
+    }
+  },
+  {
+    "id": "moyen_age_pisans",
+    "epoque": "moyen_age",
+    "titre_fr": "Les Pisans bâtisseurs d'églises",
+    "titre_co": "I Pisani custruttori di chjese",
+    "contenu_fr": "Au Moyen Âge, la République de Pise (Italie) contrôla la Corse pendant plusieurs siècles. Les Pisans y construisirent de nombreuses et magnifiques églises romanes, reconnaissables à leurs bandes de marbre vert et blanc. La cathédrale de la Canonica, près de Bastia, est l'une des plus belles.",
+    "contenu_co": "À u <v>Medievu</v>, a Republica di Pisa (Italia) <v>cuntrullò</v> a Corsica durante parechji <v>seculi</v>. I Pisani ci custruiscinu numerose è magnifiche <v>chjese rumaniche</v>, <v>ricunniscibile</v> <f>da e so strisce</f> di <v>marmaru</v> <v>verde</v> è <v>biancu</v>. A catedrale <f>di a Canonica</f>, <v>vicinu à</v> Bastia, hè una di e più belle.",
+    "age_minimum": 10,
+    "mot_corse": "chiesa",
+    "traduction_mot": "église",
+    "bonus_fps": 25.0,
+    "quiz": {
+      "question_fr": "À quoi reconnaît-on les églises construites par les Pisans en Corse ?",
+      "question_co": "À chè si ricunnoscenu e chjese custruite da i Pisani in Corsica ?",
+      "reponses": [
+        "Leurs clochers dorés",
+        "Leurs bandes de marbre vert et blanc",
+        "Leurs vitraux colorés",
+        "Leurs toits plats"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "Les églises romanes pisanes sont caractérisées par leurs bandes alternées de marbre vert et blanc, style typique de l'architecture romane toscane.",
+      "explication_co": "E chjese rumaniche pisane sò caratterizate da e so strisce alternate di marmaru verde è biancu, stile tipicu di l'architettura rumanica tuscana.",
+      "reponses_co": [
+        "I so campanili d'oru",
+        "E so strisce di marmaru verde è biancu",
+        "I so vitrali culuriti",
+        "I so tetti piatti"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "Medievu",
+        "trad_fr": "Moyen Âge"
+      },
+      {
+        "co": "cuntrullò",
+        "trad_fr": "elle contrôla"
+      },
+      {
+        "co": "seculi",
+        "trad_fr": "siècles"
+      },
+      {
+        "co": "chjese rumaniche",
+        "trad_fr": "églises romanes"
+      },
+      {
+        "co": "ricunniscibile",
+        "trad_fr": "reconnaissables"
+      },
+      {
+        "co": "strisce",
+        "trad_fr": "bandes, rayures"
+      },
+      {
+        "co": "marmaru",
+        "trad_fr": "marbre"
+      },
+      {
+        "co": "verde",
+        "trad_fr": "vert"
+      },
+      {
+        "co": "biancu",
+        "trad_fr": "blanc"
+      },
+      {
+        "co": "vicinu à",
+        "trad_fr": "près de, auprès de"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Prépositions courantes + article défini",
+      "explication_fr": "Les prépositions (Prepusizioni) sont des mots invariables qui forment, avec un nom ou un pronom, un complément du verbe, du nom ou de l'adjectif. En corse, contrairement à l'italien, elles ne se contractent pas avec l'article défini : elles s'écrivent séparément (italien « del, della » ; corse « di u, di a »).\n\nPrépositions courantes + article défini :\n• à u / à a / à i / à e : au / à la / aux\n• di u / di a / di i / di e : du / de la / des\n• in u / in a / in i / in e : dans le / dans la / dans les\n• da u / da a / da i / da e : depuis / de (origine)\n\nDi est atone et s'élide devant voyelle (u casgiu d'Ascu). Da est atone mais ne s'élide pas (da Ascu à Corti). À, frà et trà sont toniques."
+    }
+  },
+  {
+    "id": "moyen_age_genois",
+    "epoque": "moyen_age",
+    "titre_fr": "Les Génois et leurs tours",
+    "titre_co": "I Genuvesi è e so torre",
+    "contenu_fr": "À partir du XIIIe siècle, la République de Gênes domina la Corse pendant plus de 500 ans. Pour protéger l'île des pirates barbaresques, les Génois construisirent un système impressionnant de tours de guet sur tout le littoral. On en compte encore aujourd'hui plus de 90 ! Ces tours côtières sont devenues le symbole de la Corse.",
+    "contenu_co": "<v>À parte si da</v> u XIIIu seculu, a Republica di Genuva <v>duminò</v> a Corsica per più di 500 anni. Per <v>prutege</v> l'isula da i <v>pirati barbareschi</v>, i Genuvesi custruiscinu <f>un sistema impressiunante</f> di <v>torre di guardia</v> nantu à tuttu u <v>liturale</v>. <v>Si ne contanu</v> torna <f>oghje</f> più di 90 ! Ste <v>torre custiere</v> <v>sò diventate</v> u simbulu di a Corsica.",
+    "age_minimum": 10,
+    "mot_corse": "turre",
+    "traduction_mot": "tour (de guet)",
+    "bonus_fps": 30.0,
+    "quiz": {
+      "question_fr": "Pourquoi les Génois ont-ils construit des tours sur le littoral corse ?",
+      "question_co": "Perchè chì i Genuvesi averanu custruitu torre nantu à u liturale corsu ?",
+      "reponses": [
+        "Pour stocker le blé",
+        "Pour surveiller les pêcheurs",
+        "Pour se protéger des pirates",
+        "Pour observer les étoiles"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "Les tours génoises servaient à protéger la population côtière des raids des pirates barbaresques venus d'Afrique du Nord.",
+      "explication_co": "E torre genuvese servianu à prutege a pupulazione di e coste da l'incursione di i pirati barbareschi venuti d'Africa di u Nordu.",
+      "reponses_co": [
+        "Per cunservà  u granu",
+        "Per vighjà i piscadori",
+        "Per prutege si da i pirati",
+        "Per usserve e stelle"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "À parte si da",
+        "trad_fr": "à partir de"
+      },
+      {
+        "co": "duminò",
+        "trad_fr": "elle domina (de duminà)"
+      },
+      {
+        "co": "prutege",
+        "trad_fr": "protéger"
+      },
+      {
+        "co": "pirati barbareschi",
+        "trad_fr": "pirates barbaresques"
+      },
+      {
+        "co": "torre di guardia",
+        "trad_fr": "tours de guet"
+      },
+      {
+        "co": "liturale",
+        "trad_fr": "littoral"
+      },
+      {
+        "co": "Si ne contanu",
+        "trad_fr": "on en compte"
+      },
+      {
+        "co": "torre custiere",
+        "trad_fr": "tours côtières"
+      },
+      {
+        "co": "sò diventate",
+        "trad_fr": "elles sont devenues"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les sons « chj » et « ghj »",
+      "explication_fr": "Le corse possède deux trigrammes (intricciate), groupes de trois lettres qui notent un son spécifique absent du français :\n• « chj » se prononce [tj], proche du « ti » dans « tiare ». Ex. : chjassu, chjese, chjucu.\n• « ghj » se prononce [dj], proche du « di » dans « diacre ». Ex. : ghjornu, ghjente.\n\nCes trigrammes sont la signature sonore du corse. À noter : la lettre « j » seule n'existe pas en corse, elle n'apparaît que dans ces deux trigrammes."
+    }
+  },
+  {
+    "id": "pascal_paoli_intro",
+    "epoque": "pascal_paoli",
+    "titre_fr": "Pascal Paoli, père de la patrie",
+    "titre_co": "Pasquale Paoli, babbu di a patria",
+    "contenu_fr": "Pascal Paoli (1725-1807) est le grand héros national corse. En 1755, à seulement 30 ans, il fut élu chef de la nation corse et proclama l'indépendance de l'île face à la domination génoise. Il est surnommé « U Babbu di a Patria », le Père de la Patrie.",
+    "contenu_co": "Pasquale Paoli (1725-1807) hè u grande <v>eroe naziunale</v> corsu. <f>In u 1755</f>, <f>à solu 30 anni</f>, <v>fù elettu</v> <v>capu</v> di a nazione corsa è <v>pruclamò</v> l'indipendenza di l'isula <v>di pettu à</v> a <v>duminazione genuvese</v>. Hè <v>cugnumatu</v> « <v>U Babbu di a Patria</v> ».",
+    "age_minimum": 10,
+    "mot_corse": "patria",
+    "traduction_mot": "patrie",
+    "bonus_fps": 60.0,
+    "quiz": {
+      "question_fr": "Quel surnom donne-t-on à Pascal Paoli en corse ?",
+      "question_co": "Chì cugnome si dà à Pasquale Paoli in corsu ?",
+      "reponses": [
+        "U Rè",
+        "U Babbu di a Patria",
+        "U Guerrieru",
+        "U Saviu"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "Pascal Paoli est surnommé 'U Babbu di a Patria', ce qui signifie 'Le Père de la Patrie' en corse.",
+      "explication_co": "Pasquale Paoli hè cugnumatu 'U Babbu di a Patria'.",
+      "reponses_co": [
+        "U Rè",
+        "U Babbu di a Patria",
+        "U Guerrieru",
+        "U Saviu"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "eroe naziunale",
+        "trad_fr": "héros national"
+      },
+      {
+        "co": "à solu 30 anni",
+        "trad_fr": "à seulement 30 ans"
+      },
+      {
+        "co": "fù elettu",
+        "trad_fr": "il fut élu"
+      },
+      {
+        "co": "capu",
+        "trad_fr": "chef, tête"
+      },
+      {
+        "co": "pruclamò",
+        "trad_fr": "il proclama (de pruclamà)"
+      },
+      {
+        "co": "di pettu à",
+        "trad_fr": "face à"
+      },
+      {
+        "co": "duminazione genuvese",
+        "trad_fr": "domination génoise"
+      },
+      {
+        "co": "cugnumatu",
+        "trad_fr": "surnommé"
+      },
+      {
+        "co": "U Babbu di a Patria",
+        "trad_fr": "le Père de la Patrie"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Expressions de l'âge et de la durée",
+      "explication_fr": "Pour exprimer l'âge, la date d'un événement ou une durée en corse, on emploie diverses prépositions et locutions :\n\nÂge :\n• Quant'anni ai ? : Quel âge as-tu ?\n• Aghju X anni : J'ai X ans\n• à X anni : à X ans (à 30 anni = à 30 ans)\n\nDate ponctuelle (la préposition « à » indique le moment précis) :\n• in u X : en X (in u 1755 = en 1755)\n• à sett'ore : à sept heures\n\nDurée (les prépositions in, durante, per indiquent la durée) :\n• durante X anni : pendant X années\n• per X anni : pendant X années (durée d'une action)\n• in trè ghjorni : en trois jours (durée nécessaire)"
+    }
+  },
+  {
+    "id": "constitution_1755",
+    "epoque": "pascal_paoli",
+    "titre_fr": "La Constitution de 1755",
+    "titre_co": "A Custituzione di u 1755",
+    "contenu_fr": "En 1755, Pascal Paoli fit rédiger pour la Corse l'une des premières constitutions démocratiques au monde ! Cette constitution accordait le droit de vote à tous les hommes adultes, créait un parlement élu et établissait la séparation des pouvoirs. Elle inspira plus tard les révolutionnaires américains et français.",
+    "contenu_co": "In u 1755, Pasquale Paoli <v>fece scrive</v> per a Corsica una di e prime custituzione demucratiche di u <v>mondu</v> ! Sta custituzione <f>cuncedia</f> u <v>dirittu di votu</v> à tutti l'omi adulti, <f>creava</f> un parlamentu elettu è <f>stabilia</f> a <v>separazione di i puteri</v>. <v>Ispirò</v> <v>più tardi</v> i rivuluziunari americani è francesi.",
+    "age_minimum": 11,
+    "mot_corse": "libertà",
+    "traduction_mot": "liberté",
+    "bonus_fps": 80.0,
+    "quiz": {
+      "question_fr": "En quelle année Pascal Paoli a-t-il fait rédiger la Constitution corse ?",
+      "question_co": "In chì annu Pasquale Paoli hà fattu scrive a Custituzione corsa ?",
+      "reponses": [
+        "1735",
+        "1755",
+        "1768",
+        "1789"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "La Constitution corse fut rédigée en 1755, soit 32 ans avant la Révolution française et bien avant la Constitution américaine de 1787.",
+      "explication_co": "A Custituzione corsa fù scritta in u 1755, vale à dì 32 anni nanzu à a Rivuluzione francese è assai nanzu à a Custituzione americana di u 1787.",
+      "reponses_co": [
+        "1735",
+        "1755",
+        "1768",
+        "1789"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "fece scrive",
+        "trad_fr": "fit rédiger (litt. « fit écrire »)"
+      },
+      {
+        "co": "mondu",
+        "trad_fr": "monde"
+      },
+      {
+        "co": "cuncedia",
+        "trad_fr": "elle accordait (de cuncede)"
+      },
+      {
+        "co": "dirittu di votu",
+        "trad_fr": "droit de vote"
+      },
+      {
+        "co": "creava",
+        "trad_fr": "elle créait"
+      },
+      {
+        "co": "stabilia",
+        "trad_fr": "elle établissait"
+      },
+      {
+        "co": "separazione di i puteri",
+        "trad_fr": "séparation des pouvoirs"
+      },
+      {
+        "co": "Ispirò",
+        "trad_fr": "elle inspira (de ispirà)"
+      },
+      {
+        "co": "più tardi",
+        "trad_fr": "plus tard"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "L'imparfait des verbes en -à et en -e",
+      "explication_fr": "L'imparfait de l'indicatif (Imperfettu) exprime, dans le passé, une action habituelle, une description ou une action en cours d'accomplissement. Formation par classe de verbe :\n• Verbes en -à → -ava / -avi / -ava / -avamu / -avate / -avanu\n  Ex. : cantà (chanter) → cantava (je chantais), cantavamu (nous chantions)\n• Verbes en -e et -ì → -ia / -ii / -ia / -iamu / -iate / -ianu\n  Ex. : parte (partir) → partia (je partais), partianu (ils partaient)\n\nDans le texte, « cuncedia », « creava », « stabilia » décrivent l'impact que la Constitution avait au quotidien : c'est pourquoi on emploie l'imparfait."
+    }
+  },
+  {
+    "id": "traite_versailles_1768",
+    "epoque": "rattachement",
+    "titre_fr": "Le traité de Versailles (1768)",
+    "titre_co": "U trattatu di Versailles",
+    "contenu_fr": "Le 15 mai 1768, à Versailles, la République de Gênes cède en gage à la France le royaume de Corse pour rembourser une dette. Officiellement, Gênes garde la souveraineté ; en réalité, la France prend possession de l'île. Les troupes royales débarquent à l'été. Après une année de résistance, la défaite corse à Ponte Novu, le 9 mai 1769, scelle le rattachement définitif. Quelques mois plus tard, le 15 août 1769, naîtra à Ajaccio Napoléon Bonaparte.",
+    "contenu_co": "<f>U 15 di maghju di u 1768</f>, in Versailles, a Republica di Genuva cede u <v>reame</v> di Corsica <v>in pegnu</v> à a Francia per <v>rimbursà</v> un <v>debitu</v>. Ufficialmente, Genuva <v>tene</v> a suvranità ; in realità, a Francia <v>piglia pussessione</v> di l'isula. E <v>truppe reale</v> <v>sbarcanu</v> d'estate. Dopu à un annu di resistenza, a <v>disfatta</v> corsa in Ponte Novu, <f>u 9 di maghju di u 1769</f>, <v>compie</v> l'annessione definitiva. <v>Qualchì mese</v> più tardi, u 15 d'aostu di u 1769, <v>hà da nasce</v> in Aiacciu Napuleone Bonaparte.",
+    "age_minimum": 11,
+    "mot_corse": "trattatu",
+    "traduction_mot": "traité",
+    "bonus_fps": 400.0,
+    "quiz": {
+      "question_fr": "Avec quel pays Gênes a-t-elle signé en 1768 le traité qui cède la Corse ?",
+      "question_co": "Cù chì paese hà firmatu Genuva in u 1768 u trattatu chì cede a Corsica ?",
+      "reponses": [
+        "L'Espagne",
+        "La France",
+        "L'Angleterre",
+        "L'Autriche"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "Par le traité de Versailles du 15 mai 1768, Gênes cède la Corse à la France. La défaite corse à Ponte Novu, un an plus tard, scelle le rattachement définitif.",
+      "explication_co": "Cù u trattatu di Versailles di u 15 di maghju 1768, Genuva cede a Corsica à a Francia. A disfatta corsa in Ponte Novu, un annu dopu, compie l'annessione definitiva.",
+      "reponses_co": [
+        "A Spagna",
+        "A Francia",
+        "L'Inghilterra",
+        "L'Austria"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "maghju",
+        "trad_fr": "mai"
+      },
+      {
+        "co": "reame",
+        "trad_fr": "royaume"
+      },
+      {
+        "co": "in pegnu",
+        "trad_fr": "en gage"
+      },
+      {
+        "co": "rimbursà",
+        "trad_fr": "rembourser"
+      },
+      {
+        "co": "debitu",
+        "trad_fr": "dette"
+      },
+      {
+        "co": "tene",
+        "trad_fr": "elle garde, elle tient (de tene)"
+      },
+      {
+        "co": "piglia pussessione",
+        "trad_fr": "elle prend possession"
+      },
+      {
+        "co": "truppe reale",
+        "trad_fr": "troupes royales"
+      },
+      {
+        "co": "sbarcanu",
+        "trad_fr": "elles débarquent (de sbarcà)"
+      },
+      {
+        "co": "disfatta",
+        "trad_fr": "défaite"
+      },
+      {
+        "co": "compie",
+        "trad_fr": "elle achève, elle scelle"
+      },
+      {
+        "co": "Qualchì mese",
+        "trad_fr": "quelques mois"
+      },
+      {
+        "co": "hà da nasce",
+        "trad_fr": "il va naître (litt. « il a à naître »)"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les dates et les mois",
+      "explication_fr": "Pour exprimer une date complète en corse, on construit :\nU [jour] di [mois] di u [année]\n\nLes mois (i mesi) :\nghjennaghju (janvier), ferraghju (février), marzu (mars), aprile (avril), maghju (mai), ghjugnu (juin), lugliu (juillet), aostu (août), sittembre (septembre), ottobre (octobre), nuvembre (novembre), dicembre (décembre).\n\nLes jours de la semaine (i ghjorni di a settimana) :\nluni, marti, mercuri, ghjovi, vennari, sabbatu, dumenica.\n\nPour une année seule : « in u 1768 » = en 1768."
+    }
+  },
+  {
+    "id": "napoleon",
+    "epoque": "rattachement",
+    "titre_fr": "Napoléon Bonaparte, enfant de la Corse",
+    "titre_co": "Napuleone Bonaparte, figliolu di Corsica",
+    "contenu_fr": "Napoléon Bonaparte est né à Ajaccio le 15 août 1769, soit un an seulement après le rattachement de la Corse à la France ! Il parlait le corse et l'italien avant le français. Fils d'un avocat corse, il devint le plus grand général puis l'Empereur des Français. Son île natale en est encore très fière !",
+    "contenu_co": "Napuleone Bonaparte hè <v>natu</v> in Aiacciu u 15 d'<v>aostu</v> di u 1769, <v>vale à dì</v> un annu appena dopu à l'annessione di a Corsica à a Francia ! <v>Parlava</v> u corsu è u talianu <v>nanzu à</v> u francese. <v>Figliolu</v> d'un avucatu corsu, diventò <f>u più grande generale</f> è po l'Imperatore di i Francesi. A so <v>isula nativa</v> ne hè sempre assai <v>fiera</v> !",
+    "age_minimum": 9,
+    "mot_corse": "Aiacciu",
+    "traduction_mot": "Ajaccio",
+    "bonus_fps": 100.0,
+    "quiz": {
+      "question_fr": "Dans quelle ville de Corse est né Napoléon Bonaparte ?",
+      "question_co": "In chì cità di Corsica hè natu Napuleone Bonaparte ?",
+      "reponses": [
+        "Bastia",
+        "Corte",
+        "Ajaccio",
+        "Bonifacio"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "Napoléon Bonaparte est né à Ajaccio (Aiacciu en corse) le 15 août 1769.",
+      "explication_co": "Napuleone Bonaparte hè natu in Aiacciu u 15 d'aostu di u 1769.",
+      "reponses_co": [
+        "Bastia",
+        "Corti",
+        "Aiacciu",
+        "Bunifaziu"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "natu",
+        "trad_fr": "né (de nasce, naître)"
+      },
+      {
+        "co": "aostu",
+        "trad_fr": "août"
+      },
+      {
+        "co": "vale à dì",
+        "trad_fr": "c'est-à-dire"
+      },
+      {
+        "co": "Parlava",
+        "trad_fr": "il parlait (de parlà)"
+      },
+      {
+        "co": "nanzu à",
+        "trad_fr": "avant"
+      },
+      {
+        "co": "Figliolu",
+        "trad_fr": "fils"
+      },
+      {
+        "co": "isula nativa",
+        "trad_fr": "île natale"
+      },
+      {
+        "co": "fiera",
+        "trad_fr": "fière"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Le superlatif",
+      "explication_fr": "Pour exprimer le degré le plus élevé d'une qualité (superlatif relatif de supériorité), le corse utilise l'article défini + più + adjectif :\n• u più + adj : masc. sing. (u più grande = le plus grand)\n• a più + adj : fém. sing. (a più bella = la plus belle)\n• i più + adj / e più + adj : pluriels (i più bravi, e più antiche)\n\nPour comparer deux éléments (comparatif), trois cas selon le rapport :\n• Supériorité : più … chè : Hè più vechju chè a mo zia (= il est plus vieux que ma tante)\n• Infériorité : menu … chè : menu furtunata ch'è tè (= moins chanceuse que toi)\n• Égalité : cume / quante : Sì bugiardu cum'ellu (= tu es aussi menteur que lui)\n\nIrréguliers : peghju chè (= pire que), megliu chè (= meilleur que)."
+    }
+  },
+  {
+    "id": "riacquistu",
+    "epoque": "riacquistu",
+    "titre_fr": "U Riacquistu - La renaissance culturelle",
+    "titre_co": "U Riacquistu - A rinascita culturale",
+    "contenu_fr": "Dans les années 1960-1970, un grand mouvement de renaissance culturelle se développa en Corse : U Riacquistu (la reconquête en corse). Des artistes, des écrivains et des musiciens se mobilisèrent pour défendre et valoriser la langue et la culture corses, menacées de disparition. Ce mouvement donna naissance aux groupes de musique polyphonique qui chantent encore aujourd'hui.",
+    "contenu_co": "In l'anni 1960-1970, un grande muvimentu di <v>rinascita culturale</v> <v>si sviluppò</v> in Corsica : U <v>Riacquistu</v>. Artisti, <v>scrittori</v> è musicanti si mubilizionu per difende è <v>valurizà</v> a lingua è a cultura corsa, <v>minacciate</v> di <v>sparizione</v>. Stu muvimentu <v>dete nascita</v> à i gruppi di musica <f>pulifonica chì cantanu</f> <v>sempre oghje</v>.",
+    "age_minimum": 12,
+    "mot_corse": "cultura",
+    "traduction_mot": "culture",
+    "bonus_fps": 200.0,
+    "quiz": {
+      "question_fr": "Que signifie le mot 'Riacquistu' en français ?",
+      "question_co": "Chì vulerà dì a parolla 'Riacquistu' in francese ?",
+      "reponses": [
+        "La révolution",
+        "La reconquête",
+        "Le retour",
+        "La liberté"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "U Riacquistu signifie 'la reconquête' en corse — surtout celle de l'identité culturelle et linguistique corse.",
+      "explication_co": "U Riacquistu significheghja 'a ricunquista' in corsu, sopratuttu quella di un'identità culturale è linguistica corsa.",
+      "reponses_co": [
+        "A rivoluzione",
+        "A ricunquista",
+        "U ritornu",
+        "A libertà"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "rinascita culturale",
+        "trad_fr": "renaissance culturelle"
+      },
+      {
+        "co": "si sviluppò",
+        "trad_fr": "il se développa"
+      },
+      {
+        "co": "Riacquistu",
+        "trad_fr": "la reconquête (culturelle)"
+      },
+      {
+        "co": "scrittori",
+        "trad_fr": "écrivains"
+      },
+      {
+        "co": "valurizà",
+        "trad_fr": "mettre en valeur"
+      },
+      {
+        "co": "minacciate",
+        "trad_fr": "menacées"
+      },
+      {
+        "co": "sparizione",
+        "trad_fr": "disparition"
+      },
+      {
+        "co": "dete nascita",
+        "trad_fr": "donna naissance (de dà, donner)"
+      },
+      {
+        "co": "sempre oghje",
+        "trad_fr": "encore aujourd'hui"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Le pronom relatif « chì »",
+      "explication_fr": "Les pronoms relatifs (Prunomi relativi) introduisent une proposition subordonnée relative. En corse, on distingue :\n\nPronoms relatifs simples :\n• chì : qui (sujet) : u cignale chì corre à meza machja (= le sanglier qui court au milieu du maquis)\n• chè (= chì) : que (complément d'objet direct) : l'omu chè t'aghju dettu (= l'homme que je t'ai dit)\n• chè (= chì) : où (complément de temps) : u ghjornu chè Lisandru ghjunse in paese\n• induve : où (complément de lieu) : u locu induve Antone hà trovu ssa chjave"
+    }
+  },
+  {
+    "id": "langue_corse_intro",
+    "epoque": "langue",
+    "titre_fr": "La langue corse",
+    "titre_co": "A lingua corsa",
+    "contenu_fr": "Le corse est une langue romane, proche de l'italien et du latin. Elle est parlée par environ 120 000 personnes. Il existe plusieurs dialectes corses selon les régions : le cismuntincu au nord et le pumuntincu au sud. Aujourd'hui, le corse est enseigné dans les écoles de l'île, et la loi du 22 janvier 2002 l'a inscrit comme matière de l'horaire normal des écoles maternelles et élémentaires de Corse.",
+    "contenu_co": "U corsu hè una <v>lingua rumanica</v>, vicina à u talianu è à u latinu. Hè parlata da circa 120 000 persone. Esistenu parechji <v>dialetti</v> corsi sicondu i <v>rughjoni</v> : <v>di regula</v> omu parla di u <v>cismuntincu</v> à u nordu è di u <v>pumuntincu</v> à u sudu, ma <f>si ponu aghjunghje</f> dinò e <v>parlate</v> specifiche di u centru o di u sartinese. Oghje, u corsu hè <v>insignatu</v> in e scole di l'isula, è a lege di u 22 di ghjennaghju di u 2002 l'hà <v>iscrittu</v> cum'è materia di l'<v>orariu nurmale</v> di e scole materne è elementarie di Corsica.",
+    "age_minimum": 10,
+    "mot_corse": "lingua",
+    "traduction_mot": "langue",
+    "bonus_fps": 300.0,
+    "quiz": {
+      "question_fr": "À quelle famille de langues appartient le corse ?",
+      "question_co": "À chì famiglia di lingue appartene u corsu ?",
+      "reponses": [
+        "Langues germaniques",
+        "Langues slaves",
+        "Langues romanes",
+        "Langues celtiques"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "Le corse est une langue romane, issue du latin, comme le français, l'italien, l'espagnol ou le portugais.",
+      "explication_co": "U corsu hè una lingua rumanica nata da u latinu, cum'è u francese, u talianu, u spagnolu o u purtughese.",
+      "reponses_co": [
+        "Lingue germaniche",
+        "Lingue slave",
+        "Lingue rumaniche",
+        "Lingue celtiche"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "lingua rumanica",
+        "trad_fr": "langue romane"
+      },
+      {
+        "co": "dialetti",
+        "trad_fr": "dialectes"
+      },
+      {
+        "co": "rughjoni",
+        "trad_fr": "régions"
+      },
+      {
+        "co": "di regula",
+        "trad_fr": "en règle générale"
+      },
+      {
+        "co": "cismuntincu",
+        "trad_fr": "du deçà des monts (parler du nord)"
+      },
+      {
+        "co": "pumuntincu",
+        "trad_fr": "du delà des monts (parler du sud)"
+      },
+      {
+        "co": "si ponu aghjunghje",
+        "trad_fr": "on peut ajouter"
+      },
+      {
+        "co": "parlate",
+        "trad_fr": "parlers, façons de parler"
+      },
+      {
+        "co": "insignatu",
+        "trad_fr": "enseigné"
+      },
+      {
+        "co": "iscrittu",
+        "trad_fr": "inscrit"
+      },
+      {
+        "co": "orariu nurmale",
+        "trad_fr": "horaire normal"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les verbes modaux",
+      "explication_fr": "Les verbes modaux (verbi modali) expriment une modalité (possibilité, volonté, obligation, capacité) et s'utilisent suivis d'un infinitif :\n• pudè (pouvoir) : possibilité : si ponu aghjunghje = on peut ajouter\n• vulè (vouloir) : volonté : vole studià = il veut étudier\n• duvè (devoir) : obligation : deve travaglià = il doit travailler\n• sapè (savoir-faire) : capacité : sà parlà corsu = il sait parler corse\n\nConjugaison de « pudè » au présent : possu / poi / pò / pudemu / pudete / ponu.\n\nNB : sapè exprime une capacité acquise (savoir-faire) et non un savoir abstrait."
+    }
+  },
+  {
+    "id": "paghjella",
+    "epoque": "langue",
+    "titre_fr": "A Paghjella, chant polyphonique",
+    "titre_co": "A Paghjella",
+    "contenu_fr": "La paghjella est un chant polyphonique masculin à trois voix (« u bassu » (la basse), « a seconda » (la deuxième) et « u terzu » (le ténor)) recherchant un équilibre harmonique particulier. Pratiquée depuis des siècles lors des fêtes religieuses, des veillées et des transhumances, elle est inscrite depuis 2009 au Patrimoine culturel immatériel de l'UNESCO « en péril », pour souligner la nécessité de transmettre cet art aux nouvelles générations.",
+    "contenu_co": "A <v>paghjella</v> hè un cantu pulifonicu maschile à <v>trè voci</v> (« <v>u bassu</v> », « <v>a siconda</v> » è « <v>u terzu</v> ») chì cerca un <v>equilibriu armonicu</v> particulare. Praticata dapoi seculi in e feste religiose, e <v>veghje</v> è e <v>muntagnere</v>, hè iscritta dapoi u 2009 à u Patrimoniu culturale immateriale di l'UNESCO « <v>in periculu</v> », <f>per signalà</f> a necessità di <v>trasmette</v> st'arte à e <v>generazione nove</v>.",
+    "age_minimum": 9,
+    "mot_corse": "paghjella",
+    "traduction_mot": "chant polyphonique",
+    "bonus_fps": 350.0,
+    "quiz": {
+      "question_fr": "Depuis quelle année la paghjella est-elle inscrite au Patrimoine de l'UNESCO ?",
+      "question_co": "Dapoi chì annu hè scritta a paghjella à u Patrimoniu di l'UNESCO ?",
+      "reponses": [
+        "1999",
+        "2004",
+        "2009",
+        "2014"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "La paghjella est inscrite depuis 2009 au Patrimoine culturel immatériel de l'UNESCO « en péril », pour souligner la nécessité de transmettre cet art polyphonique à trois voix.",
+      "explication_co": "Dapoi u 2009, a paghjella hè iscritta \"in periculu\" à u Patrimoniu culturale immateriale di l'UNESCO, per sottulineà a necessità di trasmette st'arte pulifonicu à trè voci.",
+      "reponses_co": [
+        "1999",
+        "2004",
+        "2009",
+        "2014"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "paghjella",
+        "trad_fr": "chant polyphonique à trois voix"
+      },
+      {
+        "co": "trè voci",
+        "trad_fr": "trois voix"
+      },
+      {
+        "co": "u bassu",
+        "trad_fr": "la basse"
+      },
+      {
+        "co": "a siconda",
+        "trad_fr": "la seconde"
+      },
+      {
+        "co": "u terzu",
+        "trad_fr": "le ténor"
+      },
+      {
+        "co": "equilibriu armonicu",
+        "trad_fr": "équilibre harmonique"
+      },
+      {
+        "co": "veghje",
+        "trad_fr": "veillées"
+      },
+      {
+        "co": "muntagnere",
+        "trad_fr": "transhumances, montées en estive"
+      },
+      {
+        "co": "in periculu",
+        "trad_fr": "en péril"
+      },
+      {
+        "co": "trasmette",
+        "trad_fr": "transmettre"
+      },
+      {
+        "co": "generazione nove",
+        "trad_fr": "nouvelles générations"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "L'expression du but : « per + infinitif »",
+      "explication_fr": "Pour exprimer le but ou la finalité d'une action, le corse utilise la préposition « per » suivie d'un infinitif (équivalent du français pour + infinitif) :\n• per cantà : pour chanter\n• per signalà : pour signaler\n• per amparà : pour apprendre\n\nAttention à ne pas confondre avec « di + infinitif » qui introduit un complément du nom :\n• a necessità di trasmette : la nécessité de transmettre\n\nAutre locution exprimant le but :\n• cù u scopu di : dans le but de, avec pour objectif de"
+    }
+  },
+  {
+    "id": "parc_naturel_regional",
+    "epoque": "aujourd_hui",
+    "titre_fr": "Le Parc naturel régional de Corse",
+    "titre_co": "U Parcu naturale regiunale di Corsica",
+    "contenu_fr": "Créé en 1972, le Parc naturel régional de Corse couvre près de 40 % de l'île. Il protège les paysages, la faune et la flore : mouflons, gypaètes barbus, balbuzards pêcheurs… Le célèbre sentier de randonnée GR20, qui traverse l'île du nord au sud, passe au cœur du Parc et attire chaque année des milliers de marcheurs venus du monde entier.",
+    "contenu_co": "Creatu in u 1972, u Parcu naturale regiunale di Corsica <v>copre</v> <f>à pocu pressu</f> 40 % di l'isula. Prutege i <v>paisaghji</v>, u faunu è a flora : <v>muvre</v>, <v>altori</v>, <v>acule marine</v>... U famosu <v>chjassu</v> di <v>spassighjata</v> GR20, chì traversa l'isula da u nordu à u sudu, passa <v>in core à</v> u Parcu è face vene <f>ogni annu</f> <v>millaie</v> di <v>giranduloni</v> venuti da <v>u mondu sanu</v>.",
+    "age_minimum": 9,
+    "mot_corse": "muntagna",
+    "traduction_mot": "montagne",
+    "bonus_fps": 400.0,
+    "quiz": {
+      "question_fr": "En quelle année le Parc naturel régional de Corse a-t-il été créé ?",
+      "question_co": "In chì annu hè statu creatu u Parcu naturale regiunale di Corsica ?",
+      "reponses": [
+        "1962",
+        "1972",
+        "1982",
+        "1992"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "Le Parc naturel régional de Corse a été créé en 1972 et protège près de 40 % du territoire de l'île.",
+      "explication_co": "U Parcu naturale regiunale di Corsica hè statu creatu in u 1972 è prutege à pocu pressu 40 % di u territoriu di l'isula.",
+      "reponses_co": [
+        "1962",
+        "1972",
+        "1982",
+        "1992"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "copre",
+        "trad_fr": "il couvre (de copre)"
+      },
+      {
+        "co": "à pocu pressu",
+        "trad_fr": "à peu près, environ"
+      },
+      {
+        "co": "paisaghji",
+        "trad_fr": "paysages"
+      },
+      {
+        "co": "muvre",
+        "trad_fr": "mouflons"
+      },
+      {
+        "co": "altori",
+        "trad_fr": "gypaètes barbus"
+      },
+      {
+        "co": "acule marine",
+        "trad_fr": "balbuzards (litt. aigles de mer)"
+      },
+      {
+        "co": "chjassu",
+        "trad_fr": "sentier, chemin"
+      },
+      {
+        "co": "spassighjata",
+        "trad_fr": "randonnée, promenade"
+      },
+      {
+        "co": "in core à",
+        "trad_fr": "au cœur de"
+      },
+      {
+        "co": "millaie",
+        "trad_fr": "milliers"
+      },
+      {
+        "co": "giranduloni",
+        "trad_fr": "randonneurs"
+      },
+      {
+        "co": "u mondu sanu",
+        "trad_fr": "le monde entier"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les expressions de quantité et d'approximation",
+      "explication_fr": "Le corse distingue les adjectifs indéfinis (Aghjettivi indefiniti) quantitatifs (qui marquent une quantité) et qualitatifs (qui marquent une qualité indéterminée).\n\nQuantitatifs principaux :\n• assai (invariable) : beaucoup de (oghje ci hè assai ventu = aujourd'hui il y a beaucoup de vent)\n• parechji / parechje : plusieurs (parechje volte = plusieurs fois)\n• tantu / tanta / tanti / tante : tant de, tellement de\n• troppu / troppa / troppi / troppe : trop de\n• tuttu / tutta / tutti / tutte : tout / toute / tous / toutes\n• pocu / poca / pochi / poche : peu de\n• qualchi (invariable) : quelque (toujours suivi d'un nom au singulier : piglia puru qualchi ficu = prends donc quelques figues)\n• nisunu / nisuna : aucun / aucune\n• ogni (invariable) : chaque\n\nAdverbes d'approximation :\n• circa : environ (hà circa cinquant'anni = il a environ cinquante ans)\n• guasi : presque (ùn c'era guasi nimu = il n'y avait presque personne)\n• à pocu à pocu : peu à peu\n• più o menu : plus ou moins\n\nNote idiomatique : l'article partitif français est parfois remplacé en corse par l'adjectif numéral cardinal « dui / duie » qui signifie alors « quelques, un peu de » : Dammi duie paste = donne-moi un peu de pâtes."
+    }
+  },
+  {
+    "id": "ecole_corse_2016",
+    "epoque": "aujourd_hui",
+    "titre_fr": "La langue corse à l'école",
+    "titre_co": "A lingua corsa in scola",
+    "contenu_fr": "Depuis la loi du 22 janvier 2002, le corse est une matière enseignée dans l'horaire normal des écoles maternelles et élémentaires de Corse, à raison de trois heures par semaine. Des classes bilingues français-corse existent du primaire au lycée et accueillent des milliers d'élèves. Cet enseignement participe au Riacquistu en transmettant la langue aux nouvelles générations.",
+    "contenu_co": "Dapoi a <v>lege</v> di u 22 di <v>ghjennaghju</v> di u 2002, u corsu hè una <v>materia</v> insignata in l'orariu nurmale di e scole materne è elementarie di Corsica, per omancu <v>trè ore à settimana</v>. <v>Classe bislingue</v> francese-corsu esistenu da u primariu à u liceu è <v>accoglienu</v> <v>millaie</v> di <v>sculari</v>. St'insignamentu participeghja à u Riacquistu <f>trasmettendu a lingua</f> à e generazione nove.",
+    "age_minimum": 9,
+    "mot_corse": "scola",
+    "traduction_mot": "école",
+    "bonus_fps": 450.0,
+    "quiz": {
+      "question_fr": "De quelle année date la loi qui inscrit le corse dans l'horaire normal des écoles primaires de l'île ?",
+      "question_co": "Di chì annu hè a lege chì hà inseritu u corsu in l'orariu nurmale di e scole primarie di l'isula ?",
+      "reponses": [
+        "1991",
+        "2002",
+        "2016",
+        "2021"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "La loi n° 2002-92 du 22 janvier 2002, en son article 7, inscrit la langue corse comme matière enseignée dans le cadre de l'horaire normal des écoles maternelles et élémentaires de Corse, à raison d'au moins trois heures par semaine.",
+      "explication_co": "A lege n° 2002-92 di u 22 di ghjennaghju di u 2002, in u so articulu 7, iscrive a lingua corsa cum'è materia insignata in u quadru di l'orariu nurmale di e scole materne è elementarie di Corsica, per omancu trè ore à settimana.",
+      "reponses_co": [
+        "1991",
+        "2002",
+        "2016",
+        "2021"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "lege",
+        "trad_fr": "loi"
+      },
+      {
+        "co": "ghjennaghju",
+        "trad_fr": "janvier"
+      },
+      {
+        "co": "materia",
+        "trad_fr": "matière (scolaire)"
+      },
+      {
+        "co": "trè ore à settimana",
+        "trad_fr": "trois heures par semaine"
+      },
+      {
+        "co": "Classe bislingue",
+        "trad_fr": "classes bilingues"
+      },
+      {
+        "co": "accoglienu",
+        "trad_fr": "ils accueillent (de accoglie)"
+      },
+      {
+        "co": "millaie",
+        "trad_fr": "milliers"
+      },
+      {
+        "co": "sculari",
+        "trad_fr": "élèves"
+      },
+      {
+        "co": "trasmettendu",
+        "trad_fr": "en transmettant (gérondif en -endu)"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Le gérondif",
+      "explication_fr": "Le gérondif (gerundiu) exprime une action accompagnée ou la manière dont une autre action s'accomplit (équivalent du « en + participe présent » français : en marchant, en transmettant).\n\nParticularité du corse : contrairement à l'italien (qui distingue -ando pour les verbes en -are et -endo pour les autres), le corse forme TOUS ses gérondifs en -endu, quelle que soit la classe du verbe :\n• Verbes en -à → -endu : cantà → cantendu (en chantant), parlà → parlendu (en parlant)\n• Verbes en -e → -endu : leghje → leghjendu (en lisant), trasmette → trasmettendu (en transmettant)\n• Verbes en -ì → -endu : sentì → sentendu (en sentant), partì → partendu (en partant)\n\nExemples :\n• Amparà cantendu : apprendre en chantant.\n• Trasmettendu a lingua, participa à u Riacquistu, en transmettant la langue, il participe au Riacquistu."
+    }
+  },
+  {
+    "id": "collectivite_de_corse",
+    "epoque": "aujourd_hui",
+    "titre_fr": "La Collectivité de Corse",
+    "titre_co": "A Cullettività di Corsica",
+    "contenu_fr": "Née le 1er janvier 2018 de la fusion des deux départements (Haute-Corse et Corse-du-Sud) et de l'ancienne Collectivité territoriale, la Collectivité de Corse est une institution unique en France. Son Assemblée siège à Ajaccio. Elle dispose de compétences élargies, notamment en matière de culture, de langue corse et d'environnement.",
+    "contenu_co": "<v>Nata</v> u 1u di ghjennaghju di u 2018 da a fusione di i <v>dui dipartimenti</v> (<v>Corsica suprana</v> è <v>Corsica suttana</v>) è di l'<v>anziana</v> Cullettività territuriale, a Cullettività di Corsica hè un'istituzione unica in Francia. A so Assemblea <v>tene</v> e so sessione in Aiacciu. Dispone di <v>cumpetenze allargate</v>, <f>in particulare</f> <f>in materia di</f> cultura, di lingua corsa è d'ambiente.",
+    "age_minimum": 11,
+    "mot_corse": "cullettività",
+    "traduction_mot": "collectivité",
+    "bonus_fps": 500.0,
+    "quiz": {
+      "question_fr": "En quelle année la Collectivité de Corse a-t-elle été créée ?",
+      "question_co": "In chì annu hè stata creata a Cullettività di Corsica ?",
+      "reponses": [
+        "2012",
+        "2015",
+        "2018",
+        "2020"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "La Collectivité de Corse est née le 1er janvier 2018 de la fusion des deux départements et de l'ancienne Collectivité territoriale.",
+      "explication_co": "A Cullettività di Corsica hè nata u 1mu di ghjennaghju di u 2018 da a fusione di i dui dipartimenti è di l'anziana Cullettività territuriale.",
+      "reponses_co": [
+        "2012",
+        "2015",
+        "2018",
+        "2020"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "Nata",
+        "trad_fr": "née (de nasce)"
+      },
+      {
+        "co": "dui dipartimenti",
+        "trad_fr": "deux départements"
+      },
+      {
+        "co": "Corsica suprana",
+        "trad_fr": "la Corse du dessus = la Haute-Corse"
+      },
+      {
+        "co": "Corsica suttana",
+        "trad_fr": "la Corse du dessous = la Corse-du-Sud"
+      },
+      {
+        "co": "anziana",
+        "trad_fr": "ancienne"
+      },
+      {
+        "co": "tene",
+        "trad_fr": "elle tient, elle siège (de tene)"
+      },
+      {
+        "co": "cumpetenze allargate",
+        "trad_fr": "compétences élargies"
+      },
+      {
+        "co": "in materia di",
+        "trad_fr": "en matière de"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les locutions et expressions formelles",
+      "explication_fr": "Le corse utilise des locutions formelles propres au registre soutenu, employées dans les contextes administratifs, juridiques ou journalistiques. Elles se construisent souvent par association d'une préposition (di, à, in, per) à un nom ou un autre élément :\n\nLocutions d'introduction et de référence :\n• in particulare : en particulier\n• à propositu di : à propos de\n• in materia di : en matière de\n• in u quadru di : dans le cadre de\n\nLocutions de conséquence et de circonstance :\n• in seguitu à : suite à\n• per via di : à cause de, en raison de\n• tenendu contu di : en tenant compte de\n• in vista di : en vue de\n• à parte si da : à partir de\n• di pettu à : face à, en présence de"
+    }
+  },
+  {
+    "id": "seneque_exil",
+    "epoque": "antiquite",
+    "titre_fr": "Sénèque en exil",
+    "titre_co": "Seneca in esiliu",
+    "contenu_fr": "En l'an 41 ap. J.-C., l'empereur Claude exile en Corse le philosophe romain Sénèque, accusé d'avoir comploté contre lui. Pendant huit longues années, il vit reclus, sans doute près de l'actuelle Aleria. Il écrit là ses « Consolations », notamment à sa mère Helvia, où il décrit la Corse comme une terre rude. Rappelé à Rome en 49, il deviendra le précepteur du futur empereur Néron.",
+    "contenu_co": "In l'annu 41 d.C., l'imperatore Claudiu <v>esilia</v> in Corsica u filosofu rumanu Seneca, accusatu d'avè cumpluttatu contru à ellu. Durante ottu <f>long'annate</f>, <v>campa</v> <v>chjosu</v>, podassi vicinu à l'Aleria attuale. Scrive quallà e so « Cunsulazione », in particulare à a so <v>mamma</v> Helvia, induve <v>discrive</v> a Corsica cum'è una <v>terra aspra</v>. <v>Richjamatu</v> in Roma in u 49, diventerà u precettore di u futuru imperatore Nerone.",
+    "age_minimum": 11,
+    "mot_corse": "esiliu",
+    "traduction_mot": "exil",
+    "bonus_fps": 100.0,
+    "quiz": {
+      "question_fr": "Quelle œuvre Sénèque a-t-il écrite pendant son exil en Corse ?",
+      "question_co": "Chì opera hà scrittu Seneca durante u so esiliu in Corsica ?",
+      "reponses": [
+        "Les Consolations",
+        "L'Énéide",
+        "La Guerre des Gaules",
+        "Les Métamorphoses"
+      ],
+      "bonne_reponse": 0,
+      "explication_fr": "Exilé près de l'actuelle Aleria, Sénèque y écrit ses « Consolations », dont celle adressée à sa mère Helvia.",
+      "explication_co": "Esiliatu vicinu à l'Aleria attuale, Seneca ci scrive e so « Cunsulazione » è in particulare quella addirizzata à a so mamma Helvia.",
+      "reponses_co": [
+        "E Cunsulazione",
+        "L'Eneide",
+        "A Guerra di e Gallie",
+        "E Metamorfosi"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "esilia",
+        "trad_fr": "il exile"
+      },
+      {
+        "co": "ottu long'annate",
+        "trad_fr": "huit longues années"
+      },
+      {
+        "co": "campa",
+        "trad_fr": "il vit (de campà, vivre)"
+      },
+      {
+        "co": "chjosu",
+        "trad_fr": "enfermé, reclus"
+      },
+      {
+        "co": "mamma",
+        "trad_fr": "mère, maman"
+      },
+      {
+        "co": "discrive",
+        "trad_fr": "il décrit (de discrive)"
+      },
+      {
+        "co": "terra aspra",
+        "trad_fr": "terre rude, âpre"
+      },
+      {
+        "co": "Richjamatu",
+        "trad_fr": "rappelé (de richjamà)"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "L'accord de l'adjectif qualificatif",
+      "explication_fr": "L'adjectif qualificatif (Aghjettivu qualificativu) s'accorde en genre et en nombre avec le nom qu'il qualifie :\n• masc. sing. : -u (u filosofu rumanu = le philosophe romain)\n• fém. sing. : -a (una terra aspra = une terre dure)\n• masc. plur. : -i (i filosofi rumani = les philosophes romains)\n• fém. plur. : -e (e terre aspre = les terres dures)\n\nRègles particulières :\n• Avec plusieurs sujets de genres différents, l'accord se fait au masculin pluriel (Petru è Maria sò bravi = Pierre et Marie sont gentils).\n• L'adjectif peut se placer avant ou après le nom qu'il qualifie, et sa place peut changer le sens : u poveru omu (le pauvre homme, malheureux) vs l'omu poveru (l'homme pauvre, sans ressources).\n• Certains adjectifs (bellu, bonu, malu, grande, santu) s'élident devant un nom commençant par une voyelle : un bel'omu, un sant'omu, un grand'animale."
+    }
+  },
+  {
+    "id": "sambucucciu_alandu",
+    "epoque": "moyen_age",
+    "titre_fr": "Sambucucciu d'Alandu et la Terra di Comune",
+    "titre_co": "Sambucucciu d'Alandu è a Terra di Comune",
+    "contenu_fr": "En 1357, le peuple corse, écrasé par les seigneurs féodaux et par la peste noire, se révolte sous la conduite de Sambucucciu d'Alandu. Il abolit les seigneuries dans la moitié nord de l'île (la « Terra di Comune ») où les villages s'organisent en communautés autonomes, élisent leurs « podestats » et leurs « Anciens ». C'est l'une des premières expériences démocratiques d'Europe. La Terra di i Signori (sud) reste, elle, sous la coupe des seigneurs.",
+    "contenu_co": "In u 1357, u populu corsu, <v>sopraffattu</v> da i signori feudali è da a <v>pesta nera</v>, si rivolta <v>sott'à a cundotta di</v> Sambucucciu d'Alandu. <v>Abbulisce</v> e signurie in a <v>metà</v> nordu di l'isula (a « <v>Terra di Comune</v> ») induve i paesi <v>s'urganizeghjanu</v> in <v>cumunità autonome</v>, <v>eleghjenu</v> i so « <v>pudestà</v> » è i so « <v>Anziani</v> ». Hè una di e prime sperienze demucratiche d'Auropa. A Terra di i Signori (sudu) <f>ferma, ella, sott'à</f> a duminazione di i signori.",
+    "age_minimum": 11,
+    "mot_corse": "cumune",
+    "traduction_mot": "commune",
+    "bonus_fps": 200.0,
+    "quiz": {
+      "question_fr": "Quel nom portait la moitié sud de l'île, restée aux seigneurs ?",
+      "question_co": "Chì nome purtava a metà suttana di l'isula, firmata à i signori ?",
+      "reponses": [
+        "Terra di i Signori",
+        "Terra di Comune",
+        "Terra di Paoli",
+        "Terra di Genuva"
+      ],
+      "bonne_reponse": 0,
+      "explication_fr": "Pendant que le nord s'organisait en Terra di Comune, le sud restait sous la coupe des seigneurs féodaux.",
+      "explication_co": "Mentre chì u nordu s'urganizava in Terra di Comune, u sudu firmava sott'à a duminazione di i signori feudali.",
+      "reponses_co": [
+        "Terra di i Signori",
+        "Terra di Comune",
+        "Terra di Paoli",
+        "Terra di Genuva"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "sopraffattu",
+        "trad_fr": "écrasé, accablé"
+      },
+      {
+        "co": "pesta nera",
+        "trad_fr": "peste noire"
+      },
+      {
+        "co": "sott'à a cundotta di",
+        "trad_fr": "sous la conduite de"
+      },
+      {
+        "co": "Abbulisce",
+        "trad_fr": "il abolit (de abbulì)"
+      },
+      {
+        "co": "metà",
+        "trad_fr": "moitié"
+      },
+      {
+        "co": "Terra di Comune",
+        "trad_fr": "« Terre de Commune » (le nord affranchi)"
+      },
+      {
+        "co": "s'urganizeghjanu",
+        "trad_fr": "ils s'organisent (verbes en -eghj-)"
+      },
+      {
+        "co": "cumunità autonome",
+        "trad_fr": "communautés autonomes"
+      },
+      {
+        "co": "eleghjenu",
+        "trad_fr": "ils élisent (de eleghje)"
+      },
+      {
+        "co": "pudestà",
+        "trad_fr": "podestats (chefs élus du village)"
+      },
+      {
+        "co": "Anziani",
+        "trad_fr": "Anciens (le conseil du village)"
+      },
+      {
+        "co": "ferma",
+        "trad_fr": "elle reste (de firmà, rester)"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les pronoms personnels sujets",
+      "explication_fr": "Les pronoms personnels sujets (Prunomi persunali sughjetti) désignent la personne qui accomplit l'action. Le corse en distingue deux séries :\n\nPronoms forts : eiu / tù / ellu / ella / noi / voi / elli / elle\nPronoms faibles (apocope) : e' / tù / ellu / ella / no' / vo' / elli / elle\n\nParticularité importante : dans une phrase affirmative, le pronom sujet n'est en général PAS exprimé en corse, la terminaison du verbe suffit à indiquer la personne (« manghju » = je mange, sans pronom). On l'exprime principalement dans deux cas :\n• Au subjonctif et dans les subordonnées : ci vole ch'e colli = il faut que je monte.\n• Pour insister (mise en relief), on emploie alors le pronom fort : « eiu manghju » = moi, je mange.\n\nDans le texte : « ferma, ella, sott'à... » = « elle reste, elle, sous… ». La répétition du pronom est un procédé typique du corse pour insister."
+    }
+  },
+  {
+    "id": "universite_corte_1765",
+    "epoque": "pascal_paoli",
+    "titre_fr": "L'université de Corte (1765)",
+    "titre_co": "L'università di Corti",
+    "contenu_fr": "En 1765, dix ans après avoir proclamé la République corse, Pascal Paoli fonde à Corte la première université de l'île. Le « Babbu di a Patria » veut former les futurs cadres de la nation : magistrats, médecins, prêtres, ingénieurs. L'enseignement se fait en italien, langue de culture, mais le corse y est aussi parlé. Fermée après la défaite de Ponte Novu en 1769, l'université ne rouvrira ses portes qu'en 1981, devenant un symbole du Riacquistu.",
+    "contenu_co": "In u 1765, <v>dece anni dopu</v> avè pruclamatu a Republica corsa, Pasquale Paoli <v>fonda</v> in Corti a prima università di l'isula. U « Babbu di a Patria » <v>vole</v> <v>furmà</v> i futuri <v>quadri</v> di a nazione : magistrati, <v>duttori</v>, <v>preti</v>, ingegneri. L'insignamentu <v>si face</v> in talianu, <v>lingua di cultura</v>, ma u corsu ci hè ancu parlatu. <v>Chjosa</v> dopu à a disfatta di Ponte Novu in u 1769, l'università <f>ùn riaprerà e so porte chè</f> in u 1981, <v>diventendu</v> un simbulu di u Riacquistu.",
+    "age_minimum": 11,
+    "mot_corse": "università",
+    "traduction_mot": "université",
+    "bonus_fps": 300.0,
+    "quiz": {
+      "question_fr": "Dans quelle langue l'enseignement était-il donné à l'université de Paoli ?",
+      "question_co": "In chì lingua si facia l'insignamentu à l'università di Paoli ?",
+      "reponses": [
+        "En italien",
+        "En corse",
+        "En français",
+        "En espagnol"
+      ],
+      "bonne_reponse": 0,
+      "explication_fr": "À cette époque, la langue de la culture et de l'enseignement était l'italien. Le corse était la langue de la société.",
+      "explication_co": "À quell'epica, a lingua di a cultura è di l'insignamentu era u talianu. U corsu era a lingua di a sucetà.",
+      "reponses_co": [
+        "In talianu",
+        "In corsu",
+        "In francese",
+        "In spagnolu"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "dece anni dopu",
+        "trad_fr": "dix ans après"
+      },
+      {
+        "co": "fonda",
+        "trad_fr": "il fonde (de fundà)"
+      },
+      {
+        "co": "vole",
+        "trad_fr": "il veut (de vulè, vouloir)"
+      },
+      {
+        "co": "furmà",
+        "trad_fr": "former"
+      },
+      {
+        "co": "quadri",
+        "trad_fr": "cadres"
+      },
+      {
+        "co": "duttori",
+        "trad_fr": "médecins"
+      },
+      {
+        "co": "preti",
+        "trad_fr": "prêtres"
+      },
+      {
+        "co": "si face",
+        "trad_fr": "se fait (de fà, faire)"
+      },
+      {
+        "co": "lingua di cultura",
+        "trad_fr": "langue de culture"
+      },
+      {
+        "co": "Chjosa",
+        "trad_fr": "fermée (de chjode, fermer)"
+      },
+      {
+        "co": "ùn … chè",
+        "trad_fr": "ne … que (seulement)"
+      },
+      {
+        "co": "diventendu",
+        "trad_fr": "en devenant (gérondif en -endu)"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "La négation en corse",
+      "explication_fr": "La négation en corse repose sur l'adverbe ùn, placé devant le verbe, devant consonne comme devant voyelle :\n• ùn parlu : je ne parle pas\n• ùn aghju tempu : je n'ai pas le temps\n• ùn ai finitu : tu n'as pas fini\n\nL'accent sur le ù distingue ùn de l'article indéfini « un » et du numéral « unu ».\n\nLa négation peut être renforcée par un second adverbe placé après le verbe :\n• ùn… micca : ne… pas (ùn parlu micca = je ne parle pas)\n• ùn… mai : ne… jamais (ùn vene mai = il ne vient jamais)\n• ùn… più : ne… plus (ùn campa più quì = il ne vit plus ici)\n• ùn… chè : ne… que (ùn riaprerà chè in u 1981)\n• ùn… nunda : ne… rien (ùn sò nunda = je ne sais rien)\n\nÀ noter : « micca » est plus fort que « ùn » seul (ùn vogliu = je ne veux pas ; ùn vogliu micca = je m'y refuse absolument). Il peut aussi s'employer seul pour exprimer une opposition (Ci credenu tutti, eo micca = tout le monde y croit, moi non)."
+    }
+  },
+  {
+    "id": "royaume_anglo_corse_1794",
+    "epoque": "rattachement",
+    "titre_fr": "Le royaume anglo-corse (1794-1796)",
+    "titre_co": "U Regnu Anglu-Corsu (1794-1796)",
+    "contenu_fr": "En 1794, Pascal Paoli, déçu par la Révolution française, demande aux Anglais leur protection contre la France. La Corse devient alors un royaume sous la couronne britannique. Un vice-roi anglais gouverne depuis Bastia. Mais en 1796, l'armée du général Bonaparte reprend l'île. Paoli s'exile à Londres, où il finira ses jours.",
+    "contenu_co": "In u 1794, Pasquale Paoli, <v>dilusu</v> da a Rivuluzione francese, <v>dumandò</v> à l'Inglesi a so prutezzione <f>contru à a Francia</f>. Tandu a Corsica diventò un <v>regnu</v> <f>sottu à</f> a <v>curona britanica</v>. Un <v>vicerè</v> inglese <v>guvernava</v> da Bastia. Ma in u 1796, l'armata di u generale Bonaparte <v>ripigliò</v> l'isula. Paoli <v>s'esiliò</v> in Londra, induve <v>cumpì a so vita</v>.",
+    "age_minimum": 11,
+    "mot_corse": "regnu",
+    "traduction_mot": "royaume",
+    "bonus_fps": 120.0,
+    "quiz": {
+      "question_fr": "Quel pays a brièvement gouverné la Corse de 1794 à 1796 ?",
+      "question_co": "Chì paese hà guvernatu pè pocu tempu a Corsica trà u 1794 è u 1796 ?",
+      "reponses": [
+        "L'Espagne",
+        "L'Italie",
+        "L'Angleterre",
+        "L'Autriche"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "Pendant deux ans, la Corse fut un royaume sous la couronne britannique, avec Pascal Paoli comme conseiller et un vice-roi anglais à Bastia. L'aventure prit fin en 1796 quand l'armée française reprit l'île.",
+      "explication_co": "Durante dui anni, a Corsica fù un regnu sottu à a curona britanica, cù Pasquale Paoli cunsiglieru è un vicerè inglese in Bastia. A stonda si cumpì in u 1796 quandu l'armata francese ripigliò l'isula.",
+      "reponses_co": [
+        "A Spagna",
+        "L'Italia",
+        "Inghilterra",
+        "L'Austria"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "dilusu",
+        "trad_fr": "déçu"
+      },
+      {
+        "co": "dumandò",
+        "trad_fr": "il demanda (de dumandà)"
+      },
+      {
+        "co": "regnu",
+        "trad_fr": "royaume"
+      },
+      {
+        "co": "curona britanica",
+        "trad_fr": "couronne britannique"
+      },
+      {
+        "co": "vicerè",
+        "trad_fr": "vice-roi"
+      },
+      {
+        "co": "guvernava",
+        "trad_fr": "il gouvernait"
+      },
+      {
+        "co": "ripigliò",
+        "trad_fr": "elle reprit (de ripiglià)"
+      },
+      {
+        "co": "s'esiliò",
+        "trad_fr": "il s'exila"
+      },
+      {
+        "co": "cumpì a so vita",
+        "trad_fr": "il finit ses jours"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les prépositions complexes",
+      "explication_fr": "En corse, les locutions prépositives (Locuzioni prepusitive) sont des groupes de mots qui jouent le rôle d'une préposition. Elles se forment le plus souvent par association d'un terme (adverbe ou nom) à la préposition simple « à » (parfois « da » ou « di »), et sont classées par catégorie sémantique :\n\nLocutions de lieu : sottu à (sous), sopra à (au-dessus de), in cima à (au sommet de), in fondu à (au fond de), vicinu à (près de), luntanu da (loin de), accantu à (à côté de), daretu à (derrière), in faccia à (en face de), dentru à (dans), contru à (contre), in capu à (au bout de).\n\nLocutions de temps : dopu à (après), innanzu à (avant), sinu à / sin'à (jusqu'à), prima di (avant de).\n\nLocutions de manière / cause : invece di (au lieu de), per cagione di (pour cause de), à dispettu di (au mépris de)."
+    }
+  },
+  {
+    "id": "canta_u_populu_corsu",
+    "epoque": "riacquistu",
+    "titre_fr": "Canta u Populu Corsu (1973)",
+    "titre_co": "Canta u Populu Corsu",
+    "contenu_fr": "Fondé en 1973 autour de Petru Guelfucci, Ghjuvan-Paulu Poletti et d'autres musiciens, le groupe Canta u Populu Corsu marque le renouveau du chant polyphonique et l'éveil de la conscience identitaire. Ses chants, en langue corse, mêlent paghjella traditionnelle et engagement politique. Il a formé toute une génération de chanteurs corses et reste, cinquante ans plus tard, un symbole vivant du Riacquistu culturel.",
+    "contenu_co": "<v>Fundatu</v> in u 1973 <v>intornu à</v> Petru Guelfucci, Ghjuvan-Paulu Poletti è altri musicanti, u gruppu Canta u Populu Corsu marca u <v>rinnovu</v> di u cantu pulifonicu è u <v>svegliu</v> di a <v>cuscenza identitaria</v>. I so canti, in lingua corsa, <v>mischjanu</v> paghjella tradiziunale è <v>impegnu puliticu</v>. <f>Hà furmatu</f> una <v>generazione sana</v> di <v>cantadori</v> corsi è ferma, cinquanta anni dopu, un <v>simbulu vivu</v> di u Riacquistu culturale.",
+    "age_minimum": 11,
+    "mot_corse": "cantu",
+    "traduction_mot": "chant",
+    "bonus_fps": 550.0,
+    "quiz": {
+      "question_fr": "Quel musicien célèbre a fondé Canta u Populu Corsu avec Petru Guelfucci ?",
+      "question_co": "Chì musicante famosu hà fundatu Canta u Populu Corsu incù Petru Guelfucci ?",
+      "reponses": [
+        "Ghjuvan-Paulu Poletti",
+        "Natale Rochiccioli",
+        "Tino Rossi",
+        "Antoine Ciosi"
+      ],
+      "bonne_reponse": 0,
+      "explication_fr": "Le groupe est fondé autour de Petru Guelfucci et de Ghjuvan-Paulu Poletti.",
+      "explication_co": "U gruppu hè fundatu intornu à Petru Guelfucci è à Ghjuvan-Paulu Poletti.",
+      "reponses_co": [
+        "Ghjuvan-Paulu Poletti",
+        "Natale Rochiccioli",
+        "Tinò Rossi",
+        "Antoine Ciosi"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "Fundatu",
+        "trad_fr": "fondé (de fundà)"
+      },
+      {
+        "co": "intornu à",
+        "trad_fr": "autour de"
+      },
+      {
+        "co": "rinnovu",
+        "trad_fr": "renouveau"
+      },
+      {
+        "co": "svegliu",
+        "trad_fr": "éveil, réveil"
+      },
+      {
+        "co": "cuscenza identitaria",
+        "trad_fr": "conscience identitaire"
+      },
+      {
+        "co": "mischjanu",
+        "trad_fr": "ils mêlent (de mischjà, mélanger)"
+      },
+      {
+        "co": "impegnu puliticu",
+        "trad_fr": "engagement politique"
+      },
+      {
+        "co": "generazione sana",
+        "trad_fr": "toute une génération (sana = entière)"
+      },
+      {
+        "co": "cantadori",
+        "trad_fr": "chanteurs"
+      },
+      {
+        "co": "simbulu vivu",
+        "trad_fr": "symbole vivant"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Le passé composé",
+      "explication_fr": "Le passé composé exprime une action achevée au moment où l'on parle. Comme en français, il se construit avec un auxiliaire (esse ou avè) au présent + le participe passé. Attention : le choix de l'auxiliaire en corse n'est pas toujours le même qu'en français.\n\n« esse » est utilisé avec les verbes intransitifs indiquant :\n• un état (hè mortu, hè natu, hè partutu)\n• un changement d'état (hè invichjatu = il a vieilli, i fichi sò maturati = les figues ont mûri)\n• un changement de lieu (hè ghjuntu = il est arrivé, hè falata = elle est descendue)\n→ Il est aussi son propre auxiliaire : « sò statu » = j'ai été.\n\n« avè » est utilisé avec :\n• les verbes actifs transitifs (aghju manghjatu = j'ai mangé)\n• les actifs intransitifs sans état ni mouvement (aghju cantatu = j'ai chanté)\n\nAvec « esse », le participe passé s'accorde en genre et en nombre avec le sujet : Ella hè ghjunta (Elli sò ghjunti) Elle sò ghjunte."
+    }
+  },
+  {
+    "id": "aleria_1975",
+    "epoque": "riacquistu",
+    "titre_fr": "Les événements d'Aleria (1975)",
+    "titre_co": "L'avvenimenti d'Aleria",
+    "contenu_fr": "Le 21 août 1975, des militants conduits par Edmond Simeoni, leader de l'ARC (Action Régionaliste Corse), occupent la cave d'un viticulteur à Aleria pour dénoncer le scandale de la chaptalisation frauduleuse pratiquée par certains « rapatriés » d'Algérie. L'opération s'achève le 23 août dans un assaut violent : deux gendarmes sont tués. Cet événement marque un tournant : il déclenche la prise de conscience politique du Riacquistu et précipite, en 1976, la création du FLNC.",
+    "contenu_co": "U 21 d'<v>aostu</v> di u 1975, militanti <f>cundotti da Edimondu Simeoni</f>, <v>à capu di</v> l'ARC (Azzione Regiunalista Corsa), occupanu a <v>cantina</v> d'un viticultore in Aleria per dinunzià u scandalu di a dulcificazione frudulosa <f>praticata da certi</f> « <v>ripatriati</v> » d'Algeria. L'uperazione <v>si compie</v> u 23 d'aostu cù un <v>assaltu viulente</v> : dui gendarmi sò <v>tombi</v>. <v>St'avvenimentu</v> marca un <v>rigiru</v> : rinforza a <v>presa di cuscenza</v> pulitica di u Riacquistu è precipiteghja, in u 1976, a crezione di u FLNC.",
+    "age_minimum": 12,
+    "mot_corse": "ribellu",
+    "traduction_mot": "rebelle",
+    "bonus_fps": 600.0,
+    "quiz": {
+      "question_fr": "Quel scandale dénonçaient les militants qui ont occupé la cave d'Aleria ?",
+      "question_co": "Chì scandalu dinunziavanu i militanti ch'anu occupatu a cantina d'Aleria ?",
+      "reponses": [
+        "Le sucrage frauduleux du vin",
+        "La fermeture d'une usine",
+        "Un projet de port",
+        "La vente de terres à l'État"
+      ],
+      "bonne_reponse": 0,
+      "explication_fr": "Les militants dénonçaient la chaptalisation frauduleuse, c'est-à-dire du sucre ajouté au vin par certains viticulteurs.",
+      "explication_co": "I militanti dinunziavanu a dulcificazione frudulosa vale à dì u zuccaru aghjuntu à u vinu da certi viticultori.",
+      "reponses_co": [
+        "A dulcificazione frudulosa",
+        "A chjusura d'una fabbrica",
+        "Un prughjettu di portu",
+        "A vendita di terre à u Statu"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "aostu",
+        "trad_fr": "août"
+      },
+      {
+        "co": "cundotti da",
+        "trad_fr": "conduits par"
+      },
+      {
+        "co": "à capu di",
+        "trad_fr": "à la tête de"
+      },
+      {
+        "co": "cantina",
+        "trad_fr": "cave, chai"
+      },
+      {
+        "co": "ripatriati",
+        "trad_fr": "rapatriés"
+      },
+      {
+        "co": "si compie",
+        "trad_fr": "elle s'achève"
+      },
+      {
+        "co": "assaltu viulente",
+        "trad_fr": "assaut violent"
+      },
+      {
+        "co": "tombi",
+        "trad_fr": "tués (de tumbà, tuer)"
+      },
+      {
+        "co": "St'avvenimentu",
+        "trad_fr": "cet événement"
+      },
+      {
+        "co": "rigiru",
+        "trad_fr": "tournant, revirement"
+      },
+      {
+        "co": "presa di cuscenza",
+        "trad_fr": "prise de conscience"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "La voix passive",
+      "explication_fr": "À la voix passive (forma passiva), le sujet ne réalise pas l'action mais la subit. Construction :\nesse au présent + participe passé (accordé) + da (par) + complément d'agent\n\nExemples :\n• A casa hè custruita da u maestru : La maison est construite par le maître.\n• I libri sò scritti da l'autori : Les livres sont écrits par les auteurs.\n• A cantina hè occupata da i militanti : La cave est occupée par les militants.\n\nLe participe passé s'accorde toujours en genre et en nombre avec le sujet du verbe « esse »."
+    }
+  },
+  {
+    "id": "litteratura_riacquistu",
+    "epoque": "langue",
+    "titre_fr": "La littérature corse moderne",
+    "titre_co": "A literatura corsa muderna",
+    "contenu_fr": "Le Riacquistu, c'est aussi l'affaire d'écrivains qui ont décidé d'écrire en corse à une époque où le français prenait une place de plus en plus importante. Des écrivains comme Rinatu Coti, Ghjacumu Thiers ou Ghjacumu Fusina publient poèmes, romans et pièces de théâtre dans leur langue maternelle. À l'Université de Corse, rouverte en 1981, on peut étudier pour la première fois la littérature corse comme une discipline à part entière. Aujourd'hui, des dizaines d'auteurs publient en corse.",
+    "contenu_co": "U Riacquistu, <v>hè dinò l'affare di</v> scrittori chì <v>anu decisu di</v> scrive in corsu à un'<v>epica</v> duve u francese <v>avia pigliatu</v> una <v>piazza</v> <v>di più in più</v> impurtante. <f>Scrittori cume</f> Rinatu Coti, Ghjacumu Thiers o Ghjacumu Fusina <v>publicheghjanu</v> puemi, rumanzi è <v>pezzi di teatru</v> in a so <v>lingua materna</v>. À l'Università di Corsica, <v>riaperta</v> in u 1981, si pò studià <v>per a prima volta</v> a literatura corsa <f>cum'è</f> una disciplina <v>da per ella</v>. Oghje, <v>decine</v> d'autori publicheghjanu in corsu.",
+    "age_minimum": 10,
+    "mot_corse": "scrittore",
+    "traduction_mot": "écrivain",
+    "bonus_fps": 350.0,
+    "quiz": {
+      "question_fr": "Grâce au Riacquistu, quelle nouvelle discipline a-t-on pu étudier à l'Université de Corse ?",
+      "question_co": "Grazia à u Riacquistu, chì disciplina nova omu hà pussutu studià à l'Università di Corsica ?",
+      "reponses": [
+        "L'astronomie",
+        "La littérature corse",
+        "La médecine",
+        "La géographie"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "Avant le Riacquistu, on n'étudiait pas la littérature corse à l'université. C'est avec ce mouvement, et la réouverture de l'Université de Corse en 1981, qu'elle est devenue une discipline à part entière.",
+      "explication_co": "Nanzu à u Riacquistu, a literatura corsa ùn era micca studiata à l'università. Cù 'ssu muvimentu è a riapertura di l'Università di Corsica in u 1981, hè duvintata una disciplina da per ella.",
+      "reponses_co": [
+        "L'astrunumia",
+        "A literatura corsa",
+        "A medicina",
+        "A geografia"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "hè dinò l'affare di",
+        "trad_fr": "c'est aussi l'affaire de"
+      },
+      {
+        "co": "anu decisu di",
+        "trad_fr": "ils ont décidé de"
+      },
+      {
+        "co": "epica",
+        "trad_fr": "époque"
+      },
+      {
+        "co": "avia pigliatu",
+        "trad_fr": "il avait pris (de piglià)"
+      },
+      {
+        "co": "piazza",
+        "trad_fr": "place"
+      },
+      {
+        "co": "di più in più",
+        "trad_fr": "de plus en plus"
+      },
+      {
+        "co": "pezzi di teatru",
+        "trad_fr": "pièces de théâtre"
+      },
+      {
+        "co": "lingua materna",
+        "trad_fr": "langue maternelle"
+      },
+      {
+        "co": "riaperta",
+        "trad_fr": "rouverte (de riapre)"
+      },
+      {
+        "co": "per a prima volta",
+        "trad_fr": "pour la première fois"
+      },
+      {
+        "co": "da per ella",
+        "trad_fr": "à part entière, par elle-même"
+      },
+      {
+        "co": "decine",
+        "trad_fr": "dizaines"
+      },
+      {
+        "co": "publicheghjanu",
+        "trad_fr": "ils publient (verbes en -eghj-)"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les connecteurs et conjonctions avancés",
+      "explication_fr": "Les conjonctions de subordination (Cunghjunzioni di subordinazione) introduisent une proposition subordonnée, dans un registre soutenu. Classement par valeur sémantique :\n\nTemps :\n• quandu / quande : quand : quandu s'élide en quand' devant ellu, ella (quand'ellu canta) et devient quande devant tù, no', vo' (quande tù colli)\n• prima chè / dopu chè / mentre chè / aspittendu chè, avant que / après que / pendant que / en attendant que\n\nCause :\n• perchè : parce que\n• cume : du fait que\n• postu chè : étant donné que\n• per quessa : pour cette raison\n\nBut :\n• affinchè : afin que\n\nRestriction / opposition / concession :\n• almenu chè : à moins que\n• malgratu chè : malgré que\n• benchè : bien que\n\nCondition :\n• sè / s'è : si\n• à cundizione chè : à condition que\n• casumai : au cas où\n\nComparaison :\n• cume : comme, ainsi que\n• quante : autant que\n• più chè / menu chè / peghju chè : plus que / moins que / pire que\n\nParticularité : « quandu » et « cume » sont suivies fréquemment d'une particule euphonique è quand elles sont élidées : quand'è, cum'è."
+    }
+  },
+  {
+    "id": "guerres_mondiales_173e_ri",
+    "epoque": "guerres_mondiales",
+    "titre_fr": "Le 173e RI, le Régiment des Corses",
+    "titre_co": "U 173esimu, u Regimentu di i Corsi",
+    "contenu_fr": "Formé en 1913 à Bastia, Ajaccio, Sartène et Corte, le 173e Régiment d'infanterie devient pendant la Grande Guerre le « Régiment des Corses ». Il combat en Lorraine, à Verdun, et surtout au Chemin des Dames en avril 1917, l'une des batailles les plus meurtrières du conflit. À la fin de la guerre, le drapeau du régiment porte le souvenir de 3 514 hommes tombés, l'équivalent de tout son effectif. Dans chaque village corse, un monument aux morts conserve aujourd'hui leurs noms gravés dans la pierre.",
+    "contenu_co": "<v>Furmatu</v> in u 1913 in Bastia, Aiacciu, Sartè è Corti, u 173u <v>Regimentu d'infanteria</v> <f>diventa</f> durante a Grande Guerra u « Regimentu di i Corsi ». <f>Lotta in Lorena</f>, in Verdun, è sopratuttu à u Chemin des Dames in <v>aprile</v> di u 1917, una di e battaglie e più <v>murtale</v> di u cunflittu. À a fine di a guerra, a <v>bandera</v> di u regimentu porta u <v>ricordu</v> di 3514 omi <v>cascati</v> : vale à dì, di quasi tuttu u so <v>effettivu</v>. In <v>ogni paese</v> corsu, un <v>munumentu à i morti</v> cunserva oghje i so nomi <v>incisi</v> in a petra.",
+    "age_minimum": 11,
+    "mot_corse": "trincea",
+    "traduction_mot": "tranchée",
+    "bonus_fps": 150.0,
+    "quiz": {
+      "question_fr": "Comment était surnommé le 173e Régiment d'infanterie, formé en Corse en 1913 ?",
+      "question_co": "Cumu era cugnumatu u 173esimu Regimentu d'infanteria, furmatu in Corsica in u 1913 ?",
+      "reponses": [
+        "Le Régiment des Maures",
+        "Le Régiment des Corses",
+        "Le Régiment de Paoli",
+        "Le Régiment du Cintu"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "Le 173e RI était appelé « le Régiment des Corses » car il fut formé en 1913 à partir de conscrits insulaires des quatre villes principales : Bastia, Ajaccio, Sartène et Corte. Engagé dès août 1914, il perdit 3 514 hommes pendant la Première Guerre mondiale, un chiffre proche de son effectif total. La saignée porta un coup sévère à l'économie insulaire qui manqua de main-d'œuvre.",
+      "explication_co": "U 173esimu RI era chjamatu « u Rigimentu di i Corsi » perchè fù furmatu in u 1913 da cuscriti isulani di e quattru cità principale : Bastia, Aiacciu, Sartè è Corti. Ingagiatu dapoi aostu di u 1914, perse 3 514 omi durante a Prima Guerra Mundiale, un ciffru vicinu à u so effettivu tutale. Sta disgrazia purtò un colpu aspru à l'ecunumia isulana chì mancò di manu d'opera.",
+      "reponses_co": [
+        "U Rigimentu di i Mori",
+        "U Rigimentu di i Corsi",
+        "U Rigimentu di Paoli",
+        "U Rigimentu di u Cintu"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "Furmatu",
+        "trad_fr": "formé (de furmà)"
+      },
+      {
+        "co": "Regimentu d'infanteria",
+        "trad_fr": "régiment d'infanterie"
+      },
+      {
+        "co": "Lotta",
+        "trad_fr": "il combat (de luttà, lutter)"
+      },
+      {
+        "co": "aprile",
+        "trad_fr": "avril"
+      },
+      {
+        "co": "murtale",
+        "trad_fr": "meurtrières"
+      },
+      {
+        "co": "bandera",
+        "trad_fr": "drapeau"
+      },
+      {
+        "co": "ricordu",
+        "trad_fr": "souvenir"
+      },
+      {
+        "co": "cascati",
+        "trad_fr": "tombés (de cascà, tomber)"
+      },
+      {
+        "co": "effettivu",
+        "trad_fr": "effectif (les hommes du régiment)"
+      },
+      {
+        "co": "ogni paese",
+        "trad_fr": "chaque village"
+      },
+      {
+        "co": "munumentu à i morti",
+        "trad_fr": "monument aux morts"
+      },
+      {
+        "co": "incisi",
+        "trad_fr": "gravés"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les verbes en -à au présent",
+      "explication_fr": "Les verbes en -à (verbi in -à) constituent la classe la plus nombreuse du corse, équivalente du 1ᵉʳ groupe français en -er. Conjugaison au présent de l'indicatif (exemple avec cantà = chanter) :\n• eiu cantu : je chante\n• tù canti : tu chantes\n• ellu / ella canta : il / elle chante\n• noi cantemu : nous chantons\n• voi cantate : vous chantez\n• elli / elle cantanu : ils / elles chantent\n\nQuelques verbes courants de cette classe : cantà, parlà, manghjà, travaglià, lottà, purtà, cunservà, traversà, scappà."
+    }
+  },
+  {
+    "id": "guerres_mondiales_machja",
+    "epoque": "guerres_mondiales",
+    "titre_fr": "L'occupation et la machja",
+    "titre_co": "L'uccupazione è a machja",
+    "contenu_fr": "Après la défaite de 1940, la Corse devient un enjeu stratégique en Méditerranée. En novembre 1942, l'Italie de Mussolini débarque 80 000 soldats sur l'île, qui compte alors 200 000 habitants, presque un occupant pour deux Corses. En juin 1943, 14 000 Allemands de la brigade SS Reichsführer les rejoignent. Dans les broussailles denses de l'arrière-pays (a machja), la résistance corse s'organise en secret. Le sous-marin Casabianca, parti d'Alger, débarque clandestinement armes et agents de renseignement. « Piglià a machja » (prendre le maquis) devient l'expression du choix de la lutte clandestine.",
+    "contenu_co": "Dopu à a disfatta di u 1940, a Corsica diventa un <v>postu strategicu</v> in u Mediterraniu. Di nuvembre di u 1942, l'Italia di Mussolini <v>sbarca</v> 80.000 <v>suldati</v> in l'isula, chì conta tandu 200.000 abitanti, quasi un occupante per dui Corsi. Di <v>ghjugnu</v> di u 1943, 14.000 Alemani di a brigata SS Reichsführer i <v>raghjunghjenu</v>. In a <v>machja</v> <v>zeppa</v> di l'<v>internu</v>, a resistenza corsa s'urganizeghja <v>in sicretu</v>. U <v>sottumarinu</v> Casabianca, <f>partutu d'Algeri</f>, sbarca clandestinamente arme è agenti d'infurmazione. « <v>Piglià a machja</v> » diventa a spressione <v>sputica</v> di a lotta clandestina.",
+    "age_minimum": 11,
+    "mot_corse": "machja",
+    "traduction_mot": "maquis",
+    "bonus_fps": 300.0,
+    "quiz": {
+      "question_fr": "Que signifiait l'expression « piglià a machja » en Corse pendant la Seconde Guerre mondiale ?",
+      "question_co": "Chì vulia dì a spressione « piglià a machja » in Corsica durante a Siconda Guerra Mundiale ?",
+      "reponses": [
+        "Aller à la chasse",
+        "Rejoindre la résistance clandestine",
+        "Cueillir les herbes du maquis",
+        "Partir en montagne"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "« Piglià a machja » (littéralement « prendre le maquis ») signifiait rejoindre la résistance clandestine. La machja corse, cette végétation dense de chênes verts, cistes, romarins et arbousiers qui couvre les collines, cachait les combattants. Avant 1943, l'expression désignait déjà ceux qui fuyaient une vendetta ou résistaient aux autorités étrangères. La 2nde Guerre mondiale n'a fait que renouveler une longue tradition insulaire. Le mot a essaimé dans toute la France : « le maquis » est devenu partout un synonyme de Résistance.",
+      "explication_co": "« Piglià a machja » significava raghjunghje a resistenza clandestina. A machja corsa, sta vegetazione densa di leccie, muchji, rosmarinu è albitri chì copre e culline, piattava i cumbattenti. Nanzu à u 1943, a spressione designava digià quelli chì fughjianu una vindetta o resistianu à l'autorità strangera. A Siconda Guerra Mundiale ùn hà fattu chè rinnuvellà una longa tradizione isulana. A parolla s'hè sparta in a Francia sana : « le maquis » hè duvintatu inghjilocu un sinonimu di Resistenza.",
+      "reponses_co": [
+        "Andà à caccighjà",
+        "Entre inde a resistenza clandestina",
+        "Coglie l'erbe di a machja",
+        "Parte in muntagna"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "postu strategicu",
+        "trad_fr": "enjeu stratégique"
+      },
+      {
+        "co": "sbarca",
+        "trad_fr": "elle débarque (de sbarcà)"
+      },
+      {
+        "co": "suldati",
+        "trad_fr": "soldats"
+      },
+      {
+        "co": "ghjugnu",
+        "trad_fr": "juin"
+      },
+      {
+        "co": "raghjunghjenu",
+        "trad_fr": "ils les rejoignent (de raghjunghje)"
+      },
+      {
+        "co": "machja",
+        "trad_fr": "maquis, broussaille"
+      },
+      {
+        "co": "zeppa",
+        "trad_fr": "dense, épaisse"
+      },
+      {
+        "co": "internu",
+        "trad_fr": "arrière-pays, intérieur"
+      },
+      {
+        "co": "in sicretu",
+        "trad_fr": "en secret"
+      },
+      {
+        "co": "sottumarinu",
+        "trad_fr": "sous-marin"
+      },
+      {
+        "co": "Piglià a machja",
+        "trad_fr": "prendre le maquis"
+      },
+      {
+        "co": "sputica",
+        "trad_fr": "propre, authentique"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Le participe passé adjectival",
+      "explication_fr": "En corse, on emploie le terme « forme adjective » (forma aghjettiva) pour désigner le participe passé. Quand cette forme adjective qualifie un nom sans auxiliaire (donc en tant qu'adjectif), elle s'accorde en genre et en nombre avec ce nom :\n• masc. sing. : -atu / -utu / -itu (un suldatu sbarcatu = un soldat débarqué)\n• fém. sing. : -ata / -uta / -ita (una nave sbarcata = un navire débarqué)\n• masc. plur. : -ati / -uti / -iti (i suldati sbarcati = les soldats débarqués)\n• fém. plur. : -ate / -ute / -ite (e nave sbarcate = les navires débarqués)\n\nLes terminaisons varient selon la classe du verbe : -à → -atu, -e → -utu, -ì → -itu.\n\nExemples : una buttiglia viutata (une bouteille vidée), un travagliu compiu (un travail achevé), i capelli tagliati (les cheveux coupés).\n\nNote : avec l'auxiliaire « avè » au passé composé, en revanche, la forme adjective ne s'accorde généralement pas (cas distinct, voir « le passé composé »)."
+    }
+  },
+  {
+    "id": "guerres_mondiales_liberation",
+    "epoque": "guerres_mondiales",
+    "titre_fr": "La Libération : 4 octobre 1943",
+    "titre_co": "A Liberazione : u 4 d'Ottobre di u 1943",
+    "contenu_fr": "Le 9 septembre 1943, le Front National corse déclenche l'insurrection. Pendant trois semaines, résistants insulaires, Bataillon de Choc débarqué d'Alger par le sous-marin Casabianca, et goumiers marocains du 2e Groupe de Tabors livrent une bataille acharnée aux Allemands en retraite. La bataille décisive se joue au col de Tighjime, qui domine Bastia. Le 2 octobre, malgré l'aviation et l'artillerie ennemies, les goumiers emportent la position au prix de leur sang, près de 80 morts. Bastia est libérée le 4 octobre 1943 : la Corse devient le premier département français libéré, neuf mois avant le Débarquement de Normandie, et échappe ainsi aux massacres SS qui frapperont plus tard Oradour-sur-Glane et tant d'autres villages. Aujourd'hui, le canon allemand abandonné au col, devenu « col des Goumiers », rappelle ce sacrifice.",
+    "contenu_co": "U 9 di settembre di u 1943, u Fronte Naziunale corsu <v>face parte</v> l'insurrezzione. Durante trè <v>settimane</v>, resistenti isulani, Battaglione di Choc <v>sbarcatu</v> da Algeri da u sottumarinu Casabianca, è goumiers maruccani di u 2u Gruppu di Tabors partecipeghjanu à una battaglia <v>accanita</v> contr'à l'Alemani <v>in ritirata</v>. A battaglia decisiva <v>si ghjoca</v> à a <v>bocca</v> di Tighjime, chì <v>supraneghja</v> Bastia. U 2 d'ottobre, malgradu l'aviazione è l'artiglieria <v>nemiche</v>, i goumiers piglianu a pusizione <v>à u prezzu di u so sangue</v>, quasi 80 morti. Bastia hè liberata u 4 d'ottobre di u 1943 : a Corsica diventa u primu dipartimentu francese liberatu, <v>nove mesi</v> nanzu à u Sbarcu di Nurmandia. <f>Tandu</f> a Corsica <v>si franca di</v> i <v>stermini</v> SS ch'anu da culpisce <f>più tardi</f> Oradour-sur-Glane è tant'altri paesi. Oghje, u cannone <v>alemanu</v> abbandunatu à Tighjime, duvintata « bocca di i Goumiers », <v>ramenta</v> issu sacrifiziu.",
+    "age_minimum": 11,
+    "mot_corse": "liberazione",
+    "traduction_mot": "libération",
+    "bonus_fps": 500.0,
+    "quiz": {
+      "question_fr": "Quels combattants ont gagné la bataille du col de Tighjime le 2 octobre 1943, ouvrant la voie à la libération de Bastia ?",
+      "question_co": "Chì cumbattenti anu vintu a battaglia di a bocca di Tighjime u 2 d'ottobre di u 1943, aprendu a strada à la liberazione di Bastia ?",
+      "reponses": [
+        "Les soldats américains",
+        "Les parachutistes anglais",
+        "Les goumiers marocains",
+        "Les chasseurs alpins"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "Les goumiers du 2e Groupe de Tabors marocains, sous les ordres du lieutenant-colonel Boyer de Latour, emportèrent le col de Tighjime au prix de près de 80 morts en deux jours. Le 4 octobre 1943, ils défilèrent dans Bastia libérée. Le col de Tighjime est lié pour toujours aux goumiers et un canon allemand abandonné rappelle leur sacrifice. Ils ont permis à la Corse d'être ainsi le premier département français libéré.",
+      "explication_co": "I « goumiers » di u 2u Gruppu di Tabori maruccani, sottu à l'ordini di u tenente-culunellu Boyer de Latour, piglionu a bocca di Tighjime à prezzu di circa 80 morti in dui ghjorni. U 4 d'ottobre di u 1943, sfilonu in Bastia liberata. A bocca di Tighjime hè liata pè sempre à i \"goumiers\" è un cannone alemanu abbandunatu ci ramenta u so sacrifiziu. Anu permessu chì Corsica fussi tandu u primu dipartimentu francese liberatu.",
+      "reponses_co": [
+        "I suldati americani",
+        "I paracadutisti inglesi",
+        "I goumiers maruccani",
+        "I cacciadori alpini"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "face parte",
+        "trad_fr": "il fait partir, il déclenche"
+      },
+      {
+        "co": "settimane",
+        "trad_fr": "semaines"
+      },
+      {
+        "co": "sbarcatu",
+        "trad_fr": "débarqué (de sbarcà)"
+      },
+      {
+        "co": "accanita",
+        "trad_fr": "acharnée"
+      },
+      {
+        "co": "in ritirata",
+        "trad_fr": "en retraite"
+      },
+      {
+        "co": "si ghjoca",
+        "trad_fr": "elle se joue (de ghjucà)"
+      },
+      {
+        "co": "bocca",
+        "trad_fr": "col (de montagne)"
+      },
+      {
+        "co": "supraneghja",
+        "trad_fr": "elle domine (verbes en -eghj-)"
+      },
+      {
+        "co": "nemiche",
+        "trad_fr": "ennemies"
+      },
+      {
+        "co": "à u prezzu di u so sangue",
+        "trad_fr": "au prix de leur sang"
+      },
+      {
+        "co": "nove mesi",
+        "trad_fr": "neuf mois"
+      },
+      {
+        "co": "si franca di",
+        "trad_fr": "elle échappe à (de francà si)"
+      },
+      {
+        "co": "stermini",
+        "trad_fr": "massacres, exterminations"
+      },
+      {
+        "co": "alemanu",
+        "trad_fr": "allemand"
+      },
+      {
+        "co": "ramenta",
+        "trad_fr": "il rappelle (de ramintà)"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "L'expression du temps",
+      "explication_fr": "Le corse exprime le temps par divers adverbes et adjectifs numéraux.\n\nAdverbes de temps (Avverbii di tempu) :\n• Repères ponctuels : oghje (aujourd'hui), eri / erimane / innanz'à eri (hier / hier matin / avant-hier), dumane (demain), avà = avale (maintenant), tandu (alors, à ce moment-là), oramai (désormais)\n• Antériorité / postériorité : prima (avant), prima di (avant de), innanzu (avant), dopu (après, ensuite), poi / eppoi (puis / et puis)\n• Durée / fréquence : sempre (toujours), spessu = suvente (souvent), dighjà (déjà), tardi (tard), prestu (tôt, vite)\n\nAdjectifs numéraux cardinaux : unu, dui, trè, quattru, cinque, sei, sette, ottu, nove, dece, centu, mille.\n\nAdjectifs numéraux ordinaux : u primu (1ᵉʳ), u sicondu (2ᵉ), u terzu (3ᵉ), u quartu (4ᵉ), u quintu (5ᵉ), u sestu (6ᵉ), u settimu (7ᵉ), l'ottavu (8ᵉ), u nonu (9ᵉ), u decimu (10ᵉ) ; ensuite, le suffixe -esimu s'ajoute au cardinal privé de sa voyelle finale : ondicesimu (11ᵉ)…\nL'usage admet aussi les formes en -esimu dès le quatrième ou le cinquième.\nIls s'accordent en genre et en nombre : a prima volta, e terze classe."
+    }
+  },
+  {
+    "id": "banque_saint_georges",
+    "epoque": "resistenza",
+    "titre_fr": "La Banque de Saint-Georges et les tours génoises",
+    "titre_co": "A Banca di San Ghjorghju è e torre genuvese",
+    "contenu_fr": "En 1453, Gênes confie l'administration de la Corse à la Banque de Saint-Georges, une institution financière puissante. Pour protéger l'île des raids barbaresques venus d'Afrique du Nord et défendre ses intérêts commerciaux, la Banque fait construire un réseau spectaculaire de plus de 90 tours littorales en pierre, sentinelles rondes ou carrées plantées sur les caps et les promontoires. Les habitants paient pour leur construction et leur entretien, et c'est un guetteur (le torrigianu) qui veille jour et nuit, prêt à allumer un feu d'alarme pour prévenir les villages.",
+    "contenu_co": "In u 1453, Genuva <v>cunfida</v> l'amministrazione di a Corsica à a Banca di San Ghjorghju, un'istituzione finanziaria putente. Per prutege l'isula da l'<v>incursione barbaresche</v> venute d'Africa di u Nordu è difende i so interessi cummerciali, a Banca <v>face custruisce</v> una <v>reta</v> impressiunante di più di 90 <v>torre liturale</v> di petra : <f>sintinelle tonde o quadrate</f> poste nant'à e coste è e <v>tozze</v>. L'abitanti <v>paganu</v> per a so custruzzione è u so <v>mantenimentu</v>, ed hè un guardianu (u <v>torrigianu</v>) chì <v>veghja</v> ghjornu è notte, prontu à <v>accende</v> un focu d'alarma da <v>privene</v> i paesi.",
+    "age_minimum": 10,
+    "mot_corse": "torre",
+    "traduction_mot": "tours",
+    "bonus_fps": 200.0,
+    "quiz": {
+      "question_fr": "Combien de tours littorales la Banque de Saint-Georges a-t-elle fait construire en Corse aux XVIe-XVIIe siècles ?",
+      "question_co": "Quante torre liturale hà fattu custruisce a Banca di San Ghjorghju in Corsica à i seculi XVI-XVII ?",
+      "reponses": [
+        "Une trentaine",
+        "Une cinquantaine",
+        "Plus de 90",
+        "Plus de 200"
+      ],
+      "bonne_reponse": 2,
+      "explication_fr": "Plus de 90 tours littorales ont été construites par la Banque de Saint-Georges entre 1530 et 1620. La plupart sont encore visibles aujourd'hui le long du littoral corse (Capu Russu, Erbalunga, Senetosa) et constituent un des éléments les plus remarquables du patrimoine insulaire.",
+      "explication_co": "Più di 90 torre liturale sò state custruite da a Banca di San Ghjorghju trà u 1530 è u 1620. A maiò parte si ponu sempre vede oghje longu u liturale corsu (Capu Rossu, Erbalunga, Senetosa) è custituiscenu unu di l'elementi più rimarchevuli di u patrimoniu isulanu.",
+      "reponses_co": [
+        "Una trentina",
+        "Una cinquantina",
+        "Più di 90",
+        "Più di 200"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "cunfida",
+        "trad_fr": "elle confie (de cunfidà)"
+      },
+      {
+        "co": "incursione barbaresche",
+        "trad_fr": "raids barbaresques"
+      },
+      {
+        "co": "face custruisce",
+        "trad_fr": "elle fait construire"
+      },
+      {
+        "co": "reta",
+        "trad_fr": "réseau"
+      },
+      {
+        "co": "torre liturale",
+        "trad_fr": "tours littorales"
+      },
+      {
+        "co": "sintinelle",
+        "trad_fr": "sentinelles"
+      },
+      {
+        "co": "tonde",
+        "trad_fr": "rondes (de tondu)"
+      },
+      {
+        "co": "tozze",
+        "trad_fr": "promontoires, éperons rocheux"
+      },
+      {
+        "co": "paganu",
+        "trad_fr": "ils paient (de pagà)"
+      },
+      {
+        "co": "mantenimentu",
+        "trad_fr": "entretien"
+      },
+      {
+        "co": "torrigianu",
+        "trad_fr": "guetteur de la tour"
+      },
+      {
+        "co": "veghja",
+        "trad_fr": "il veille (de vighjà)"
+      },
+      {
+        "co": "accende",
+        "trad_fr": "allumer"
+      },
+      {
+        "co": "privene",
+        "trad_fr": "prévenir, avertir"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Connecteurs logiques simples",
+      "explication_fr": "Les conjonctions de coordination (Cunghjunzioni di coordinazione) unissent deux mots ou deux propositions de même nature, dans un registre élémentaire. Inventaire :\n\n• è : et (garde sa forme devant voyelle : a mela è a pera)\n• eppoi : et puis\n• nè... nè... : ni... ni... (nè stasera nè dumane = ni ce soir ni demain)\n• o : ou\n• ora..., ora : tantôt..., tantôt\n• sia..., sia : soit..., soit\n• ma : mais\n• chì : car, parce que (introduit une cause)\n• dunque : donc\n• eppuru : et pourtant\n\nNote orthographique importante : « o » et « ma » sont les seules conjonctions monosyllabiques NON accentuées en corse. Contrairement à à, è, hè, elles n'ont pas d'homophone dont il faudrait les distinguer : elles ne s'écrivent donc jamais « ò » ni « mà ».\n\nNote orthographique sur « è » : la conjonction « et » porte un accent grave (l'aletta) pour la distinguer de « hè » (verbe être) et de « e » (article pluriel féminin)."
+    }
+  },
+  {
+    "id": "sampieru_corsu",
+    "epoque": "resistenza",
+    "titre_fr": "Sampieru Corsu, le révolté",
+    "titre_co": "Sampieru Corsu, u rivultatu",
+    "contenu_fr": "Né en 1498 à Bastelica, Sampieru Corsu devient l'un des meilleurs soldats de son temps : il sert sous François Ier et reçoit en 1547 le grade de colonel des bandes corses. Aujourd'hui encore, il est surnommé « le plus corse des Corses ». En 1564, il revient en Corse pour soulever l'île contre Gênes et mène six années de guerre sans relâche. Mais son destin est marqué par un drame : en 1563, il avait tué sa propre épouse Vannina d'Ornano, accusée d'avoir voulu négocier avec Gênes en son absence. Les frères de Vannina, les Ornano, jurent alors vengeance et finiront par l'assassiner en 1567 dans une embuscade près d'Eccica. Sa figure devient le grand symbole de la résistance corse, mais aussi celui de ses contradictions tragiques.",
+    "contenu_co": "Natu in u 1498 in Bastelica, Sampieru Corsu diventa unu di i <v>suldati più bravi</v> <f>di u so tempu</f> : <v>serve sott'à</v> Francescu Imu è riceve in u 1547 u <v>gradu di culunellu</v> di e bande corse. Oghje sempre, hè cugnumatu « <v>u più corsu di i Corsi</v> ». In u 1564, <v>volta</v> in l'isula per <v>sullevà la</v> è cunduce sei anni di guerra. Ma u so <v>destinu</v> hè marcatu da un drama : in u 1563, <v>avia tombu</v> <f>a so propria moglia</f> Vannina d'Ornano, accusata d'avè vulsutu neguzià cù Genuva in a so assenza. I <v>fratelli</v> di Vannina, l'Ornano, <v>ghjuranu</v> tandu <v>vindetta</v> è l'anu da assassinà in u 1567 in un'<v>imbuscata</v> vicin'à Eccica. A so figura diventa u gran' simbulu di a resistenza corsa, ma dinù quellu di e so cuntradizzione tragiche.",
+    "age_minimum": 11,
+    "mot_corse": "rivolta",
+    "traduction_mot": "révolte",
+    "bonus_fps": 220.0,
+    "quiz": {
+      "question_fr": "Où est né Sampieru Corsu ?",
+      "question_co": "Induve hè ch'ellu hè natu Sampieru Corsu ?",
+      "reponses": [
+        "Bastelica",
+        "Alando",
+        "Oletta",
+        "Bastia"
+      ],
+      "bonne_reponse": 0,
+      "explication_fr": "Sampieru Corsu est né en 1498 à Bastelica. Aujourd'hui encore, on le surnomme « le plus corse des Corses ».",
+      "explication_co": "Sampieru Corsu hè natu in u 1498 in Bastelica. Oghje sempre hè cugnumatu « u più corsu di i Corsi ».",
+      "reponses_co": [
+        "Bastelica",
+        "Alandu",
+        "Oletta",
+        "Bastia"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "suldati più bravi",
+        "trad_fr": "les meilleurs soldats"
+      },
+      {
+        "co": "serve sott'à",
+        "trad_fr": "il sert sous"
+      },
+      {
+        "co": "gradu di culunellu",
+        "trad_fr": "grade de colonel"
+      },
+      {
+        "co": "u più corsu di i Corsi",
+        "trad_fr": "le plus corse des Corses"
+      },
+      {
+        "co": "volta",
+        "trad_fr": "il revient (de vultà, revenir)"
+      },
+      {
+        "co": "sullevà la",
+        "trad_fr": "la soulever (pronom enclitique détaché)"
+      },
+      {
+        "co": "destinu",
+        "trad_fr": "destin"
+      },
+      {
+        "co": "avia tombu",
+        "trad_fr": "il avait tué (de tumbà)"
+      },
+      {
+        "co": "moglia",
+        "trad_fr": "épouse, femme"
+      },
+      {
+        "co": "fratelli",
+        "trad_fr": "frères"
+      },
+      {
+        "co": "ghjuranu",
+        "trad_fr": "ils jurent (de ghjurà)"
+      },
+      {
+        "co": "vindetta",
+        "trad_fr": "vendetta, vengeance"
+      },
+      {
+        "co": "imbuscata",
+        "trad_fr": "embuscade"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Les adjectifs possessifs",
+      "explication_fr": "Les adjectifs possessifs (L'aghjettivi pusessivi) indiquent le possesseur du nom qu'ils accompagnent. Ils sont généralement précédés de l'article défini et s'accordent en genre et en nombre avec le nom possédé.\n\nFormes :\nAu singulier (mon, ton, son…) :\n• u / a me / mo / mio : mon / ma (formes invariables ; « me » ou « mo » s'écrivent sans apostrophe)\n• u / a to : ton / ta\n• u / a so : son / sa\n• u nostru / a nostra : notre\n• u vostru / a vostra : votre\n• u / a so : leur (homographe de son / sa : seul le contexte distingue)\n\nAu pluriel (mes, tes, ses…) :\n• i / e me / mo / mio : mes (invariables)\n• i / e to : tes\n• i / e so : ses\n• i nostri / e nostre : nos\n• i vostri / e vostre : vos\n• i / e so : leurs\n\nParticularités du corse :\n• Placé APRÈS le nom, l'adjectif possessif prend sa forme pleine SANS article : In famiglia meia = dans ma famille ; Ssi scarpi sò mei = ces chaussures sont à moi.\n• Pour la parenté étroite, il peut être SOUDÉ à la fin du nom : Chjama à mammata = appelle ta mère ; Induve sarà babbitu ? = où peut bien être ton père ?\n• Il peut être OMIS quand la relation va de soi : Babbu hè partutu = mon père est parti ; Aghju i pedi gonfii = j'ai les pieds enflés.\n\nÀ éviter : « i mei », « i toi » sont des italianismes ; le corse standard utilise « i mo », « i to »."
+    }
+  },
+  {
+    "id": "guerra_independenza",
+    "epoque": "resistenza",
+    "titre_fr": "La guerre d'indépendance corse (1729-1755)",
+    "titre_co": "A guerra d'indipendenza corsa (1729-1755)",
+    "contenu_fr": "En 1729, après une nouvelle hausse d'impôts décidée par Gênes, le peuple corse se révolte. La guerre durera 26 ans. En 1736, un aventurier westphalien, Théodore de Neuhoff, est couronné roi de Corse à Alesani, un royaume qui ne durera que quelques mois mais qui inscrit l'idée d'indépendance dans les esprits. Après lui, Jean-Pierre Gaffory puis Giacinto Paoli, le père de Pascal, organisent la résistance. En 1755, Pascal Paoli est élu général de la Nation : la Corse devient la première République démocratique d'Europe moderne.",
+    "contenu_co": "In u 1729, dopu à una nova <v>crescita</v> di <v>tasse</v> decisa da Genuva, u populu corsu <v>si rivolta</v>. A guerra <f>hà da durà</f> 26 anni. In u 1736, un <v>avventurieru westfalianu</v>, Tiadoru di Neuhoff, hè <v>incurunatu</v> <v>rè di Corsica</v> in Alesani, un regnu chì <v>ùn durerà chì</v> qualchì mese ma chì scrive l'idea d'indipendenza in i <v>spiriti</v>. Dopu à ellu, Ghjuvan-Petru Gaffory eppò Ghjacintu Paoli, u <v>babbu</v> di Pasquale, <v>urganizeghjanu</v> a resistenza. In u 1755, Pasquale Paoli hè elettu generale di a Nazione : a Corsica diventa a prima Republica demucratica di l'Auropa muderna.",
+    "age_minimum": 12,
+    "mot_corse": "rè",
+    "traduction_mot": "roi",
+    "bonus_fps": 250.0,
+    "quiz": {
+      "question_fr": "Qui fut couronné roi de Corse en 1736, à Alesani ?",
+      "question_co": "Quale hè chì fù incurunatu rè di Corsica in u 1736, in Alisgiani ?",
+      "reponses": [
+        "Sampieru Corsu",
+        "Théodore de Neuhoff",
+        "Jean-Pierre Gaffory",
+        "Giacinto Paoli"
+      ],
+      "bonne_reponse": 1,
+      "explication_fr": "Théodore de Neuhoff, aventurier westphalien, est couronné roi de Corse le 15 avril 1736 dans le couvent d'Alesani. Son règne ne durera que sept mois faute de moyens militaires, mais l'épisode reste unique dans l'histoire européenne : un étranger librement choisi par les Corses comme roi indépendant face à Gênes.",
+      "explication_co": "Tiadoru di Neuhoff, avventurieru westfalianu, hè incurunatu rè di Corsica u 15 d'aprile di u 1736 in u cunventu d'Alisgiani. U so regnu hà da durà solu sette mesi per mancanza di mezi militari, ma l'episodiu ferma unicu in a storia auropea : un stranieru sceltu liberamente da i Corsi cum'è rè indipendente di pettu à Genuva.",
+      "reponses_co": [
+        "Sampieru Corsu",
+        "Tiadoru di Neuhoff",
+        "Ghjuvan Petru Gaffory",
+        "Ghjacintu Paoli"
+      ]
+    },
+    "vocab": [
+      {
+        "co": "crescita",
+        "trad_fr": "hausse, augmentation"
+      },
+      {
+        "co": "tasse",
+        "trad_fr": "impôts"
+      },
+      {
+        "co": "si rivolta",
+        "trad_fr": "il se révolte"
+      },
+      {
+        "co": "hà da durà",
+        "trad_fr": "elle va durer (litt. « elle a à durer »)"
+      },
+      {
+        "co": "avventurieru westfalianu",
+        "trad_fr": "aventurier westphalien"
+      },
+      {
+        "co": "incurunatu",
+        "trad_fr": "couronné (de incurunà)"
+      },
+      {
+        "co": "rè di Corsica",
+        "trad_fr": "roi de Corse"
+      },
+      {
+        "co": "ùn durerà chì",
+        "trad_fr": "ne durera que"
+      },
+      {
+        "co": "spiriti",
+        "trad_fr": "esprits"
+      },
+      {
+        "co": "babbu",
+        "trad_fr": "père"
+      },
+      {
+        "co": "urganizeghjanu",
+        "trad_fr": "ils organisent (verbes en -eghj-)"
+      }
+    ],
+    "fait_de_langue": {
+      "titre_fr": "Le futur proche (avè + da + infinitif)",
+      "explication_fr": "Pour exprimer une action qui va s'accomplir prochainement, le corse utilise la tournure idiomatique « avè + da + infinitif », appelée « futur immédiat » par les grammairiens (équivalent du français « aller faire ») :\n• eiu aghju da cantà : je vais chanter\n• tù ai da cantà : tu vas chanter\n• ella hà da durà : elle va durer\n• noi avemu da fà : nous allons faire\n\nParticularité du corse : cette construction sert non seulement au futur immédiat, mais aussi au futur tout court (concurrençant le futur simple synthétique « canteraghju », plus soutenu).\n\nAutres usages de « avè da » :\n• Charge de travail : Aghju da fà = J'ai à faire (de quoi faire).\n• Forme interrogative pour « devoir » : Ch'aghju da piglià ? = Que dois-je prendre ?"
+    }
+  }
+]

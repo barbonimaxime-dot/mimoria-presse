@@ -1,0 +1,2724 @@
+{
+  "sequences": [
+    {
+      "epoque": "PREHISTOIRE",
+      "mots": [
+        "isula",
+        "abitanti",
+        "petra",
+        "torre",
+        "statule",
+        "mondu",
+        "anni"
+      ],
+      "gruppi": [
+        "i primi abitanti",
+        "e statule stantare",
+        "e grande torre di petra",
+        "testimunianze affascinante",
+        "u mondu"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "La majuscule aux noms propres",
+          "explicationFr": "En corse comme en français, les noms propres — lieux, peuples, personnes — prennent une majuscule : Filitosa, i Turreani, a Corsica. Les noms communs n'en prennent pas : e statule, a petra, e torre. Attention : l'article qui précède un nom propre reste en minuscule (sauf en début de phrase) : l'isula di Corsica.",
+          "exercices": [
+            {
+              "consigneFr": "Récris en plaçant les majuscules oubliées.",
+              "items": [
+                {
+                  "enonce": "e statule di filitosa",
+                  "reponse": "e statule di Filitosa"
+                },
+                {
+                  "enonce": "i turreani",
+                  "reponse": "i Turreani"
+                },
+                {
+                  "enonce": "l'isula di corsica",
+                  "reponse": "l'isula di Corsica"
+                },
+                {
+                  "enonce": "a cità d'aleria",
+                  "reponse": "a cità d'Aleria"
+                },
+                {
+                  "enonce": "pasquale paoli è sampieru corsu",
+                  "reponse": "Pasquale Paoli è Sampieru Corsu"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Majuscule ou pas ? Réponds « iè » ou « innò », puis corrige si besoin.",
+              "items": [
+                {
+                  "enonce": "turreani",
+                  "reponse": "iè — i Turreani"
+                },
+                {
+                  "enonce": "statule",
+                  "reponse": "innò — e statule"
+                },
+                {
+                  "enonce": "filitosa",
+                  "reponse": "iè — Filitosa"
+                },
+                {
+                  "enonce": "petra",
+                  "reponse": "innò — a petra"
+                },
+                {
+                  "enonce": "corsica",
+                  "reponse": "iè — a Corsica"
+                },
+                {
+                  "enonce": "abitanti",
+                  "reponse": "innò — l'abitanti"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "L'apostrophe de l'article : l'",
+          "explicationFr": "Devant une voyelle, les articles u, a, i, e s'élident en l' avec une apostrophe, au singulier comme au pluriel : l'isula (= a isula), l'anni (= i anni), l'abitanti (= i abitanti). Devant une consonne, l'article reste entier : a petra, u mondu, e torre.",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec u, a, e ou l'.",
+              "items": [
+                {
+                  "enonce": "___ isula",
+                  "reponse": "l'isula"
+                },
+                {
+                  "enonce": "___ petra",
+                  "reponse": "a petra"
+                },
+                {
+                  "enonce": "___ mondu",
+                  "reponse": "u mondu"
+                },
+                {
+                  "enonce": "___ anni",
+                  "reponse": "l'anni"
+                },
+                {
+                  "enonce": "___ abitanti",
+                  "reponse": "l'abitanti"
+                },
+                {
+                  "enonce": "___ torre",
+                  "reponse": "e torre"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Corrige quand il le faut (certaines formes sont déjà justes).",
+              "items": [
+                {
+                  "enonce": "a isula",
+                  "reponse": "l'isula"
+                },
+                {
+                  "enonce": "u mondu",
+                  "reponse": "u mondu — ghjusta"
+                },
+                {
+                  "enonce": "i anni",
+                  "reponse": "l'anni"
+                },
+                {
+                  "enonce": "e torre",
+                  "reponse": "e torre — ghjusta"
+                },
+                {
+                  "enonce": "u abitante",
+                  "reponse": "l'abitante"
+                },
+                {
+                  "enonce": "a epica",
+                  "reponse": "l'epica"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "L'accent des monosyllabes verbaux : fà, hè, sò",
+          "explicationFr": "Quelques mots verbaux d'une seule syllabe portent un accent grave qui les distingue d'autres mots : fà (faire — « 9 000 anni fà »), hè (est), sò (sont / je suis), dà (donner). Sans accent, « so » est le possessif (u so territoriu) et « fa » n'existe pas.",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec fà, hè ou sò.",
+              "items": [
+                {
+                  "enonce": "9 000 anni ___, i primi abitanti si stallavanu.",
+                  "reponse": "fà"
+                },
+                {
+                  "enonce": "Filitosa ___ in Corsica.",
+                  "reponse": "hè"
+                },
+                {
+                  "enonce": "E statule ___ di petra.",
+                  "reponse": "sò"
+                },
+                {
+                  "enonce": "Eiu ___ corsu.",
+                  "reponse": "sò"
+                },
+                {
+                  "enonce": "L'isula ___ bella.",
+                  "reponse": "hè"
+                },
+                {
+                  "enonce": "Duie mila anni ___, i Rumani eranu in Aleria.",
+                  "reponse": "fà"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Ajoute l'accent qui manque — ou écris « ghjusta » si la phrase est correcte.",
+              "items": [
+                {
+                  "enonce": "9 000 anni fa",
+                  "reponse": "9 000 anni fà"
+                },
+                {
+                  "enonce": "E torre so grande.",
+                  "reponse": "E torre sò grande."
+                },
+                {
+                  "enonce": "Una statula di petra.",
+                  "reponse": "ghjusta"
+                },
+                {
+                  "enonce": "L'isula he bella.",
+                  "reponse": "L'isula hè bella."
+                },
+                {
+                  "enonce": "I primi abitanti so ghjunti 9 000 anni fa.",
+                  "reponse": "I primi abitanti sò ghjunti 9 000 anni fà."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "île",
+          "habitants",
+          "pierre",
+          "tours",
+          "statues",
+          "monde",
+          "années"
+        ],
+        "it": [
+          "isola",
+          "abitanti",
+          "pietra",
+          "torri",
+          "statue",
+          "mondo",
+          "anni"
+        ],
+        "en": [
+          "island",
+          "inhabitants",
+          "stone",
+          "towers",
+          "statues",
+          "world",
+          "years"
+        ],
+        "es": [
+          "isla",
+          "habitantes",
+          "piedra",
+          "torres",
+          "estatuas",
+          "mundo",
+          "años"
+        ],
+        "de": [
+          "Insel",
+          "Einwohner",
+          "Stein",
+          "Türme",
+          "Statuen",
+          "Welt",
+          "Jahre"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "les premiers habitants",
+          "les statues-menhirs",
+          "les grandes tours de pierre",
+          "des témoignages fascinants",
+          "le monde"
+        ],
+        "it": [
+          "i primi abitanti",
+          "le statue-menhir",
+          "le grandi torri di pietra",
+          "testimonianze affascinanti",
+          "il mondo"
+        ],
+        "en": [
+          "the first inhabitants",
+          "the statue-menhirs",
+          "the great stone towers",
+          "fascinating remains",
+          "the world"
+        ],
+        "es": [
+          "los primeros habitantes",
+          "las estatuas-menhir",
+          "las grandes torres de piedra",
+          "testimonios fascinantes",
+          "el mundo"
+        ],
+        "de": [
+          "die ersten Bewohner",
+          "die Statuenmenhire",
+          "die großen Steintürme",
+          "faszinierende Zeugnisse",
+          "die Welt"
+        ]
+      }
+    },
+    {
+      "epoque": "ANTIQUITE",
+      "mots": [
+        "Aleria",
+        "Roma",
+        "cunquista",
+        "pruvincia",
+        "seculi",
+        "territoriu",
+        "cità"
+      ],
+      "gruppi": [
+        "a cunquista di l'isula",
+        "una pruvincia rumana",
+        "cinque seculi",
+        "u so territoriu",
+        "e so cità"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "Les noms en -à accentué, invariables au pluriel",
+          "explicationFr": "Les noms terminés par une voyelle accentuée gardent la même forme au singulier et au pluriel : a cità → e cità (« e so cità »). C'est l'article (et l'adjectif) qui marque le pluriel. Il en va de même pour les finales -ò et -ù : u pallò → i pallò, a virtù → e virtù. Les autres noms changent : u seculu → i seculi.",
+          "exercices": [
+            {
+              "consigneFr": "Mets au pluriel.",
+              "items": [
+                {
+                  "enonce": "a cità",
+                  "reponse": "e cità"
+                },
+                {
+                  "enonce": "u seculu",
+                  "reponse": "i seculi"
+                },
+                {
+                  "enonce": "a testimunianza",
+                  "reponse": "e testimunianze"
+                },
+                {
+                  "enonce": "a virtù",
+                  "reponse": "e virtù"
+                },
+                {
+                  "enonce": "a pruvincia",
+                  "reponse": "e pruvince"
+                },
+                {
+                  "enonce": "l'identità",
+                  "reponse": "l'identità"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Complète avec le mot bien orthographié.",
+              "items": [
+                {
+                  "enonce": "Roma trasformerà e so ___ (ville)",
+                  "reponse": "cità"
+                },
+                {
+                  "enonce": "una pruvincia rumana pè cinque ___ (siècles)",
+                  "reponse": "seculi"
+                },
+                {
+                  "enonce": "A Corsica hà parechje ___ (villes)",
+                  "reponse": "cità"
+                },
+                {
+                  "enonce": "una ___ rumana (province)",
+                  "reponse": "pruvincia"
+                },
+                {
+                  "enonce": "u so ___ (territoire)",
+                  "reponse": "territoriu"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "so (possessif) ou sò (verbe) ?",
+          "explicationFr": "Sans accent, « so » est le possessif : u so territoriu, e so cità. Avec l'accent grave, « sò » est le verbe esse (ils sont / je suis). L'accent change complètement le sens.",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec so ou sò.",
+              "items": [
+                {
+                  "enonce": "u ___ territoriu",
+                  "reponse": "so"
+                },
+                {
+                  "enonce": "e ___ cità",
+                  "reponse": "so"
+                },
+                {
+                  "enonce": "E cità ___ rumane.",
+                  "reponse": "sò"
+                },
+                {
+                  "enonce": "I Rumani ___ ghjunti in Aleria.",
+                  "reponse": "sò"
+                },
+                {
+                  "enonce": "u ___ imperu",
+                  "reponse": "so"
+                },
+                {
+                  "enonce": "E torre ___ alte.",
+                  "reponse": "sò"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Corrige l'accent quand il le faut.",
+              "items": [
+                {
+                  "enonce": "u sò territoriu",
+                  "reponse": "u so territoriu"
+                },
+                {
+                  "enonce": "e cità so antiche",
+                  "reponse": "e cità sò antiche"
+                },
+                {
+                  "enonce": "e so cità",
+                  "reponse": "e so cità — ghjusta"
+                },
+                {
+                  "enonce": "i sò abitanti",
+                  "reponse": "i so abitanti"
+                },
+                {
+                  "enonce": "Elli so rumani.",
+                  "reponse": "Elli sò rumani."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "di ou da ?",
+          "explicationFr": "« di » exprime l'appartenance ou l'origine : a cunquista di l'isula, una pruvincia di Roma. « da » exprime le point de départ (da Aleria à Roma), celui qui fait l'action, ou ce qui reste à faire : chì anu da trasfurmà (« qu'ils vont transformer »). Les deux se prononcent presque pareil : c'est l'orthographe qui distingue.",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec di ou da.",
+              "items": [
+                {
+                  "enonce": "a cunquista ___ l'isula",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "anu ___ trasfurmà u territoriu",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "una pruvincia ___ Roma",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "Vene ___ Roma.",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "u territoriu ___ i Corsi",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "Parte ___ Aleria.",
+                  "reponse": "da"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Choisis la bonne forme.",
+              "items": [
+                {
+                  "enonce": "a cunquista (di / da) l'isula",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "anu (di / da) trasfurmà u territoriu",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "(di / da) Aleria à Roma",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "u vinu (di / da) Corsica",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "cinque seculi (di / da) pace",
+                  "reponse": "di"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "Aléria",
+          "Rome",
+          "conquête",
+          "province",
+          "siècles",
+          "territoire",
+          "cités"
+        ],
+        "it": [
+          "Aleria",
+          "Roma",
+          "conquista",
+          "provincia",
+          "secoli",
+          "territorio",
+          "città"
+        ],
+        "en": [
+          "Aleria",
+          "Rome",
+          "conquest",
+          "province",
+          "centuries",
+          "territory",
+          "cities"
+        ],
+        "es": [
+          "Aleria",
+          "Roma",
+          "conquista",
+          "provincia",
+          "siglos",
+          "territorio",
+          "ciudades"
+        ],
+        "de": [
+          "Aleria",
+          "Rom",
+          "Eroberung",
+          "Provinz",
+          "Jahrhunderte",
+          "Gebiet",
+          "Städte"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "la conquête de l'île",
+          "une province romaine",
+          "cinq siècles",
+          "son territoire",
+          "ses cités"
+        ],
+        "it": [
+          "la conquista dell'isola",
+          "una provincia romana",
+          "cinque secoli",
+          "il suo territorio",
+          "le sue città"
+        ],
+        "en": [
+          "the conquest of the island",
+          "a Roman province",
+          "five centuries",
+          "its territory",
+          "its cities"
+        ],
+        "es": [
+          "la conquista de la isla",
+          "una provincia romana",
+          "cinco siglos",
+          "su territorio",
+          "sus ciudades"
+        ],
+        "de": [
+          "die Eroberung der Insel",
+          "eine römische Provinz",
+          "fünf Jahrhunderte",
+          "sein Gebiet",
+          "seine Städte"
+        ]
+      }
+    },
+    {
+      "epoque": "MOYEN_AGE",
+      "mots": [
+        "chjese",
+        "torre",
+        "pirati",
+        "seculi",
+        "Pisani",
+        "Genuvesi"
+      ],
+      "gruppi": [
+        "chjese rumaniche meravigliose",
+        "e famose torre custiere",
+        "i pirati barbareschi",
+        "i primi è i secondi"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "Le pronom placé après l'infinitif",
+          "explicationFr": "Après un infinitif, le pronom réfléchi s'écrit APRÈS le verbe : impadrunì si (« s'emparer ») — « volenu impadrunì si di a Corsica ». Devant un verbe conjugué, il se place avant (si rivolta — on le verra à la Resistenza).",
+          "exercices": [
+            {
+              "consigneFr": "Choisis la bonne forme.",
+              "items": [
+                {
+                  "enonce": "Volenu (si impadrunì / impadrunì si) di a Corsica.",
+                  "reponse": "impadrunì si"
+                },
+                {
+                  "enonce": "Volenu (prutege si / si prutege) da i pirati.",
+                  "reponse": "prutege si"
+                },
+                {
+                  "enonce": "I pirati volenu (piattà si / si piattà) in e cale.",
+                  "reponse": "piattà si"
+                },
+                {
+                  "enonce": "I Genuvesi volenu (stallà si / si stallà) in Corsica.",
+                  "reponse": "stallà si"
+                },
+                {
+                  "enonce": "Volenu (difende si / si difende) da i pirati.",
+                  "reponse": "difende si"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Récris en plaçant le pronom après l'infinitif.",
+              "items": [
+                {
+                  "enonce": "si impadrunì",
+                  "reponse": "impadrunì si"
+                },
+                {
+                  "enonce": "si prutege",
+                  "reponse": "prutege si"
+                },
+                {
+                  "enonce": "si piattà",
+                  "reponse": "piattà si"
+                },
+                {
+                  "enonce": "si stallà",
+                  "reponse": "stallà si"
+                },
+                {
+                  "enonce": "si difende",
+                  "reponse": "difende si"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "Le h qui garde le son dur : -chi, -che",
+          "explicationFr": "Pour garder le son dur de c au pluriel ou au féminin, on ajoute un h : u piratu barbarescu → i pirati barbareschi ; a chjesa rumanica → e chjese rumaniche ; u locu → i lochi ; a bocca → e bocche. Sans le h, « ci / ce » se prononceraient doux. La même règle vaut pour g : a paga → e paghe.",
+          "exercices": [
+            {
+              "consigneFr": "Mets au pluriel.",
+              "items": [
+                {
+                  "enonce": "u piratu barbarescu",
+                  "reponse": "i pirati barbareschi"
+                },
+                {
+                  "enonce": "a chjesa rumanica",
+                  "reponse": "e chjese rumaniche"
+                },
+                {
+                  "enonce": "u locu",
+                  "reponse": "i lochi"
+                },
+                {
+                  "enonce": "a bocca",
+                  "reponse": "e bocche"
+                },
+                {
+                  "enonce": "u focu",
+                  "reponse": "i fochi"
+                },
+                {
+                  "enonce": "a paga",
+                  "reponse": "e paghe"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Complète avec chi, che, ghi ou ghe.",
+              "items": [
+                {
+                  "enonce": "e chjese rumani___",
+                  "reponse": "rumaniche"
+                },
+                {
+                  "enonce": "i pirati barbares___",
+                  "reponse": "barbareschi"
+                },
+                {
+                  "enonce": "i lo___ (les lieux)",
+                  "reponse": "lochi"
+                },
+                {
+                  "enonce": "e bo___ (les bouches)",
+                  "reponse": "bocche"
+                },
+                {
+                  "enonce": "e pa___ (les paies)",
+                  "reponse": "paghe"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "Peuples avec majuscule, adjectifs sans",
+          "explicationFr": "Les NOMS de peuples prennent une majuscule : i Pisani, i Genuvesi, i Turreani. Les ADJECTIFS qui en dérivent restent en minuscule : e chjese rumaniche, i pirati barbareschi, e torre custiere.",
+          "exercices": [
+            {
+              "consigneFr": "Corrige les majuscules.",
+              "items": [
+                {
+                  "enonce": "i pisani è i genuvesi",
+                  "reponse": "i Pisani è i Genuvesi"
+                },
+                {
+                  "enonce": "e chjese Rumaniche",
+                  "reponse": "e chjese rumaniche"
+                },
+                {
+                  "enonce": "i corsi",
+                  "reponse": "i Corsi"
+                },
+                {
+                  "enonce": "i pirati Barbareschi",
+                  "reponse": "i pirati barbareschi"
+                },
+                {
+                  "enonce": "i francesi",
+                  "reponse": "i Francesi"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Nom de peuple (majuscule) ou adjectif (minuscule) ? Justifie.",
+              "items": [
+                {
+                  "enonce": "pisani",
+                  "reponse": "nom de peuple — majuscule : i Pisani"
+                },
+                {
+                  "enonce": "genuvesi",
+                  "reponse": "nom de peuple — majuscule : i Genuvesi"
+                },
+                {
+                  "enonce": "rumaniche",
+                  "reponse": "adjectif — minuscule : e chjese rumaniche"
+                },
+                {
+                  "enonce": "barbareschi",
+                  "reponse": "adjectif — minuscule : i pirati barbareschi"
+                },
+                {
+                  "enonce": "custiere",
+                  "reponse": "adjectif — minuscule : e torre custiere"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "églises",
+          "tours",
+          "pirates",
+          "siècles",
+          "Pisans",
+          "Génois"
+        ],
+        "it": [
+          "chiese",
+          "torri",
+          "pirati",
+          "secoli",
+          "Pisani",
+          "Genovesi"
+        ],
+        "en": [
+          "churches",
+          "towers",
+          "pirates",
+          "centuries",
+          "Pisans",
+          "Genoese"
+        ],
+        "es": [
+          "iglesias",
+          "torres",
+          "piratas",
+          "siglos",
+          "pisanos",
+          "genoveses"
+        ],
+        "de": [
+          "Kirchen",
+          "Türme",
+          "Piraten",
+          "Jahrhunderte",
+          "Pisaner",
+          "Genuesen"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "de merveilleuses églises romanes",
+          "les fameuses tours côtières",
+          "les pirates barbaresques",
+          "les premiers et les seconds"
+        ],
+        "it": [
+          "meravigliose chiese romaniche",
+          "le famose torri costiere",
+          "i pirati barbareschi",
+          "i primi e i secondi"
+        ],
+        "en": [
+          "wonderful Romanesque churches",
+          "the famous coastal towers",
+          "the Barbary pirates",
+          "the former and the latter"
+        ],
+        "es": [
+          "maravillosas iglesias románicas",
+          "las famosas torres costeras",
+          "los piratas berberiscos",
+          "los primeros y los segundos"
+        ],
+        "de": [
+          "wunderbare romanische Kirchen",
+          "die berühmten Küstentürme",
+          "die Barbareskenpiraten",
+          "die Ersten und die Zweiten"
+        ]
+      }
+    },
+    {
+      "epoque": "RESISTENZA",
+      "mots": [
+        "Banca",
+        "rivolte",
+        "guerra",
+        "strada",
+        "rè"
+      ],
+      "gruppi": [
+        "a Banca di San Ghjorghju",
+        "rivolte permanente",
+        "a guerra d'indipendenza",
+        "a strada"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "à accentué : les bornes du temps et le destinataire",
+          "explicationFr": "La préposition « à » porte toujours l'accent grave : « Da u 1453 à u 1755 », « apre a strada à Pasquale Paoli ». Sans accent, « a » est l'article (a Banca, a guerra).",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec da ou à.",
+              "items": [
+                {
+                  "enonce": "___ u 1453 ___ u 1755",
+                  "reponse": "Da ... à"
+                },
+                {
+                  "enonce": "a guerra apre a strada ___ Pasquale Paoli",
+                  "reponse": "à"
+                },
+                {
+                  "enonce": "Da u 1729 ___ u 1769, a guerra d'indipendenza",
+                  "reponse": "à"
+                },
+                {
+                  "enonce": "Scrivu una lettera ___ babbu.",
+                  "reponse": "à"
+                },
+                {
+                  "enonce": "Andemu ___ Corti.",
+                  "reponse": "à"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Ajoute l'accent qui manque — ou écris « ghjusta » si la phrase est correcte.",
+              "items": [
+                {
+                  "enonce": "Da u 1564 a u 1736",
+                  "reponse": "Da u 1564 à u 1736"
+                },
+                {
+                  "enonce": "apre a strada a Pasquale",
+                  "reponse": "apre a strada à Pasquale"
+                },
+                {
+                  "enonce": "da u 1453 à u 1755",
+                  "reponse": "ghjusta"
+                },
+                {
+                  "enonce": "Parla a Maria.",
+                  "reponse": "Parla à Maria."
+                },
+                {
+                  "enonce": "A guerra hè finita.",
+                  "reponse": "ghjusta — a est ici l'article"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "L'élision d' — et le cas des articles",
+          "explicationFr": "« di » s'élide en d' devant la voyelle d'un nom : a guerra d'indipendenza, a cità d'Aleria. Mais devant un ARTICLE, di garde toujours sa forme entière — di u, di a, di i, di e, di l' : « una di e prime custituzione », « a cunquista di l'isula ».",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec di ou d'.",
+              "items": [
+                {
+                  "enonce": "a guerra ___ indipendenza",
+                  "reponse": "d'indipendenza"
+                },
+                {
+                  "enonce": "a Banca ___ San Ghjorghju",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "Tiadoru ___ Neuhoff",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "a cità ___ Aleria",
+                  "reponse": "d'Aleria"
+                },
+                {
+                  "enonce": "una ___ e prime custituzione",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "a cunquista ___ l'isula",
+                  "reponse": "di"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Choisis la bonne forme.",
+              "items": [
+                {
+                  "enonce": "una (di / d') e prime custituzione",
+                  "reponse": "di — jamais d'élision devant un article"
+                },
+                {
+                  "enonce": "a guerra (di / d') indipendenza",
+                  "reponse": "d'indipendenza"
+                },
+                {
+                  "enonce": "a cunquista (di / d') l'isula",
+                  "reponse": "di l'isula"
+                },
+                {
+                  "enonce": "u portu (di / d') Aleria",
+                  "reponse": "d'Aleria"
+                },
+                {
+                  "enonce": "a fine (di / d') a guerra",
+                  "reponse": "di a guerra"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "Le pronom AVANT le verbe conjugué : si rivolta",
+          "explicationFr": "Devant un verbe conjugué, le pronom réfléchi se place AVANT : Sampieru Corsu si rivolta. Après un infinitif, il se place APRÈS : impadrunì si (vu au Moyen Âge). La place du pronom fait partie de l'orthographe de la phrase.",
+          "exercices": [
+            {
+              "consigneFr": "Place le pronom « si » au bon endroit.",
+              "items": [
+                {
+                  "enonce": "Sampieru ___ rivolta ___ in u 1564.",
+                  "reponse": "Sampieru si rivolta in u 1564."
+                },
+                {
+                  "enonce": "Volenu impadrunì ___ di a Corsica.",
+                  "reponse": "Volenu impadrunì si di a Corsica."
+                },
+                {
+                  "enonce": "I Corsi ___ rivoltanu ___ contru à Genuva.",
+                  "reponse": "I Corsi si rivoltanu contru à Genuva."
+                },
+                {
+                  "enonce": "L'artisti ___ mubilizeghjanu ___.",
+                  "reponse": "L'artisti si mubilizeghjanu."
+                },
+                {
+                  "enonce": "Volenu piattà ___ in a machja.",
+                  "reponse": "Volenu piattà si in a machja."
+                }
+              ]
+            },
+            {
+              "consigneFr": "Choisis la bonne forme.",
+              "items": [
+                {
+                  "enonce": "(Si rivolta / Rivolta si) in u 1564.",
+                  "reponse": "Si rivolta"
+                },
+                {
+                  "enonce": "Volenu (si impadrunì / impadrunì si).",
+                  "reponse": "impadrunì si"
+                },
+                {
+                  "enonce": "(Si stallavanu / Stallavanu si) in e grotte.",
+                  "reponse": "Si stallavanu"
+                },
+                {
+                  "enonce": "Volenu (piattà si / si piattà).",
+                  "reponse": "piattà si"
+                },
+                {
+                  "enonce": "(Si mubilizeghjanu / Mubilizeghjanu si) per a lingua.",
+                  "reponse": "Si mubilizeghjanu"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "Banque",
+          "révoltes",
+          "guerre",
+          "route",
+          "roi"
+        ],
+        "it": [
+          "Banca",
+          "rivolte",
+          "guerra",
+          "strada",
+          "re"
+        ],
+        "en": [
+          "Bank",
+          "revolts",
+          "war",
+          "road",
+          "king"
+        ],
+        "es": [
+          "Banca",
+          "revueltas",
+          "guerra",
+          "camino",
+          "rey"
+        ],
+        "de": [
+          "Bank",
+          "Aufstände",
+          "Krieg",
+          "Straße",
+          "König"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "la Banque de Saint-Georges",
+          "des révoltes permanentes",
+          "la guerre d'indépendance",
+          "la route"
+        ],
+        "it": [
+          "la Banca di San Giorgio",
+          "rivolte permanenti",
+          "la guerra d'indipendenza",
+          "la strada"
+        ],
+        "en": [
+          "the Bank of Saint George",
+          "constant revolts",
+          "the war of independence",
+          "the road"
+        ],
+        "es": [
+          "la Banca de San Jorge",
+          "revueltas permanentes",
+          "la guerra de independencia",
+          "el camino"
+        ],
+        "de": [
+          "die Bank von Sankt Georg",
+          "ständige Aufstände",
+          "der Unabhängigkeitskrieg",
+          "die Straße"
+        ]
+      }
+    },
+    {
+      "epoque": "PASCAL_PAOLI",
+      "mots": [
+        "Republica",
+        "custituzione",
+        "patria",
+        "eroe",
+        "babbu"
+      ],
+      "gruppi": [
+        "a Republica Corsa",
+        "e prime custituzione demucratiche",
+        "U Babbu di a Patria",
+        "un eroe naziunale"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "Les noms en -zione, invariables au pluriel",
+          "explicationFr": "Les noms féminins en -zione gardent la même forme au pluriel : una custituzione → e prime custituzione. Comme pour cità, c'est l'article et l'adjectif qui portent la marque du pluriel.",
+          "exercices": [
+            {
+              "consigneFr": "Mets au pluriel.",
+              "items": [
+                {
+                  "enonce": "una custituzione",
+                  "reponse": "e custituzione"
+                },
+                {
+                  "enonce": "una nazione",
+                  "reponse": "e nazione"
+                },
+                {
+                  "enonce": "una tradizione",
+                  "reponse": "e tradizione"
+                },
+                {
+                  "enonce": "una generazione",
+                  "reponse": "e generazione"
+                },
+                {
+                  "enonce": "una rivuluzione",
+                  "reponse": "e rivuluzione"
+                },
+                {
+                  "enonce": "un'insurrezzione",
+                  "reponse": "l'insurrezzione"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Complète avec le mot bien orthographié.",
+              "items": [
+                {
+                  "enonce": "una di e prime ___ demucratiche",
+                  "reponse": "custituzione"
+                },
+                {
+                  "enonce": "Paoli scrive una ___ (constitution)",
+                  "reponse": "custituzione"
+                },
+                {
+                  "enonce": "a ___ francese (révolution)",
+                  "reponse": "Rivuluzione"
+                },
+                {
+                  "enonce": "e ___ future (générations)",
+                  "reponse": "generazione"
+                },
+                {
+                  "enonce": "l'___ di u 1943 (insurrection)",
+                  "reponse": "insurrezzione"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "La majuscule aux surnoms et titres",
+          "explicationFr": "Les surnoms historiques prennent des majuscules à chaque mot important : U Babbu di a Patria. De même pour les noms officiels : a Republica Corsa, a Banca di San Ghjorghju. Attention : les mots outils (di, a) et les noms communs voisins (a battaglia, a guerra) restent en minuscule.",
+          "exercices": [
+            {
+              "consigneFr": "Récris avec les majuscules.",
+              "items": [
+                {
+                  "enonce": "u babbu di a patria",
+                  "reponse": "U Babbu di a Patria"
+                },
+                {
+                  "enonce": "a republica corsa",
+                  "reponse": "a Republica Corsa"
+                },
+                {
+                  "enonce": "a banca di san ghjorghju",
+                  "reponse": "a Banca di San Ghjorghju"
+                },
+                {
+                  "enonce": "u regimentu di i corsi",
+                  "reponse": "u Regimentu di i Corsi"
+                },
+                {
+                  "enonce": "a grande guerra",
+                  "reponse": "a Grande Guerra"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Récris avec les majuscules qui conviennent (attention : certains mots restent en minuscule).",
+              "items": [
+                {
+                  "enonce": "u sbarcu di nurmandia",
+                  "reponse": "u Sbarcu di Nurmandia"
+                },
+                {
+                  "enonce": "a battaglia di ponte novu",
+                  "reponse": "a battaglia di Ponte Novu"
+                },
+                {
+                  "enonce": "pasquale paoli, u babbu di a patria",
+                  "reponse": "Pasquale Paoli, U Babbu di a Patria"
+                },
+                {
+                  "enonce": "u futuru imperatore di i francesi",
+                  "reponse": "u futuru Imperatore di i Francesi"
+                },
+                {
+                  "enonce": "san ghjorghju",
+                  "reponse": "San Ghjorghju"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "un devant voyelle : pas d'apostrophe au masculin",
+          "explicationFr": "Au MASCULIN, « un » ne prend jamais d'apostrophe, même devant une voyelle : un eroe, un annu, un omu. Au FÉMININ, « una » s'élide en un' devant une voyelle : un'isula (on le retravaillera à la dernière époque).",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec un ou un'.",
+              "items": [
+                {
+                  "enonce": "___ eroe naziunale",
+                  "reponse": "un eroe"
+                },
+                {
+                  "enonce": "___ annu dopu",
+                  "reponse": "un annu"
+                },
+                {
+                  "enonce": "___ isula unica",
+                  "reponse": "un'isula"
+                },
+                {
+                  "enonce": "___ omu liberu",
+                  "reponse": "un omu"
+                },
+                {
+                  "enonce": "___ epica gluriosa",
+                  "reponse": "un'epica"
+                },
+                {
+                  "enonce": "___ amica",
+                  "reponse": "un'amica"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Corrige si nécessaire.",
+              "items": [
+                {
+                  "enonce": "un' eroe",
+                  "reponse": "un eroe"
+                },
+                {
+                  "enonce": "un isula",
+                  "reponse": "un'isula"
+                },
+                {
+                  "enonce": "un eroe",
+                  "reponse": "un eroe — ghjusta"
+                },
+                {
+                  "enonce": "un' omu",
+                  "reponse": "un omu"
+                },
+                {
+                  "enonce": "un'amica",
+                  "reponse": "un'amica — ghjusta"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "République",
+          "constitution",
+          "patrie",
+          "héros",
+          "père"
+        ],
+        "it": [
+          "Repubblica",
+          "costituzione",
+          "patria",
+          "eroe",
+          "padre"
+        ],
+        "en": [
+          "Republic",
+          "constitution",
+          "homeland",
+          "hero",
+          "father"
+        ],
+        "es": [
+          "República",
+          "constitución",
+          "patria",
+          "héroe",
+          "padre"
+        ],
+        "de": [
+          "Republik",
+          "Verfassung",
+          "Vaterland",
+          "Held",
+          "Vater"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "la République corse",
+          "les premières constitutions démocratiques",
+          "le Père de la Patrie",
+          "un héros national"
+        ],
+        "it": [
+          "la Repubblica Corsa",
+          "le prime costituzioni democratiche",
+          "il Padre della Patria",
+          "un eroe nazionale"
+        ],
+        "en": [
+          "the Corsican Republic",
+          "the first democratic constitutions",
+          "the Father of the Nation",
+          "a national hero"
+        ],
+        "es": [
+          "la República Corsa",
+          "las primeras constituciones democráticas",
+          "el Padre de la Patria",
+          "un héroe nacional"
+        ],
+        "de": [
+          "die Korsische Republik",
+          "die ersten demokratischen Verfassungen",
+          "der Vater des Vaterlandes",
+          "ein Nationalheld"
+        ]
+      }
+    },
+    {
+      "epoque": "RATTACHEMENT",
+      "mots": [
+        "annu",
+        "battaglia",
+        "fine",
+        "Imperatore",
+        "Francia"
+      ],
+      "gruppi": [
+        "a battaglia di Ponte Novu",
+        "a resistenza corsa",
+        "futuru Imperatore",
+        "un annu"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "a (article) ou à (préposition) : le bilan",
+          "explicationFr": "« Genuva cede a Corsica à a Francia » : le premier a est l'article (la Corse), le à accentué est la préposition (à la France), suivi d'un nouvel article a. L'accent est la seule différence à l'écrit.",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec a ou à.",
+              "items": [
+                {
+                  "enonce": "cede ___ Corsica ___ ___ Francia",
+                  "reponse": "cede a Corsica à a Francia"
+                },
+                {
+                  "enonce": "messu fine ___ ___ resistenza corsa",
+                  "reponse": "messu fine à a resistenza corsa"
+                },
+                {
+                  "enonce": "___ battaglia di Ponte Novu",
+                  "reponse": "a battaglia"
+                },
+                {
+                  "enonce": "apre ___ strada ___ Paoli",
+                  "reponse": "apre a strada à Paoli"
+                },
+                {
+                  "enonce": "Vogliu andà ___ Bastia.",
+                  "reponse": "à"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Pour chaque phrase, dis si « a / à » est un article ou une préposition.",
+              "items": [
+                {
+                  "enonce": "A guerra hè finita.",
+                  "reponse": "article (la guerre)"
+                },
+                {
+                  "enonce": "Andemu à Corti.",
+                  "reponse": "préposition (à Corti)"
+                },
+                {
+                  "enonce": "Genuva cede a Corsica à a Francia.",
+                  "reponse": "a Corsica : article — à : préposition — a Francia : article"
+                },
+                {
+                  "enonce": "U rè dà a curona à u figliolu.",
+                  "reponse": "a curona : article — à u figliolu : préposition + article"
+                },
+                {
+                  "enonce": "A battaglia mette fine à a guerra.",
+                  "reponse": "A battaglia : article — à a guerra : préposition + article"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "da + complément d'agent",
+          "explicationFr": "« da » introduit celui qui fait l'action : a resistenza corsa cundutta da Paoli (« conduite PAR Paoli »), parlata da 120 000 persone. Ne pas confondre avec « di » (appartenance) : a battaglia di Ponte Novu.",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec di ou da.",
+              "items": [
+                {
+                  "enonce": "cundutta ___ Paoli",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "a battaglia ___ Ponte Novu",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "Imperatore ___ i Francesi",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "scritta ___ l'autore",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "occupata ___ i militanti",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "u portu ___ Bastia",
+                  "reponse": "di"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Choisis di ou da.",
+              "items": [
+                {
+                  "enonce": "parlata (di / da) 120 000 persone",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "liberata (di / da) i resistenti",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "a lingua (di / da) l'isula",
+                  "reponse": "di"
+                },
+                {
+                  "enonce": "custruita (di / da) i Pisani",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "a fine (di / da) l'Imperu",
+                  "reponse": "di"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "Écrire les années en lettres",
+          "explicationFr": "En corse, « è » sépare les CLASSES du nombre : les milliers d'un côté, tout le reste ATTACHÉ en un seul mot — mille è settecentusessantottu (1768), duie mila è centuvintisette (2127). Cas particulier : si le nombre se termine entre 1 et 19, un second « è » s'intercale avant ce dernier bloc — trè mila è quattrucent'è dodeci (3412), mille è ottucent'è quindeci (1815).",
+          "exercices": [
+            {
+              "consigneFr": "Écris l'année en lettres.",
+              "items": [
+                {
+                  "enonce": "1768",
+                  "reponse": "mille è settecentusessantottu"
+                },
+                {
+                  "enonce": "1755",
+                  "reponse": "mille è settecentucinquantacinque"
+                },
+                {
+                  "enonce": "1769 (nascita di Napuleone)",
+                  "reponse": "mille è settecentusessantanove"
+                },
+                {
+                  "enonce": "1815 (a fine di l'Imperu)",
+                  "reponse": "mille è ottucent'è quindeci"
+                },
+                {
+                  "enonce": "1943 (a liberazione di a Corsica)",
+                  "reponse": "mille è novecentuquarantatrè"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Écris l'année en chiffres.",
+              "items": [
+                {
+                  "enonce": "mille è settecentusessantottu",
+                  "reponse": "1768"
+                },
+                {
+                  "enonce": "mille è quattrucentucinquantatrè",
+                  "reponse": "1453"
+                },
+                {
+                  "enonce": "mille è cinquecentusessantaquattru",
+                  "reponse": "1564"
+                },
+                {
+                  "enonce": "duie mila è vinti",
+                  "reponse": "2020"
+                },
+                {
+                  "enonce": "mille è settecentu",
+                  "reponse": "1700"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "année",
+          "bataille",
+          "fin",
+          "Empereur",
+          "France"
+        ],
+        "it": [
+          "anno",
+          "battaglia",
+          "fine",
+          "Imperatore",
+          "Francia"
+        ],
+        "en": [
+          "year",
+          "battle",
+          "end",
+          "Emperor",
+          "France"
+        ],
+        "es": [
+          "año",
+          "batalla",
+          "fin",
+          "Emperador",
+          "Francia"
+        ],
+        "de": [
+          "Jahr",
+          "Schlacht",
+          "Ende",
+          "Kaiser",
+          "Frankreich"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "la bataille de Ponte Novu",
+          "la résistance corse",
+          "futur Empereur",
+          "une année"
+        ],
+        "it": [
+          "la battaglia di Ponte Novu",
+          "la resistenza corsa",
+          "futuro Imperatore",
+          "un anno"
+        ],
+        "en": [
+          "the battle of Ponte Novu",
+          "the Corsican resistance",
+          "future Emperor",
+          "one year"
+        ],
+        "es": [
+          "la batalla de Ponte Novu",
+          "la resistencia corsa",
+          "futuro Emperador",
+          "un año"
+        ],
+        "de": [
+          "die Schlacht von Ponte Novu",
+          "der korsische Widerstand",
+          "künftiger Kaiser",
+          "ein Jahr"
+        ]
+      }
+    },
+    {
+      "epoque": "GUERRES_MONDIALES",
+      "mots": [
+        "guerra",
+        "tributu",
+        "regimentu",
+        "omi",
+        "dipartimentu"
+      ],
+      "gruppi": [
+        "e duie guerre mundiale",
+        "u Regimentu di i Corsi",
+        "a Grande Guerra",
+        "u primu dipartimentu francese liberatu"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "dui / duie — trè invariable",
+          "explicationFr": "Le numéral 2 s'accorde : dui au masculin (dui omi), duie au féminin (e duie guerre mundiale). Le numéral 3 est invariable : trè (à trè voci). Les autres nombres ne s'accordent pas.",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec dui ou duie.",
+              "items": [
+                {
+                  "enonce": "e ___ guerre mundiale",
+                  "reponse": "duie"
+                },
+                {
+                  "enonce": "___ omi",
+                  "reponse": "dui"
+                },
+                {
+                  "enonce": "___ torre",
+                  "reponse": "duie"
+                },
+                {
+                  "enonce": "___ seculi",
+                  "reponse": "dui"
+                },
+                {
+                  "enonce": "___ isule",
+                  "reponse": "duie"
+                },
+                {
+                  "enonce": "___ rè",
+                  "reponse": "dui"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Écris le nombre entre parenthèses en lettres.",
+              "items": [
+                {
+                  "enonce": "un cantu à (3) voci",
+                  "reponse": "trè"
+                },
+                {
+                  "enonce": "(2) guerre",
+                  "reponse": "duie"
+                },
+                {
+                  "enonce": "(2) regimenti",
+                  "reponse": "dui"
+                },
+                {
+                  "enonce": "(3) ghjorni",
+                  "reponse": "trè"
+                },
+                {
+                  "enonce": "(2) cità",
+                  "reponse": "duie"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "Les pluriels particuliers : l'omu → l'omi",
+          "explicationFr": "Certains noms ont un pluriel particulier : l'omu → l'omi (« 3 514 omi »). D'autres passent au féminin pluriel : u bracciu → e bracce, u ditu → e dite. À côté, les noms masculins en -e font régulièrement -i : u mese → i mesi (« nove mesi »).",
+          "exercices": [
+            {
+              "consigneFr": "Mets au pluriel.",
+              "items": [
+                {
+                  "enonce": "l'omu",
+                  "reponse": "l'omi"
+                },
+                {
+                  "enonce": "u mese",
+                  "reponse": "i mesi"
+                },
+                {
+                  "enonce": "a guerra",
+                  "reponse": "e guerre"
+                },
+                {
+                  "enonce": "u bracciu",
+                  "reponse": "e bracce"
+                },
+                {
+                  "enonce": "u ditu",
+                  "reponse": "e dite"
+                },
+                {
+                  "enonce": "l'ossu",
+                  "reponse": "l'osse"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Complète avec le mot bien orthographié.",
+              "items": [
+                {
+                  "enonce": "u Regimentu perde 3 514 ___ (hommes)",
+                  "reponse": "omi"
+                },
+                {
+                  "enonce": "nove ___ nanzu à u Sbarcu (mois)",
+                  "reponse": "mesi"
+                },
+                {
+                  "enonce": "e ___ di a manu (doigts)",
+                  "reponse": "dite"
+                },
+                {
+                  "enonce": "Hà a pena à e ___ (bras)",
+                  "reponse": "bracce"
+                },
+                {
+                  "enonce": "L'___ sò partuti in guerra. (hommes)",
+                  "reponse": "omi"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "Les locutions avec à : nanzu à",
+          "explicationFr": "Les locutions de temps se construisent avec la préposition à accentuée : nanzu à (avant), dopu à (après) — « nove mesi nanzu à u Sbarcu di Nurmandia ».",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec nanzu à ou dopu à.",
+              "items": [
+                {
+                  "enonce": "nove mesi ___ u Sbarcu di Nurmandia",
+                  "reponse": "nanzu à"
+                },
+                {
+                  "enonce": "U 1945 vene ___ u 1943.",
+                  "reponse": "dopu à"
+                },
+                {
+                  "enonce": "A Preistoria vene ___ l'Antichità.",
+                  "reponse": "nanzu à"
+                },
+                {
+                  "enonce": "U Medievu vene ___ l'Antichità.",
+                  "reponse": "dopu à"
+                },
+                {
+                  "enonce": "A pace vene ___ a guerra.",
+                  "reponse": "dopu à"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Choisis nanzu à ou dopu à.",
+              "items": [
+                {
+                  "enonce": "A liberazione di a Corsica vene ___ u Sbarcu di Nurmandia.",
+                  "reponse": "nanzu à"
+                },
+                {
+                  "enonce": "U 1768 vene ___ u 1769.",
+                  "reponse": "nanzu à"
+                },
+                {
+                  "enonce": "A Grande Guerra vene ___ a siconda guerra mundiale.",
+                  "reponse": "nanzu à"
+                },
+                {
+                  "enonce": "Dumane vene ___ oghje.",
+                  "reponse": "dopu à"
+                },
+                {
+                  "enonce": "Eri vene ___ oghje.",
+                  "reponse": "nanzu à"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "guerre",
+          "tribut",
+          "régiment",
+          "hommes",
+          "département"
+        ],
+        "it": [
+          "guerra",
+          "tributo",
+          "reggimento",
+          "uomini",
+          "dipartimento"
+        ],
+        "en": [
+          "war",
+          "toll",
+          "regiment",
+          "men",
+          "department"
+        ],
+        "es": [
+          "guerra",
+          "tributo",
+          "regimiento",
+          "hombres",
+          "departamento"
+        ],
+        "de": [
+          "Krieg",
+          "Blutzoll",
+          "Regiment",
+          "Männer",
+          "Departement"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "les deux guerres mondiales",
+          "le Régiment des Corses",
+          "la Grande Guerre",
+          "le premier département français libéré"
+        ],
+        "it": [
+          "le due guerre mondiali",
+          "il Reggimento dei Corsi",
+          "la Grande Guerra",
+          "il primo dipartimento francese liberato"
+        ],
+        "en": [
+          "the two world wars",
+          "the Corsican Regiment",
+          "the Great War",
+          "the first French department to be liberated"
+        ],
+        "es": [
+          "las dos guerras mundiales",
+          "el Regimiento de los Corsos",
+          "la Gran Guerra",
+          "el primer departamento francés liberado"
+        ],
+        "de": [
+          "die zwei Weltkriege",
+          "das Regiment der Korsen",
+          "der Große Krieg",
+          "das erste befreite französische Departement"
+        ]
+      }
+    },
+    {
+      "epoque": "RIACQUISTU",
+      "mots": [
+        "muvimentu",
+        "artisti",
+        "scrittori",
+        "musicanti",
+        "lingua",
+        "identità"
+      ],
+      "gruppi": [
+        "un muvimentu forte",
+        "a rinascita culturale",
+        "a lingua corsa",
+        "l'identità isulana"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "è (et) : toujours accentuée",
+          "explicationFr": "La conjonction è (et) porte toujours l'accent grave : « artisti, scrittori è musicanti », « salvà... è priservà ». Sans accent, e est l'article pluriel féminin (e torre, e statule).",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec e ou è.",
+              "items": [
+                {
+                  "enonce": "scrittori ___ musicanti",
+                  "reponse": "è"
+                },
+                {
+                  "enonce": "___ statule stantare",
+                  "reponse": "e"
+                },
+                {
+                  "enonce": "salvà a lingua ___ priservà l'identità",
+                  "reponse": "è"
+                },
+                {
+                  "enonce": "___ torre di petra",
+                  "reponse": "e"
+                },
+                {
+                  "enonce": "a lingua ___ l'identità",
+                  "reponse": "è"
+                },
+                {
+                  "enonce": "artisti ___ scrittori",
+                  "reponse": "è"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Ajoute l'accent qui manque — ou écris « ghjusta » si la phrase est correcte.",
+              "items": [
+                {
+                  "enonce": "artisti e musicanti",
+                  "reponse": "artisti è musicanti"
+                },
+                {
+                  "enonce": "salvà e priservà",
+                  "reponse": "salvà è priservà"
+                },
+                {
+                  "enonce": "e statule è e torre",
+                  "reponse": "ghjusta"
+                },
+                {
+                  "enonce": "a lingua e a cultura",
+                  "reponse": "a lingua è a cultura"
+                },
+                {
+                  "enonce": "i canti e i balli",
+                  "reponse": "i canti è i balli"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "Les verbes en -eghjà au présent",
+          "explicationFr": "Certains verbes en -à intercalent -eghj- aux personnes où l'accent tombe sur le radical (eiu, tù, ellu / ella, elli / elle) : si mubilizeghjanu (« ils se mobilisent »), amministreghjanu (vu à la Resistenza). Aux personnes noi et voi, l'accent tombe sur la terminaison : pas d'infixe (amministremu, amministrate).",
+          "exercices": [
+            {
+              "consigneFr": "Conjugue au présent, à la personne indiquée.",
+              "items": [
+                {
+                  "enonce": "mubilizà si (elli)",
+                  "reponse": "si mubilizeghjanu"
+                },
+                {
+                  "enonce": "amministrà (elli)",
+                  "reponse": "amministreghjanu"
+                },
+                {
+                  "enonce": "amministrà (ellu)",
+                  "reponse": "amministreghja"
+                },
+                {
+                  "enonce": "mubilizà si (ella)",
+                  "reponse": "si mubilizeghja"
+                },
+                {
+                  "enonce": "urganizà (elli)",
+                  "reponse": "urganizeghjanu"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Complète avec le verbe entre parenthèses au présent.",
+              "items": [
+                {
+                  "enonce": "I Genuvesi ___ a Corsica. (amministrà)",
+                  "reponse": "amministreghjanu"
+                },
+                {
+                  "enonce": "L'artisti si ___ per a lingua. (mubilizà)",
+                  "reponse": "mubilizeghjanu"
+                },
+                {
+                  "enonce": "U prufessore ___ una visita. (urganizà)",
+                  "reponse": "urganizeghja"
+                },
+                {
+                  "enonce": "Eiu ___ à mamma. (telefunà)",
+                  "reponse": "telefuneghju"
+                },
+                {
+                  "enonce": "Noi (amministremu / amministreghjemu) a cumunità.",
+                  "reponse": "amministremu — pas d'infixe à noi"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "Les noms en -ità, invariables",
+          "explicationFr": "Comme cità (Antiquité), les noms en -ità à finale accentuée sont invariables : l'identità → l'identità. Seul l'article change au pluriel.",
+          "exercices": [
+            {
+              "consigneFr": "Mets au pluriel.",
+              "items": [
+                {
+                  "enonce": "l'identità",
+                  "reponse": "l'identità"
+                },
+                {
+                  "enonce": "a cità",
+                  "reponse": "e cità"
+                },
+                {
+                  "enonce": "a sucetà",
+                  "reponse": "e sucetà"
+                },
+                {
+                  "enonce": "a cumunità",
+                  "reponse": "e cumunità"
+                },
+                {
+                  "enonce": "l'università",
+                  "reponse": "l'università"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Complète avec le mot bien orthographié.",
+              "items": [
+                {
+                  "enonce": "priservà l'___ isulana (identité)",
+                  "reponse": "identità"
+                },
+                {
+                  "enonce": "l'___ di Corti (université)",
+                  "reponse": "università"
+                },
+                {
+                  "enonce": "a ___ di u paese (communauté)",
+                  "reponse": "cumunità"
+                },
+                {
+                  "enonce": "e ___ muderne (villes)",
+                  "reponse": "cità"
+                },
+                {
+                  "enonce": "a ___ corsa (société)",
+                  "reponse": "sucetà"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "mouvement",
+          "artistes",
+          "écrivains",
+          "musiciens",
+          "langue",
+          "identité"
+        ],
+        "it": [
+          "movimento",
+          "artisti",
+          "scrittori",
+          "musicisti",
+          "lingua",
+          "identità"
+        ],
+        "en": [
+          "movement",
+          "artists",
+          "writers",
+          "musicians",
+          "language",
+          "identity"
+        ],
+        "es": [
+          "movimiento",
+          "artistas",
+          "escritores",
+          "músicos",
+          "lengua",
+          "identidad"
+        ],
+        "de": [
+          "Bewegung",
+          "Künstler",
+          "Schriftsteller",
+          "Musiker",
+          "Sprache",
+          "Identität"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "un mouvement puissant",
+          "la renaissance culturelle",
+          "la langue corse",
+          "l'identité insulaire"
+        ],
+        "it": [
+          "un movimento forte",
+          "la rinascita culturale",
+          "la lingua corsa",
+          "l'identità isolana"
+        ],
+        "en": [
+          "a powerful movement",
+          "the cultural revival",
+          "the Corsican language",
+          "the island identity"
+        ],
+        "es": [
+          "un movimiento fuerte",
+          "el renacimiento cultural",
+          "la lengua corsa",
+          "la identidad isleña"
+        ],
+        "de": [
+          "eine starke Bewegung",
+          "die kulturelle Wiedergeburt",
+          "die korsische Sprache",
+          "die insulare Identität"
+        ]
+      }
+    },
+    {
+      "epoque": "LANGUE",
+      "mots": [
+        "lingua",
+        "paghjella",
+        "cantu",
+        "voci",
+        "patrimoniu",
+        "persone"
+      ],
+      "gruppi": [
+        "una lingua rumanica",
+        "cantu pulifonicu",
+        "trè voci",
+        "u patrimoniu immateriale",
+        "parechji regiuletti"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "o et ma : jamais d'accent",
+          "explicationFr": "« o » (ou) et « ma » (mais) sont les seules petites conjonctions SANS accent : « parechji regiuletti o varietà ». Contrairement à à, è, hè, elles n'ont pas d'homophone dont il faudrait les distinguer : on n'écrit jamais « ò » ni « mà ».",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec o, ma, à ou è.",
+              "items": [
+                {
+                  "enonce": "regiuletti ___ varietà",
+                  "reponse": "o"
+                },
+                {
+                  "enonce": "vicina ___ u talianu",
+                  "reponse": "à"
+                },
+                {
+                  "enonce": "cantu pulifonicu ___ trè voci",
+                  "reponse": "à"
+                },
+                {
+                  "enonce": "A lingua hè antica ___ viva.",
+                  "reponse": "ma"
+                },
+                {
+                  "enonce": "oghje ___ dumane",
+                  "reponse": "o"
+                },
+                {
+                  "enonce": "Hè chjuca ___ forte.",
+                  "reponse": "ma"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Corrige si nécessaire.",
+              "items": [
+                {
+                  "enonce": "regiuletti ò varietà",
+                  "reponse": "regiuletti o varietà"
+                },
+                {
+                  "enonce": "una lingua o duie",
+                  "reponse": "una lingua o duie — ghjusta"
+                },
+                {
+                  "enonce": "ò tù ò eiu",
+                  "reponse": "o tù o eiu"
+                },
+                {
+                  "enonce": "vechja mà viva",
+                  "reponse": "vechja ma viva"
+                },
+                {
+                  "enonce": "corsu ò talianu ?",
+                  "reponse": "corsu o talianu ?"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "L'accord de « parechji / parechje » (plusieurs)",
+          "explicationFr": "« Parechju » (plusieurs) s'accorde comme un adjectif avec le nom qui suit : parechji + nom MASCULIN pluriel (parechji regiuletti, parechji canti), parechje + nom FÉMININ pluriel (parechje varietà, parechje voci). Le texte dit : « parechji regiuletti o varietà ».",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec parechji ou parechje.",
+              "items": [
+                {
+                  "enonce": "___ regiuletti",
+                  "reponse": "parechji"
+                },
+                {
+                  "enonce": "___ varietà",
+                  "reponse": "parechje"
+                },
+                {
+                  "enonce": "___ voci",
+                  "reponse": "parechje"
+                },
+                {
+                  "enonce": "___ canti",
+                  "reponse": "parechji"
+                },
+                {
+                  "enonce": "___ volte",
+                  "reponse": "parechje"
+                },
+                {
+                  "enonce": "___ esercizii",
+                  "reponse": "parechji"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Corrige l'accord quand il le faut.",
+              "items": [
+                {
+                  "enonce": "parechje regiuletti",
+                  "reponse": "parechji regiuletti"
+                },
+                {
+                  "enonce": "parechji varietà",
+                  "reponse": "parechje varietà"
+                },
+                {
+                  "enonce": "parechje voci",
+                  "reponse": "parechje voci — ghjusta"
+                },
+                {
+                  "enonce": "parechji volte",
+                  "reponse": "parechje volte"
+                },
+                {
+                  "enonce": "parechje canti",
+                  "reponse": "parechji canti"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "da (agent) et à : le bilan",
+          "explicationFr": "« parlata da circa 120 000 persone » : da introduit l'agent (par qui). « iscritta à u patrimoniu » : à indique la destination. Deux petites prépositions, deux orthographes, deux sens.",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec da ou à.",
+              "items": [
+                {
+                  "enonce": "parlata ___ circa 120 000 persone",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "iscritta ___ u patrimoniu di l'UNESCO",
+                  "reponse": "à"
+                },
+                {
+                  "enonce": "vicina ___ u talianu",
+                  "reponse": "à"
+                },
+                {
+                  "enonce": "cantata ___ i cantadori",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "amparata ___ i zitelli",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "___ u Cismonte ___ u Pumonte",
+                  "reponse": "da ... à"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Choisis da ou à.",
+              "items": [
+                {
+                  "enonce": "scritta (da / à) i pueti",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "aperta (da / à) u mondu",
+                  "reponse": "à"
+                },
+                {
+                  "enonce": "amata (da / à) u populu",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "trasmessa (da / à) i vechji",
+                  "reponse": "da"
+                },
+                {
+                  "enonce": "iscritta (da / à) u patrimoniu immateriale",
+                  "reponse": "à"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "langue",
+          "paghjella",
+          "chant",
+          "voix",
+          "patrimoine",
+          "personnes"
+        ],
+        "it": [
+          "lingua",
+          "paghjella",
+          "canto",
+          "voci",
+          "patrimonio",
+          "persone"
+        ],
+        "en": [
+          "language",
+          "paghjella",
+          "singing",
+          "voices",
+          "heritage",
+          "people"
+        ],
+        "es": [
+          "lengua",
+          "paghjella",
+          "canto",
+          "voces",
+          "patrimonio",
+          "personas"
+        ],
+        "de": [
+          "Sprache",
+          "Paghjella",
+          "Gesang",
+          "Stimmen",
+          "Erbe",
+          "Menschen"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "une langue romane",
+          "un chant polyphonique",
+          "trois voix",
+          "le patrimoine immatériel",
+          "plusieurs parlers régionaux"
+        ],
+        "it": [
+          "una lingua romanza",
+          "canto polifonico",
+          "tre voci",
+          "il patrimonio immateriale",
+          "parecchie varietà regionali"
+        ],
+        "en": [
+          "a Romance language",
+          "polyphonic singing",
+          "three voices",
+          "the intangible heritage",
+          "several regional varieties"
+        ],
+        "es": [
+          "una lengua romance",
+          "canto polifónico",
+          "tres voces",
+          "el patrimonio inmaterial",
+          "varias hablas regionales"
+        ],
+        "de": [
+          "eine romanische Sprache",
+          "polyphoner Gesang",
+          "drei Stimmen",
+          "das immaterielle Erbe",
+          "mehrere regionale Varietäten"
+        ]
+      }
+    },
+    {
+      "epoque": "AUJOURD_HUI",
+      "mots": [
+        "machja",
+        "piaghje",
+        "apertura",
+        "core",
+        "cultura"
+      ],
+      "gruppi": [
+        "a Corsica cuntempuranea",
+        "u so patrimoniu naturale",
+        "a so cultura viva",
+        "un'isula unica"
+      ],
+      "points": [
+        {
+          "niveau": 1,
+          "titreFr": "è (et) ou hè (est) : le bilan des homophones",
+          "explicationFr": "« A Corsica cuntempuranea hè fatta d'identità forte è d'apertura » : hè = le verbe être, è = et. Un seul h les sépare à l'écrit — tout le sens en dépend.",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec è ou hè.",
+              "items": [
+                {
+                  "enonce": "A Corsica ___ fatta d'identità forte ___ d'apertura.",
+                  "reponse": "hè ... è"
+                },
+                {
+                  "enonce": "a machja ___ e piaghje",
+                  "reponse": "è"
+                },
+                {
+                  "enonce": "A machja ___ verde.",
+                  "reponse": "hè"
+                },
+                {
+                  "enonce": "u GR20 ___ e piaghje",
+                  "reponse": "è"
+                },
+                {
+                  "enonce": "A paghjella ___ un cantu pulifonicu.",
+                  "reponse": "hè"
+                },
+                {
+                  "enonce": "U corsu ___ una lingua rumanica.",
+                  "reponse": "hè"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Corrige les homophones mal écrits — ou écris « ghjusta ».",
+              "items": [
+                {
+                  "enonce": "A Corsica è fatta d'identità forte.",
+                  "reponse": "A Corsica hè fatta d'identità forte."
+                },
+                {
+                  "enonce": "u GR20 hè e piaghje",
+                  "reponse": "u GR20 è e piaghje"
+                },
+                {
+                  "enonce": "A machja hè verde.",
+                  "reponse": "ghjusta"
+                },
+                {
+                  "enonce": "U corsu è una lingua rumanica.",
+                  "reponse": "U corsu hè una lingua rumanica."
+                },
+                {
+                  "enonce": "a machja è e piaghje",
+                  "reponse": "ghjusta"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 2,
+          "titreFr": "un' devant un nom féminin à voyelle",
+          "explicationFr": "« una » s'élide en un' devant un nom féminin commençant par une voyelle : un'isula unica, un'apertura. Au masculin, jamais d'apostrophe : un eroe, un annu (le bilan du fil des élisions : l', d', un').",
+          "exercices": [
+            {
+              "consigneFr": "Complète avec un ou un'.",
+              "items": [
+                {
+                  "enonce": "___ isula unica",
+                  "reponse": "un'isula"
+                },
+                {
+                  "enonce": "___ eroe",
+                  "reponse": "un eroe"
+                },
+                {
+                  "enonce": "___ apertura à u mondu",
+                  "reponse": "un'apertura"
+                },
+                {
+                  "enonce": "___ annu",
+                  "reponse": "un annu"
+                },
+                {
+                  "enonce": "___ identità forte",
+                  "reponse": "un'identità"
+                },
+                {
+                  "enonce": "___ epica",
+                  "reponse": "un'epica"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Corrige si nécessaire.",
+              "items": [
+                {
+                  "enonce": "un isula",
+                  "reponse": "un'isula"
+                },
+                {
+                  "enonce": "un' annu",
+                  "reponse": "un annu"
+                },
+                {
+                  "enonce": "un'isula unica",
+                  "reponse": "un'isula unica — ghjusta"
+                },
+                {
+                  "enonce": "un'eroe",
+                  "reponse": "un eroe"
+                },
+                {
+                  "enonce": "un apertura",
+                  "reponse": "un'apertura"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "niveau": 3,
+          "titreFr": "La particule ne, avant le verbe",
+          "explicationFr": "La petite particule « ne » (en) se place devant le verbe conjugué : « u patrimoniu è a cultura NE facenu un'isula unica » (« en font une île unique »), « Ne vulete ? » (« vous en voulez ? »). Elle s'écrit détachée, sans accent.",
+          "exercices": [
+            {
+              "consigneFr": "Choisis la bonne forme.",
+              "items": [
+                {
+                  "enonce": "(Ne facenu / Facenu ne) un'isula unica.",
+                  "reponse": "Ne facenu"
+                },
+                {
+                  "enonce": "Quantu pane vulete ? — (Ne vogliu / Vogliu ne) un pocu.",
+                  "reponse": "Ne vogliu"
+                },
+                {
+                  "enonce": "(Ne vulete / Vulete ne) ?",
+                  "reponse": "Ne vulete ?"
+                },
+                {
+                  "enonce": "I Corsi (ne sò / sò ne) fieri.",
+                  "reponse": "ne sò"
+                },
+                {
+                  "enonce": "U patrimoniu è a cultura (ne facenu / facenu ne) un tesoru.",
+                  "reponse": "ne facenu"
+                }
+              ]
+            },
+            {
+              "consigneFr": "Complète en plaçant « ne » au bon endroit.",
+              "items": [
+                {
+                  "enonce": "___ vogliu ___ (j'en veux)",
+                  "reponse": "Ne vogliu"
+                },
+                {
+                  "enonce": "Chì ___ pensi ___ ? (qu'en penses-tu ?)",
+                  "reponse": "Chì ne pensi ?"
+                },
+                {
+                  "enonce": "___ parlanu ___ sempre (ils en parlent toujours)",
+                  "reponse": "Ne parlanu sempre"
+                },
+                {
+                  "enonce": "U patrimoniu ___ face ___ un tesoru (en fait un trésor)",
+                  "reponse": "U patrimoniu ne face un tesoru"
+                },
+                {
+                  "enonce": "Recopie la phrase de la dictée qui contient « ne ».",
+                  "reponse": "U so patrimoniu naturale eccezziunale ... è a so cultura viva ne facenu un'isula unica in core à u Mediterraneu."
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "motsTrad": {
+        "fr": [
+          "maquis",
+          "plaines",
+          "ouverture",
+          "cœur",
+          "culture"
+        ],
+        "it": [
+          "macchia",
+          "pianure",
+          "apertura",
+          "cuore",
+          "cultura"
+        ],
+        "en": [
+          "maquis",
+          "plains",
+          "openness",
+          "heart",
+          "culture"
+        ],
+        "es": [
+          "maquia",
+          "llanuras",
+          "apertura",
+          "corazón",
+          "cultura"
+        ],
+        "de": [
+          "Macchia",
+          "Ebenen",
+          "Offenheit",
+          "Herz",
+          "Kultur"
+        ]
+      },
+      "gruppiTrad": {
+        "fr": [
+          "la Corse contemporaine",
+          "son patrimoine naturel",
+          "sa culture vivante",
+          "une île unique"
+        ],
+        "it": [
+          "la Corsica contemporanea",
+          "il suo patrimonio naturale",
+          "la sua cultura viva",
+          "un'isola unica"
+        ],
+        "en": [
+          "contemporary Corsica",
+          "its natural heritage",
+          "its living culture",
+          "a unique island"
+        ],
+        "es": [
+          "la Córcega contemporánea",
+          "su patrimonio natural",
+          "su cultura viva",
+          "una isla única"
+        ],
+        "de": [
+          "das heutige Korsika",
+          "sein Naturerbe",
+          "seine lebendige Kultur",
+          "eine einzigartige Insel"
+        ]
+      }
+    }
+  ]
+}

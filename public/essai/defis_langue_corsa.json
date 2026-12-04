@@ -1,0 +1,1976 @@
+{
+  "_meta": {
+    "description": "CorsuMemoria — Corpus de défis linguistiques corses (patch 20)",
+    "source_principale": "Jean Costa, chronique 'Illustration de la langue corse' (Corse-Matin), via A Lingua Corsa (gbatti-alinguacorsa.fr)",
+    "source_validation": "Relecture intégrale par CPC LCC (locuteur natif corsophone)",
+    "patch_20": "Refonte intégrale : retrait des 14 entrées de vocabulaire et 8 dictons universels ; reclassement des 29 locutions en expressions idiomatiques ; correction des verbes pronominaux (ringrazià vi, fà la, piglià si) ; ajout de 23 nouvelles expressions courantes et formules de politesse",
+    "categories": [
+      "proverbe",
+      "expression"
+    ],
+    "partition": "60 proverbes (dictons) + 60 expressions (idiomatiques + politesse) = 120 entrées",
+    "niveaux": "1=facile (mot quotidien) | 2=moyen (locution idiomatique) | 3=avancé (proverbe poétique, lexique rare)",
+    "epoque_min": "Le défi est disponible à partir de cette époque ET dans toutes les suivantes (courbe progressive)",
+    "patch_20_completion": "Ajout de 2 expressions élaborées (Mi puzza a salute, N'aghju una techja) pour atteindre l'équilibre 60/60",
+    "patch_28": "Ajout du champ 'region' (mapping aléatoire reproductible seed=42, 12 défis par région × 10 régions = 120). Voir RegionCorse.kt pour la liste des régions. Servira à la mécanique de fouille régionale (un défi est tiré quand un chercheur revient de mission dans la région correspondante).",
+    "version": "S43-11",
+    "note": "S43-11 : 9 défis retirés + 9 nouveaux (Saccu viotu, Pane è pernice, A dona face l'omu, A volpe perdi u pelu, Asgiu face casgiu, À fà a barba à i sumeri, In bocca chjosa, Hè megliu pocu chè micca, Patti chjari amici cari). Total 115.\nS43-11b : `traduction_fr` contient désormais la PARAPHRASE FR (= indice de sens, cohérent avec IT/EN/ES/DE) au lieu de la traduction littérale. Cette dernière est préservée dans `traduction_fr_litterale` pour référence.\nS43-14 : intégration xlsx Maxime — FR (col J) + CO (col K) repensés sur 115 défis ; IT/EN/ES/DE marqués stale pour les FR changés (à retraduire en phase 2).\nS43-14 : intégration xlsx Maxime — FR (col J) + CO (col K) repensés sur 115 défis ; IT/EN/ES/DE marqués stale pour les FR changés (à retraduire en phase 2)."
+  },
+  "defis": [
+    {
+      "id": "prov_pane_zitelli",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "U pane datu à i zitelli hè pane ___",
+      "reponse": "prestatu",
+      "distracteurs_candidats": [
+        "datu",
+        "mancatu"
+      ],
+      "traduction_fr": "Ce qu'on donne aux enfants leur est confié pour un temps, jamais cédé pour toujours.",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "Le pain donné aux enfants est du pain prêté"
+    },
+    {
+      "id": "prov_duve_nasci",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Duve tù ___, pasci",
+      "reponse": "nasci",
+      "distracteurs_candidats": [
+        "mori",
+        "vivi"
+      ],
+      "traduction_fr": "Là où l'on vient au monde, on trouve aussi de quoi se nourrir et grandir.",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Là où tu nais, tu pais"
+    },
+    {
+      "id": "prov_ogni_ochji",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Ognunu vede da i so ___",
+      "reponse": "ochji",
+      "distracteurs_candidats": [
+        "manu",
+        "pedi"
+      ],
+      "traduction_fr": "Chacun juge selon son propre regard et son propre point de vue.",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "Chacun voit par ses yeux"
+    },
+    {
+      "id": "prov_un_tomba",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Ciò ch'ùn tomba ___",
+      "reponse": "ingrassa",
+      "distracteurs_candidats": [
+        "pasce",
+        "nutrisce"
+      ],
+      "traduction_fr": "Ce qui n'achève pas permet de fortifier (l'épreuve renforce celui qui la surpasse).",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Ce qui ne tue pas engraisse"
+    },
+    {
+      "id": "prov_bugiardu_mente",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "À u bugiardu, bona ___",
+      "reponse": "mente",
+      "distracteurs_candidats": [
+        "siesta",
+        "robba"
+      ],
+      "traduction_fr": "Pour mentir longtemps sans se trahir, il faut une excellente mémoire des choses qu'on invente.",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "Au menteur il faut bonne mémoire"
+    },
+    {
+      "id": "prov_techju_famitu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "U techju ùn crede u ___",
+      "reponse": "famitu",
+      "distracteurs_candidats": [
+        "povaru",
+        "malatu"
+      ],
+      "traduction_fr": "Celui qui a le ventre plein ne peut comprendre celui qui souffre de la faim.",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "Le repu ne croit pas l'affamé"
+    },
+    {
+      "id": "prov_acqua_cheta",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Acqua cheta sfonda ___",
+      "reponse": "ripa",
+      "distracteurs_candidats": [
+        "muru",
+        "petra"
+      ],
+      "traduction_fr": "Une eau qui paraît calme érode pourtant ses berges en silence (méfiez-vous des apparences paisibles).",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "L'eau calme défonce la berge"
+    },
+    {
+      "id": "prov_bastone_barone",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "Vistite un bastone, pare un ___",
+      "reponse": "barone",
+      "distracteurs_candidats": [
+        "signore",
+        "riccu"
+      ],
+      "traduction_fr": "Habillez n'importe quel objet avec noblesse, il aura l'air d'un grand seigneur (l'apparence trompe).",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Habille un bâton, il paraît un baron"
+    },
+    {
+      "id": "prov_omu_stizzosu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Omu stizzosu, omu ___",
+      "reponse": "viziosu",
+      "distracteurs_candidats": [
+        "malatu",
+        "tristu"
+      ],
+      "traduction_fr": "Un homme aigri et coléreux finit toujours par développer des travers et des défauts.",
+      "source": "",
+      "_validation": "valide",
+      "region": "bastia_nebbiu",
+      "traduction_fr_litterale": "Homme hargneux, homme vicieux"
+    },
+    {
+      "id": "prov_bandera_vechja",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "Bandera vechja, onore di ___",
+      "reponse": "capitanu",
+      "distracteurs_candidats": [
+        "suldatu",
+        "rè"
+      ],
+      "traduction_fr": "La vieille bannière reste l'honneur de celui qui commande (la fidélité ancienne se respecte).",
+      "source": "",
+      "_validation": "valide",
+      "region": "capi_corsu",
+      "traduction_fr_litterale": "Vieux drapeau, honneur du capitaine"
+    },
+    {
+      "id": "prov_chi_dorme",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "À chì dorme ùn piglia ___",
+      "reponse": "pesci",
+      "distracteurs_candidats": [
+        "risichi",
+        "soldi"
+      ],
+      "traduction_fr": "Celui qui se repose au lieu d'agir n'attrape rien dans ses filets, et reste le ventre vide.",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "Qui dort ne prend pas de poissons"
+    },
+    {
+      "id": "prov_chi_arrisica",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "À chì ùn arrisica ùn ___",
+      "reponse": "arruzzica",
+      "distracteurs_candidats": [
+        "campa",
+        "manghja"
+      ],
+      "traduction_fr": "Sans prendre de risque, il n'y aura même pas un petit os à grignoter en récompense.",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "Qui ne risque rien n'a rien à ronger"
+    },
+    {
+      "id": "prov_chi_stughji",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "À chì stughje ùn perde ___",
+      "reponse": "tempu",
+      "distracteurs_candidats": [
+        "soldi",
+        "salute"
+      ],
+      "traduction_fr": "Celui qui apprend et se cultive n'utilise jamais ses heures en vain.",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Qui étudie ne perd pas son temps"
+    },
+    {
+      "id": "prov_chi_cerca_trova",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Chì cerca ___",
+      "reponse": "trova",
+      "distracteurs_candidats": [
+        "perde",
+        "scopre"
+      ],
+      "traduction_fr": "Celui qui cherche finit toujours par découvrir ce qu'il poursuit.",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Qui cherche trouve"
+    },
+    {
+      "id": "prov_una_manu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Una manu lava ___",
+      "reponse": "l'altra",
+      "distracteurs_candidats": [
+        "i pedi",
+        "u core"
+      ],
+      "traduction_fr": "Un geste appelle un geste en retour (les services se rendent mutuellement).",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Une main lave l'autre"
+    },
+    {
+      "id": "prov_be_mai_tardi",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "U bè ùn hè mai ___",
+      "reponse": "tardi",
+      "distracteurs_candidats": [
+        "mortu",
+        "persu"
+      ],
+      "traduction_fr": "Une bonne action est toujours la bienvenue.",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "Le bien n'est jamais tardif"
+    },
+    {
+      "id": "prov_tanti_paesi",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Tanti paesi, tante ___",
+      "reponse": "usanze",
+      "distracteurs_candidats": [
+        "famiglie",
+        "lingue"
+      ],
+      "traduction_fr": "Chaque pays a ses propres habitudes, traditions et façons de faire.",
+      "source": "",
+      "_validation": "valide",
+      "region": "bastia_nebbiu",
+      "traduction_fr_litterale": "Autant de villages, autant de coutumes"
+    },
+    {
+      "id": "prov_tardi_ghjunghje",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "À chì tardi ghjunghje male ___",
+      "reponse": "alloghja",
+      "distracteurs_candidats": [
+        "campa",
+        "manghja"
+      ],
+      "traduction_fr": "Celui qui se présente après les autres trouve toujours le moins bon endroit pour dormir.",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Qui arrive tard est mal logé"
+    },
+    {
+      "id": "prov_agnellu_pasquale",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Agnellu pasquale, ___ in Natale",
+      "reponse": "caprettu",
+      "distracteurs_candidats": [
+        "ovu",
+        "vinu"
+      ],
+      "traduction_fr": "À Pâques on mange l'agneau, à Noël le jeune chevreau (chaque saison a son met).",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "Agneau à Pâques, cabri à Noël"
+    },
+    {
+      "id": "prov_focu_alzu",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Focu d'alzu, focu ___",
+      "reponse": "falsu",
+      "distracteurs_candidats": [
+        "frustu",
+        "grande"
+      ],
+      "traduction_fr": "Le feu d'aulne brûle vite mais sans réchauffer (méfiez-vous de ce qui flambe sans tenir).",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Feu d'aulne, feu faux"
+    },
+    {
+      "id": "prov_chi_un_sa_piantà",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "À chì ùn sà piantà, pianta di ___",
+      "reponse": "nuvembre",
+      "distracteurs_candidats": [
+        "ghjugnu",
+        "aprile"
+      ],
+      "traduction_fr": "Celui qui ignore le bon moment des semis attend le onzième mois pour s'y mettre (trop tard).",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Qui ne sait pas planter, plante en novembre"
+    },
+    {
+      "id": "prov_luna_tonda",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "À luna tonda taglia ciò chì ___",
+      "reponse": "sfronda",
+      "distracteurs_candidats": [
+        "nasce",
+        "more"
+      ],
+      "traduction_fr": "Au moment de la pleine lune, élague ce qui perd déjà son feuillage (sagesse paysanne).",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "À la lune ronde, coupe ce qui perd ses feuilles"
+    },
+    {
+      "id": "prov_cavallu_vechju",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Cavallu vechju ùn muta ___",
+      "reponse": "andatura",
+      "distracteurs_candidats": [
+        "pelu",
+        "core"
+      ],
+      "traduction_fr": "Une vieille monture ne modifie plus sa façon de marcher (l'habitude ne se déracine plus).",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "Le vieux cheval ne change pas d'allure"
+    },
+    {
+      "id": "prov_passatu_santu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "Passatu u santu, hè compia a ___",
+      "reponse": "festa",
+      "distracteurs_candidats": [
+        "ghjurnata",
+        "luce"
+      ],
+      "traduction_fr": "Une fois la célébration passée, plus personne ne pense à s'amuser (on oublie vite l'événement).",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "Le saint passé, la fête est finie"
+    },
+    {
+      "id": "prov_bugiardu_centu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Un bugiardu ne face ___",
+      "reponse": "centu",
+      "distracteurs_candidats": [
+        "dui",
+        "mille"
+      ],
+      "traduction_fr": "Un seul menteur peut en produire une multitude.",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "Un menteur en fait cent"
+    },
+    {
+      "id": "prov_omi_parolla",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "L'omi si leanu cù a parolla, i boi cù a ___",
+      "reponse": "funa",
+      "distracteurs_candidats": [
+        "catena",
+        "manu"
+      ],
+      "traduction_fr": "Les hommes se lient par la parole donnée, comme les bœufs sont attachés par une cordelette.",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "Les hommes se lient par la parole, les bœufs par la corde"
+    },
+    {
+      "id": "prov_bisognu_lege",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "U bisognu abbatte a ___",
+      "reponse": "lege",
+      "distracteurs_candidats": [
+        "porta",
+        "casa"
+      ],
+      "traduction_fr": "Quand la nécessité presse, elle écrase et renverse toutes les règles établies.",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Le besoin abat la loi"
+    },
+    {
+      "id": "prov_casa_fatta",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Casa fatta è vigna posta ùn guardà quant'ella ___",
+      "reponse": "costa",
+      "distracteurs_candidats": [
+        "dura",
+        "luce"
+      ],
+      "traduction_fr": "Une fois la maison construite et la vigne plantée, ne calcule plus ce que cela t'a demandé.",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "Maison construite et vigne plantée, ne regarde pas combien ça coûte"
+    },
+    {
+      "id": "prov_dui_casi",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "À chì t'hà duie ___ in una ci piove",
+      "reponse": "case",
+      "distracteurs_candidats": [
+        "vitture",
+        "cazzarole"
+      ],
+      "traduction_fr": "Celui qui possède deux demeures verra forcément l'une d'elles laisser passer la pluie.",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Qui a deux maisons, dans l'une il pleut"
+    },
+    {
+      "id": "prov_disgraziata_panca",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Disgraziata a panca ind'ella ùn posa barba ___",
+      "reponse": "bianca",
+      "distracteurs_candidats": [
+        "nera",
+        "rossa"
+      ],
+      "traduction_fr": "Triste le banc où ne siège aucun ancien aux cheveux argentés (les vieux sages manquent).",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "Malheureux le banc où ne s'assied pas une barbe blanche"
+    },
+    {
+      "id": "prov_mondu_scala",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "RATTACHEMENT",
+      "fragment_avec_trou": "U mondu hè fattu à ___ : à chì colla è à chì fala",
+      "reponse": "scala",
+      "distracteurs_candidats": [
+        "muntagna",
+        "pianu"
+      ],
+      "traduction_fr": "Le monde se présente comme une suite de marches : certains les gravissent, d'autres les redescendent.",
+      "source": "",
+      "_validation": "valide",
+      "region": "capi_corsu",
+      "traduction_fr_litterale": "Le monde est fait en escalier : qui monte et qui descend"
+    },
+    {
+      "id": "prov_mortu_vivu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "U mortu allarga u ___",
+      "reponse": "vivu",
+      "distracteurs_candidats": [
+        "riccu",
+        "povaru"
+      ],
+      "traduction_fr": "Celui qui s'éteint laisse de l'espace à celui qui demeure (la place doit être transmise).",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Le mort fait de la place au vivant"
+    },
+    {
+      "id": "prov_malannu_solu",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Un malannu ùn hè mai ___",
+      "reponse": "solu",
+      "distracteurs_candidats": [
+        "bellu",
+        "tristu"
+      ],
+      "traduction_fr": "Un malheur arrive rarement isolé (il en entraîne souvent d'autres dans son sillage).",
+      "source": "",
+      "_validation": "valide",
+      "region": "bastia_nebbiu",
+      "traduction_fr_litterale": "Un malheur n'arrive jamais seul"
+    },
+    {
+      "id": "prov_billezza_casa",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Bellezza ùn empie ___",
+      "reponse": "casa",
+      "distracteurs_candidats": [
+        "core",
+        "ciarbellu"
+      ],
+      "traduction_fr": "L'apparence agréable ne nourrit personne (la beauté ne garantit pas de payer les factures).",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "La beauté ne remplit pas la maison"
+    },
+    {
+      "id": "prov_spiziale_amore",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "RATTACHEMENT",
+      "fragment_avec_trou": "Ne spiziale ne duttore pò guarì u mal' ___",
+      "reponse": "d'amore",
+      "distracteurs_candidats": [
+        "d'affettu",
+        "d'azizume"
+      ],
+      "traduction_fr": "Aucun apothicaire ni soignant ne sait guérir les peines de cœur.",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "Ni apothicaire ni docteur ne peut guérir le mal d'amour"
+    },
+    {
+      "id": "prov_puce_tossa",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "RATTACHEMENT",
+      "fragment_avec_trou": "Ancu e puce anu a ___",
+      "reponse": "tossa",
+      "distracteurs_candidats": [
+        "febbra",
+        "fame"
+      ],
+      "traduction_fr": "Même les plus petits parasites prétendent souffrir d'une affection des poumons (chacun veut paraître important).",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Même les puces ont la toux"
+    },
+    {
+      "id": "prov_fica_zemba",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "RATTACHEMENT",
+      "fragment_avec_trou": "À fica zemba, ognunu ___",
+      "reponse": "s'arremba",
+      "distracteurs_candidats": [
+        "si pone",
+        "s'arrizza"
+      ],
+      "traduction_fr": "Sur l'arbre fruitier qui penche, tout le monde se presse pour cueillir (on s'acharne sur le faible).",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "Au figuier penché, chacun s'appuie"
+    },
+    {
+      "id": "prov_atti_fatti",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "L'atti ùn sò micca i ___",
+      "reponse": "fatti",
+      "distracteurs_candidats": [
+        "detti",
+        "gesti"
+      ],
+      "traduction_fr": "Les gestes ne sont pas des actes réels (bouger ses bras ne signifie pas agir vraiment).",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "Les gestes ne sont pas les faits"
+    },
+    {
+      "id": "prov_minestra_finestra",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "O manghjà a minestra, o saltà pà a ___",
+      "reponse": "finestra",
+      "distracteurs_candidats": [
+        "palestra",
+        "muntagna"
+      ],
+      "traduction_fr": "Soit on accepte le repas qu'on nous sert, soit on s'enfuit par l'ouverture (pas de demi-mesure).",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "Ou manger la soupe, ou sauter par la fenêtre"
+    },
+    {
+      "id": "prov_tal_babbu",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Tal' babbu, tal' ___",
+      "reponse": "figliolu",
+      "distracteurs_candidats": [
+        "nipote",
+        "maritu"
+      ],
+      "traduction_fr": "Le père et son descendant mâle se ressemblent toujours (l'enfant tient de son géniteur).",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Tel père, tel fils"
+    },
+    {
+      "id": "prov_ochju_core",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Ochju ùn vede, core ùn ___",
+      "reponse": "sente",
+      "distracteurs_candidats": [
+        "paspa",
+        "tocca"
+      ],
+      "traduction_fr": "Ce que le regard ne perçoit pas, l'organe des émotions ne l'éprouve pas non plus (l'absence efface).",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "L'œil ne voit pas, le cœur ne sent pas"
+    },
+    {
+      "id": "prov_vistu_omu",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Vistu l'omu, vistu a ___",
+      "reponse": "ragione",
+      "distracteurs_candidats": [
+        "casa",
+        "faccia"
+      ],
+      "traduction_fr": "Voir un individu, c'est déjà voir ce qu'il pense (l'apparence révèle l'esprit).",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Vu l'homme, vue la raison"
+    },
+    {
+      "id": "prov_chi_va_pian_va_san",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Chì va pianu va sanu è va ___",
+      "reponse": "luntanu",
+      "distracteurs_candidats": [
+        "prestu",
+        "solu"
+      ],
+      "traduction_fr": "Celui qui avance avec calme reste en bonne santé et parvient à une grande distance.",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "Qui va doucement va sainement et va loin"
+    },
+    {
+      "id": "prov_chi_pesa_anca",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "À chì pesa l'anca perde locu è ___",
+      "reponse": "panca",
+      "distracteurs_candidats": [
+        "soldi",
+        "onore"
+      ],
+      "traduction_fr": "Celui qui lève sa jambe pour partir perd à la fois sa place et son siège.",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Qui lève la cuisse perd place et banc"
+    },
+    {
+      "id": "prov_si_sbaglia_prete",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "Si sbaglia ancu u prete à ___",
+      "reponse": "l'altare",
+      "distracteurs_candidats": [
+        "a chjesa",
+        "a messa"
+      ],
+      "traduction_fr": "Même le curé peut se tromper à l'endroit le plus sacré pour lui (tout le monde peut se tromper).",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "Même le prêtre se trompe à l'autel"
+    },
+    {
+      "id": "prov_cita_ruina",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Megliu una cità in ruina cà una luna ___",
+      "reponse": "sabatina",
+      "distracteurs_candidats": [
+        "matuttina",
+        "tondula"
+      ],
+      "traduction_fr": "Mieux vaut une cité détruite qu'une pleine lune en fin de semaine (vieille croyance superstitieuse).",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Mieux vaut une ville en ruine qu'une lune du samedi"
+    },
+    {
+      "id": "prov_ochji_acqua",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "L'ochji sò ___",
+      "reponse": "d'acqua",
+      "distracteurs_candidats": [
+        "d'amore",
+        "d'acetu"
+      ],
+      "traduction_fr": "Les yeux sont remplis de liquide (ils peuvent se tromper, ils ne sont pas fiables).",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "Les yeux sont d'eau"
+    },
+    {
+      "id": "prov_lasciatu_persu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Tuttu u lasciatu hè ___",
+      "reponse": "persu",
+      "distracteurs_candidats": [
+        "datu",
+        "strappatu"
+      ],
+      "traduction_fr": "Tout ce qu'on abandonne derrière soi est définitivement perdu (il faut saisir les occasions).",
+      "source": "",
+      "_validation": "valide",
+      "region": "capi_corsu",
+      "traduction_fr_litterale": "Tout ce qui est laissé est perdu"
+    },
+    {
+      "id": "prov_amicu_di_tutti",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Amicu di tutti, amicu di ___",
+      "reponse": "nimu",
+      "distracteurs_candidats": [
+        "centu",
+        "muti"
+      ],
+      "traduction_fr": "Celui qui est l'ami de chacun n'est en réalité l'ami d'aucune personne en particulier.",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Ami de tous, ami de personne"
+    },
+    {
+      "id": "prov_a_lingua_ossu",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "A lingua ùn hà ossu ma rompe ___",
+      "reponse": "l'ossu",
+      "distracteurs_candidats": [
+        "u core",
+        "a manu"
+      ],
+      "traduction_fr": "La langue n'est qu'un muscle, mais peut briser autrui (les mots blessent).",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "La langue n'a pas d'os mais elle brise les os"
+    },
+    {
+      "id": "prov_acqua_passata",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Acqua passata ùn macina più ___",
+      "reponse": "mulinu",
+      "distracteurs_candidats": [
+        "granu",
+        "terra"
+      ],
+      "traduction_fr": "Une fois écoulée, l'eau ne peut plus aider à moudre (il n'est pas utile de penser à ce qui est passé).",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Eau passée ne fait plus tourner le moulin"
+    },
+    {
+      "id": "prov_chi_semina_vinti",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "Chì semina u ventu racoglie ___",
+      "reponse": "a timpesta",
+      "distracteurs_candidats": [
+        "u sciroccu",
+        "e chjarasgie"
+      ],
+      "traduction_fr": "Qui sème le vent comme des graines récoltera forcément un grand orage (les actes ont des conséquences).",
+      "source": "",
+      "_validation": "valide",
+      "region": "bastia_nebbiu",
+      "traduction_fr_litterale": "Qui sème le vent récolte la tempête"
+    },
+    {
+      "id": "prov_pocu_a_pocu",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "À pocu à pocu s'acconcia a ___",
+      "reponse": "somma",
+      "distracteurs_candidats": [
+        "strada",
+        "casa"
+      ],
+      "traduction_fr": "Par petites quantités successives, on parvient à constituer le total désiré.",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Petit à petit la somme s'arrange"
+    },
+    {
+      "id": "prov_natale_focu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Natale à u balcone, Pasqua à u ___",
+      "reponse": "tizzone",
+      "distracteurs_candidats": [
+        "pranzu",
+        "mare"
+      ],
+      "traduction_fr": "Si en décembre on profite du dehors, à Pâques on se réchauffera près du feu.",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "Noël au balcon, Pâques au tison"
+    },
+    {
+      "id": "prov_nasce_tondu",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Chì nasce tondu ùn pò more ___",
+      "reponse": "quadru",
+      "distracteurs_candidats": [
+        "triangulu",
+        "corciu"
+      ],
+      "traduction_fr": "Celui qui est rond à sa naissance ne peut finir avec quatre angles droits (il y a certaines choses qu'on ne peut pas changer).",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "Qui naît rond ne peut mourir carré"
+    },
+    {
+      "id": "prov_pane_casa",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Quandu a fame tocca u pane pare ___",
+      "reponse": "torta",
+      "distracteurs_candidats": [
+        "biscottu",
+        "caldu"
+      ],
+      "traduction_fr": "Lorsque la faim se manifeste, le pain passerait pour du gâteau.",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "Quand la faim touche, le pain paraît gâteau"
+    },
+    {
+      "id": "prov_ognunu_focu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Ognunu attizza u so ___",
+      "reponse": "focu",
+      "distracteurs_candidats": [
+        "lume",
+        "core"
+      ],
+      "traduction_fr": "Chacun attise son propre brasier (chacun s'occupe de ses propres affaires).",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "Chacun attise son propre feu"
+    },
+    {
+      "id": "prov_capu_pesce",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "PASCAL_PAOLI",
+      "fragment_avec_trou": "U pesciu puzza da ___",
+      "reponse": "u capu",
+      "distracteurs_candidats": [
+        "a coda",
+        "u corpu"
+      ],
+      "traduction_fr": "Le partie suppérieure du poisson pourrit en premier (la décadence et corruption viennent d'en haut).",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "Le poisson pue par la tête"
+    },
+    {
+      "id": "prov_mela_arburu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "A mela ùn casca luntanu da ___",
+      "reponse": "l'arburu",
+      "distracteurs_candidats": [
+        "u pratu",
+        "l'omu"
+      ],
+      "traduction_fr": "Le fruit ne tombe jamais loin du tronc qui l'a porté (on tient toujours de ses parents).",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "La pomme ne tombe pas loin de l'arbre"
+    },
+    {
+      "id": "prov_focu_paglia",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "U focu ùn si trinca cù ___",
+      "reponse": "a paglia",
+      "distracteurs_candidats": [
+        "l'acqua",
+        "a terra"
+      ],
+      "traduction_fr": "On ne peut pas  éteindre un feu en utilisant du foin sec (certaines solutions aggravent le problème).",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "On n'éteint pas le feu avec de la paille"
+    },
+    {
+      "id": "expr_notte_ceca",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Hè notte ___",
+      "reponse": "ceca",
+      "distracteurs_candidats": [
+        "negra",
+        "bella"
+      ],
+      "traduction_fr": "Expression pour désigner une obscurité totale, où l'on ne distingue plus rien.",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "C'est nuit aveugle"
+    },
+    {
+      "id": "expr_fa_musu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Fà u ___",
+      "reponse": "musu",
+      "distracteurs_candidats": [
+        "bellu",
+        "bè"
+      ],
+      "traduction_fr": "Adopter une mine boudeuse, montrer son mécontentement par le visage.",
+      "source": "",
+      "_validation": "valide",
+      "region": "bastia_nebbiu",
+      "traduction_fr_litterale": "Faire le museau"
+    },
+    {
+      "id": "expr_biancu_candela",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Hè biancu cume una ___",
+      "reponse": "candela",
+      "distracteurs_candidats": [
+        "vacca",
+        "rosa"
+      ],
+      "traduction_fr": "Avoir le teint très pâle, livide (couleur de la cire).",
+      "source": "",
+      "_validation": "valide",
+      "region": "bastia_nebbiu",
+      "traduction_fr_litterale": "Il est blanc comme une bougie"
+    },
+    {
+      "id": "expr_morte_vescu",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "À ogni morte di ___",
+      "reponse": "vescu",
+      "distracteurs_candidats": [
+        "rè",
+        "santu"
+      ],
+      "traduction_fr": "Très rarement, à intervalles éloignés (par référence à la disparition d'un haut prélat).",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "À chaque mort d'évêque"
+    },
+    {
+      "id": "expr_ci_he_un_mondu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Ci hè un mondu ___",
+      "reponse": "scemu",
+      "distracteurs_candidats": [
+        "stancu",
+        "goffu"
+      ],
+      "traduction_fr": "Désigne un endroit où il y a beaucoup de monde.",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "Il y a un monde fou"
+    },
+    {
+      "id": "expr_falla_finita",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Fà la ___",
+      "reponse": "finita",
+      "distracteurs_candidats": [
+        "chjosa",
+        "spenta"
+      ],
+      "traduction_fr": "Mettre un point d'arrêt définitif à une situation.",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "En finir"
+    },
+    {
+      "id": "expr_parla_pianu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Parlà ___",
+      "reponse": "pianu",
+      "distracteurs_candidats": [
+        "forte",
+        "schiettu"
+      ],
+      "traduction_fr": "S'exprimer sans précipitation ou à voix basse.",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Parler doucement"
+    },
+    {
+      "id": "expr_rompe_stacche",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Rompe e ___",
+      "reponse": "stacche",
+      "distracteurs_candidats": [
+        "frittelle",
+        "porte"
+      ],
+      "traduction_fr": "Importuner quelqu'un.",
+      "source": "",
+      "_validation": "valide",
+      "region": "castagniccia",
+      "traduction_fr_litterale": "Casser les poches"
+    },
+    {
+      "id": "expr_rode_ceci",
+      "categorie": "expression",
+      "niveau": 3,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Rode ___",
+      "reponse": "ceci",
+      "distracteurs_candidats": [
+        "pane",
+        "patecca"
+      ],
+      "traduction_fr": "Ressasser sa rancœur (image de quelqu'un qui mâche de petits légumes secs).",
+      "source": "",
+      "_validation": "valide",
+      "region": "bastia_nebbiu",
+      "traduction_fr_litterale": "Ronger des pois chiches"
+    },
+    {
+      "id": "expr_matinata_latina",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Hè una matina ___",
+      "reponse": "latina",
+      "distracteurs_candidats": [
+        "bella",
+        "longa"
+      ],
+      "traduction_fr": "Une aube limpide, lumineuse, de Méditerrannée.",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "C'est une matinée latine"
+    },
+    {
+      "id": "expr_pigliassi_pianu",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Piglià si la ___",
+      "reponse": "pianu",
+      "distracteurs_candidats": [
+        "forte",
+        "strettu"
+      ],
+      "traduction_fr": "Prendre tout son temps.",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Se la prendre doucement"
+    },
+    {
+      "id": "expr_pistà_acqua",
+      "categorie": "expression",
+      "niveau": 3,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Hè quant'à zappà ___",
+      "reponse": "mogliu",
+      "distracteurs_candidats": [
+        "mozzu",
+        "crosciu"
+      ],
+      "traduction_fr": "Faire des efforts qui ne produisent aucun résultat.",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "C'est comme piocher dans le mouillé"
+    },
+    {
+      "id": "expr_acqua_in_bocca",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Acqua in ___",
+      "reponse": "bocca",
+      "distracteurs_candidats": [
+        "manu",
+        "core"
+      ],
+      "traduction_fr": "Garder secret, ne rien laisser sortir de ses lèvres.",
+      "source": "",
+      "_validation": "valide",
+      "region": "dui_sevi_sorru",
+      "traduction_fr_litterale": "De l'eau dans la bouche"
+    },
+    {
+      "id": "expr_caccia_sangue",
+      "categorie": "expression",
+      "niveau": 3,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Caccià u sangue da una ___",
+      "reponse": "petra",
+      "distracteurs_candidats": [
+        "terra",
+        "manu"
+      ],
+      "traduction_fr": "Obtenir quelque chose d'impossible (extraire du sang d'un minéral).",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "Tirer le sang d'une pierre"
+    },
+    {
+      "id": "expr_tira_petra",
+      "categorie": "expression",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Tirà a petra è piattà a ___",
+      "reponse": "manu",
+      "distracteurs_candidats": [
+        "lingua",
+        "bocca"
+      ],
+      "traduction_fr": "Agir de façon sournoise, frapper sans se faire voir (cacher le membre qui a fait le geste).",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Lancer la pierre et cacher la main"
+    },
+    {
+      "id": "expr_dui_ochji",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Dorme cù i dui ___",
+      "reponse": "ochji",
+      "distracteurs_candidats": [
+        "cuscini",
+        "bracci"
+      ],
+      "traduction_fr": "Dormir profondément, en confiance totale (avec ses deux organes de la vue fermés).",
+      "source": "",
+      "_validation": "valide",
+      "region": "capi_corsu",
+      "traduction_fr_litterale": "Dormir des deux yeux"
+    },
+    {
+      "id": "expr_chiodu_capu",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Avè un chiodu in ___",
+      "reponse": "capu",
+      "distracteurs_candidats": [
+        "pede",
+        "bocca"
+      ],
+      "traduction_fr": "Avoir une obsession, une idée fixe (comme une pointe métallique plantée dans la boîte crânienne).",
+      "source": "",
+      "_validation": "valide",
+      "region": "balagna",
+      "traduction_fr_litterale": "Avoir un clou dans la tête"
+    },
+    {
+      "id": "expr_perde_capu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Perde u ___",
+      "reponse": "capu",
+      "distracteurs_candidats": [
+        "core",
+        "pede"
+      ],
+      "traduction_fr": "S'affoler, ne plus penser droit (comme si l'on perdait l'organe qui contient la raison).",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Perdre la tête"
+    },
+    {
+      "id": "expr_manu_focu",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Mette a manu à u ___",
+      "reponse": "focu",
+      "distracteurs_candidats": [
+        "core",
+        "mare"
+      ],
+      "traduction_fr": "Être absolument sûr de quelque chose (au point de risquer une brûlure pour le prouver).",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "Mettre la main au feu"
+    },
+    {
+      "id": "expr_corre_dietru",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Corre daret'à u ___",
+      "reponse": "ventu",
+      "distracteurs_candidats": [
+        "cavallu",
+        "lume"
+      ],
+      "traduction_fr": "Poursuivre quelque chose d'insaisissable, qu'on ne pourra jamais rattraper (image du souffle d'air).",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Courir derrière le vent"
+    },
+    {
+      "id": "expr_focu_paglia_2",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Un focu di ___",
+      "reponse": "paglia",
+      "distracteurs_candidats": [
+        "ramu",
+        "legna"
+      ],
+      "traduction_fr": "Un enthousiasme bref et sans lendemain (embrasement qui retombe aussitôt).",
+      "source": "",
+      "_validation": "valide",
+      "region": "capi_corsu",
+      "traduction_fr_litterale": "Un feu de paille"
+    },
+    {
+      "id": "expr_ride_sottu",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Ride sottu ___",
+      "reponse": "baffi",
+      "distracteurs_candidats": [
+        "barba",
+        "cappellu"
+      ],
+      "traduction_fr": "Rire en silence, en dissimulant son amusement (image des poils du visage masculin).",
+      "source": "",
+      "_validation": "valide",
+      "region": "bastia_nebbiu",
+      "traduction_fr_litterale": "Rire sous les moustaches"
+    },
+    {
+      "id": "expr_pruchella_duri",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "RATTACHEMENT",
+      "fragment_avec_trou": "Tuttu va bè, è ch'ella ___!",
+      "reponse": "duri",
+      "distracteurs_candidats": [
+        "passi",
+        "sia"
+      ],
+      "traduction_fr": "Souhait que les choses se prolongent (formule attribuée à la mère de Napoléon).",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "Tout va bien, et qu'elle dure !"
+    },
+    {
+      "id": "expr_pace_salute",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Pace è ___",
+      "reponse": "salute",
+      "distracteurs_candidats": [
+        "amore",
+        "furtuna"
+      ],
+      "traduction_fr": "Vœu traditionnel formulé en début d'année, souhaitant tranquillité et bien-être physique.",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "Paix et santé"
+    },
+    {
+      "id": "expr_ringrazia_vi",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "À ___ vi!",
+      "reponse": "ringrazià",
+      "distracteurs_candidats": [
+        "salutà",
+        "risparmià"
+      ],
+      "traduction_fr": "Formule polie pour exprimer sa gratitude envers quelqu'un (forme vouvoyée).",
+      "source": "",
+      "_validation": "valide",
+      "region": "capi_corsu",
+      "traduction_fr_litterale": "À vous remercier !"
+    },
+    {
+      "id": "expr_à_prestu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "À ___!",
+      "reponse": "prestu",
+      "distracteurs_candidats": [
+        "dumane",
+        "dopu"
+      ],
+      "traduction_fr": "Salutation à utiliser en se quittant, en annonçant un revoir rapide.",
+      "source": "",
+      "_validation": "valide",
+      "region": "capi_corsu",
+      "traduction_fr_litterale": "À bientôt !"
+    },
+    {
+      "id": "expr_bona_furtuna",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Bona ___!",
+      "reponse": "furtuna",
+      "distracteurs_candidats": [
+        "sera",
+        "ghjurnata"
+      ],
+      "traduction_fr": "Souhait formulé à quelqu'un avant une épreuve ou un défi.",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Bonne fortune !"
+    },
+    {
+      "id": "expr_per_piace",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Per ___!",
+      "reponse": "piacè",
+      "distracteurs_candidats": [
+        "salute",
+        "disgrazia"
+      ],
+      "traduction_fr": "Formule de politesse pour accompagner une demande.",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Par plaisir !"
+    },
+    {
+      "id": "expr_bon_appetitu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Bon' ___!",
+      "reponse": "appitittu",
+      "distracteurs_candidats": [
+        "gustu",
+        "stomacu"
+      ],
+      "traduction_fr": "Souhait adressé à quelqu'un qui va manger.",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Bon appétit !"
+    },
+    {
+      "id": "expr_ben_vinuta",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Ben___!",
+      "reponse": "venuti",
+      "distracteurs_candidats": [
+        "partuti",
+        "vistuti"
+      ],
+      "traduction_fr": "Formule d'accueil chaleureux adressée à plusieurs personnes qui arrivent.",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "Bien venus !"
+    },
+    {
+      "id": "expr_à_dopu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "À ___!",
+      "reponse": "dopu",
+      "distracteurs_candidats": [
+        "prima",
+        "prestu"
+      ],
+      "traduction_fr": "Formule pour se dire au revoir quand on sait qu'on se reverra dans la journée.",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "À après !"
+    },
+    {
+      "id": "expr_mi_chjamu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Mi ___ Petru",
+      "reponse": "chjamu",
+      "distracteurs_candidats": [
+        "dicu",
+        "sò"
+      ],
+      "traduction_fr": "Formule pour se présenter et donner son prénom (verbe au présent, 1ʳᵉ personne).",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "Je m'appelle Pierre"
+    },
+    {
+      "id": "expr_andemu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "___!",
+      "reponse": "Andemu",
+      "distracteurs_candidats": [
+        "Cantemu",
+        "Strappemu"
+      ],
+      "traduction_fr": "Exclamation de départ : on bouge, on part ! (verbe à l'impératif).",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "Allons !"
+    },
+    {
+      "id": "expr_tantu_megliu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Tantu ___!",
+      "reponse": "megliu",
+      "distracteurs_candidats": [
+        "peghju",
+        "sole"
+      ],
+      "traduction_fr": "Exclamation marquant la satisfaction que quelque chose tourne avantageusement.",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "Tant mieux !"
+    },
+    {
+      "id": "expr_forza_curaghju",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Forza è ___!",
+      "reponse": "curaghju",
+      "distracteurs_candidats": [
+        "speranza",
+        "pace"
+      ],
+      "traduction_fr": "Encouragement adressé à quelqu'un qui affronte une difficulté.",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "Force et courage !"
+    },
+    {
+      "id": "expr_un_capisce",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Ùn ___ micca",
+      "reponse": "capiscu",
+      "distracteurs_candidats": [
+        "vecu",
+        "sentu"
+      ],
+      "traduction_fr": "Formule pour signaler son incompréhension (verbe au présent, 1ʳᵉ personne).",
+      "source": "",
+      "_validation": "valide",
+      "region": "bastia_nebbiu",
+      "traduction_fr_litterale": "Je ne comprends pas"
+    },
+    {
+      "id": "expr_ai_vistu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "Ai ___?",
+      "reponse": "vistu",
+      "distracteurs_candidats": [
+        "intesu",
+        "capitu"
+      ],
+      "traduction_fr": "Question pour demander à quelqu'un s'il a remarqué quelque chose (verbe au passé, 2ᵉ personne).",
+      "source": "",
+      "_validation": "valide",
+      "region": "capi_corsu",
+      "traduction_fr_litterale": "As-tu vu ?"
+    },
+    {
+      "id": "expr_chi_si_dice",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Chì si ___?",
+      "reponse": "dice",
+      "distracteurs_candidats": [
+        "face",
+        "pensa"
+      ],
+      "traduction_fr": "Question pour s'enquérir des nouvelles : qu'est-ce qui se raconte ?",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Que se dit-il ?"
+    },
+    {
+      "id": "expr_chi_ti_pare",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Chì ti ___?",
+      "reponse": "pare",
+      "distracteurs_candidats": [
+        "dice",
+        "piace"
+      ],
+      "traduction_fr": "Question pour demander son avis.",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "Qu'est-ce qui te semble ?"
+    },
+    {
+      "id": "expr_per_avà",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Per ___ va bè",
+      "reponse": "avà",
+      "distracteurs_candidats": [
+        "oghje",
+        "dumane"
+      ],
+      "traduction_fr": "Locution temporelle indiquant le moment présent.",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "Pour maintenant ça va"
+    },
+    {
+      "id": "expr_in_furia",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Va in ___",
+      "reponse": "furia",
+      "distracteurs_candidats": [
+        "pace",
+        "gioia"
+      ],
+      "traduction_fr": "Désigne quelqu'un qui se hâte beaucoup, qui est pressé.",
+      "source": "",
+      "_validation": "valide",
+      "region": "capi_corsu",
+      "traduction_fr_litterale": "Il va en furie"
+    },
+    {
+      "id": "expr_à_chì_ora",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "À chì ___?",
+      "reponse": "ora",
+      "distracteurs_candidats": [
+        "tempu",
+        "sera"
+      ],
+      "traduction_fr": "Question pour s'enquérir du moment précis d'un événement (unité de durée).",
+      "source": "",
+      "_validation": "valide",
+      "region": "paese_aiaccinu",
+      "traduction_fr_litterale": "À quelle heure ?"
+    },
+    {
+      "id": "expr_face_un_pezzu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Face un ___!",
+      "reponse": "pezzu",
+      "distracteurs_candidats": [
+        "ghjornu",
+        "mese"
+      ],
+      "traduction_fr": "Exclamation pour dire que beaucoup de temps a passé (un morceau, un segment de temps).",
+      "source": "",
+      "_validation": "valide",
+      "region": "avretu_alta_rocca",
+      "traduction_fr_litterale": "Ça fait un morceau !"
+    },
+    {
+      "id": "expr_ch_ne_simu",
+      "categorie": "expression",
+      "niveau": 1,
+      "epoque_min": "PREHISTOIRE",
+      "fragment_avec_trou": "À chì ne ___?",
+      "reponse": "simu",
+      "distracteurs_candidats": [
+        "voli",
+        "dici"
+      ],
+      "traduction_fr": "Question pour faire un point d'étape sur une situation en cours (verbe d'état, 1ʳᵉ personne pluriel).",
+      "source": "",
+      "_validation": "valide",
+      "region": "taravu_valincu",
+      "traduction_fr_litterale": "À quoi en sommes-nous ?"
+    },
+    {
+      "id": "expr_mi_puzza_salute",
+      "categorie": "expression",
+      "niveau": 3,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Mi ___ a salute",
+      "reponse": "puzza",
+      "distracteurs_candidats": [
+        "porta",
+        "bagna"
+      ],
+      "traduction_fr": "Expression pour dire qu'on est en pleine forme (le bien-être physique se ressent fortement).",
+      "source": "",
+      "_validation": "valide",
+      "region": "centru_corsica",
+      "traduction_fr_litterale": "La santé me sent fort"
+    },
+    {
+      "id": "expr_aghju_techja",
+      "categorie": "expression",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "N'aghju una ___",
+      "reponse": "techja",
+      "distracteurs_candidats": [
+        "voglia",
+        "fame"
+      ],
+      "traduction_fr": "Expression de saturation : on en a pris suffisamment, on n'en peut plus (état du ventre plein).",
+      "source": "",
+      "_validation": "valide",
+      "region": "pieghja_urientale",
+      "traduction_fr_litterale": "J'en ai une satiété"
+    },
+    {
+      "id": "prov_saccu_viotu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Saccu viotu ùn pò stà ___",
+      "reponse": "rittu",
+      "distracteurs_candidats": [
+        "pienu",
+        "fermu"
+      ],
+      "traduction_fr": "Sans nourriture dans le ventre, le corps ne peut se tenir d'aplomb (il faut s'alimenter pour rester en forme).",
+      "region": "communu",
+      "source": "",
+      "_validation": "valide",
+      "traduction_fr_litterale": "Sac vide ne peut tenir debout"
+    },
+    {
+      "id": "prov_pane_pernice",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Pane è pernice, affari di ___ ùn si ne dice",
+      "reponse": "casa",
+      "distracteurs_candidats": [
+        "chjesa",
+        "piazza"
+      ],
+      "traduction_fr": "On ne dévoile pas ce qui se passe sous son propre toit (discrétion familiale).",
+      "region": "communu",
+      "source": "",
+      "_validation": "valide",
+      "traduction_fr_litterale": "Pain et perdrix, on ne dit pas les affaires de la maison"
+    },
+    {
+      "id": "prov_dona_omu",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "A ___ face l'omu",
+      "reponse": "donna",
+      "distracteurs_candidats": [
+        "mamma",
+        "surella"
+      ],
+      "traduction_fr": "C'est la femme qui forme, éduque et façonne l'individu masculin (l'influence féminine est essentielle dans la construction d'un homme).",
+      "region": "communu",
+      "source": "",
+      "_validation": "valide",
+      "traduction_fr_litterale": "La femme fait l'homme"
+    },
+    {
+      "id": "prov_volpe_viziu",
+      "categorie": "proverbe",
+      "niveau": 2,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "A volpe perde u pelu ma micca u ___",
+      "reponse": "viziu",
+      "distracteurs_candidats": [
+        "passu",
+        "core"
+      ],
+      "traduction_fr": "L'animal rusé peut perdre sa fourrure avec l'âge mais conserve toujours sa nature trompeuse (on ne se débarrasse pas de ses défauts).",
+      "region": "communu",
+      "source": "",
+      "_validation": "valide",
+      "traduction_fr_litterale": "Le renard perd son poil mais pas son vice"
+    },
+    {
+      "id": "prov_asgiu_casgiu",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "___ face casgiu",
+      "reponse": "Asgiu",
+      "distracteurs_candidats": [
+        "Tempu",
+        "Pace"
+      ],
+      "traduction_fr": "Prendre son temps sans se hâter, c'est ce qui produit le bon résultat (image de la maturation des produits laitiers).",
+      "region": "communu",
+      "source": "",
+      "_validation": "valide",
+      "traduction_fr_litterale": "L'aise fait le fromage"
+    },
+    {
+      "id": "prov_barba_sumeri",
+      "categorie": "proverbe",
+      "niveau": 3,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "À fà a barba à i sumeri si perde ___ è tempu",
+      "reponse": "savone",
+      "distracteurs_candidats": [
+        "muneta",
+        "forza"
+      ],
+      "traduction_fr": "Vouloir civiliser ou éduquer ce qui ne peut l'être, c'est gaspiller à la fois son temps, ses ressources et son énergie.",
+      "region": "communu",
+      "source": "",
+      "_validation": "valide",
+      "traduction_fr_litterale": "À faire la barbe aux ânes, on perd savon et temps"
+    },
+    {
+      "id": "prov_bocca_chjosa",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "In ___ chjosa ùn ci entre mosca",
+      "reponse": "bocca",
+      "distracteurs_candidats": [
+        "casa",
+        "porta"
+      ],
+      "traduction_fr": "Celui qui sait garder le silence n'aura pas d'ennuis.",
+      "region": "communu",
+      "source": "",
+      "_validation": "valide",
+      "traduction_fr_litterale": "Dans une bouche fermée n'entrent pas de mouches"
+    },
+    {
+      "id": "prov_megliu_pocu",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "ANTIQUITE",
+      "fragment_avec_trou": "Hè megliu pocu chè ___",
+      "reponse": "micca",
+      "distracteurs_candidats": [
+        "tantu",
+        "troppu"
+      ],
+      "traduction_fr": "Une petite quantité reste préférable à ne rien avoir du tout (savoir se contenter du peu que l'on a).",
+      "region": "communu",
+      "source": "",
+      "_validation": "valide",
+      "traduction_fr_litterale": "Mieux vaut peu que rien"
+    },
+    {
+      "id": "prov_patti_amici",
+      "categorie": "proverbe",
+      "niveau": 1,
+      "epoque_min": "MOYEN_AGE",
+      "fragment_avec_trou": "Patti chjari, amichi ___",
+      "reponse": "cari",
+      "distracteurs_candidats": [
+        "veri",
+        "boni"
+      ],
+      "traduction_fr": "Être clair dès le départ est la base d'une bonne relation (les bons comptes font les bons amis).",
+      "region": "communu",
+      "source": "",
+      "_validation": "valide",
+      "traduction_fr_litterale": "Accords clairs, amis chers"
+    }
+  ]
+}

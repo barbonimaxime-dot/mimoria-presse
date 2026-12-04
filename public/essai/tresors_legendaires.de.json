@@ -1,0 +1,288 @@
+{
+  "_meta": {
+    "langue": "de",
+    "source": "tresors_legendaires.json"
+  },
+  "entrees": {
+    "tresor_capi_corsu": {
+      "statut": "traduit",
+      "hash_source": "1959666c5c49094b",
+      "source_fr": {
+        "nom": "La recette du Cap Corse Mattei",
+        "histoireCourte": "La formule originale du célèbre apéritif aux herbes du maquis, cachée au XIXᵉ siècle pour la protéger des contrefacteurs.",
+        "histoireComplete": "La formule originale du célèbre apéritif aux herbes du maquis, cachée au XIXᵉ siècle pour la protéger des contrefacteurs."
+      },
+      "traduction": {
+        "nom": "Das Rezept des Cap Corse Mattei",
+        "histoireCourte": "Die ursprüngliche Formel des berühmten Aperitifs aus Maquis-Kräutern, im 19. Jahrhundert versteckt, um sie vor Fälschern zu schützen.",
+        "histoireComplete": "Die ursprüngliche Formel des berühmten Aperitifs aus Maquis-Kräutern, im 19. Jahrhundert versteckt, um sie vor Fälschern zu schützen."
+      }
+    },
+    "tresor_bastia_nebbiu": {
+      "statut": "traduit",
+      "hash_source": "7943c83ddd42c3dc",
+      "source_fr": {
+        "nom": "Le maillot de Claude Papi",
+        "histoireCourte": "Le maillot mythique du SCB 1978, porté par Claude Papi en finale de la Coupe UEFA.",
+        "histoireComplete": "Le maillot mythique du SCB 1978, porté par Claude Papi en finale de la Coupe UEFA."
+      },
+      "traduction": {
+        "nom": "Das Trikot von Claude Papi",
+        "histoireCourte": "Das legendäre Trikot des SCB von 1978, das Claude Papi im Finale des UEFA-Pokals trug.",
+        "histoireComplete": "Das legendäre Trikot des SCB von 1978, das Claude Papi im Finale des UEFA-Pokals trug."
+      }
+    },
+    "tresor_balagna": {
+      "statut": "traduit",
+      "hash_source": "f73ccd7f5e0c2b72",
+      "source_fr": {
+        "nom": "Le marteau du Diable",
+        "histoireCourte": "L'arme du Démon, abandonnée au Capu Tafunatu après son défi à saint Martin.",
+        "histoireComplete": "L'arme du Démon, abandonnée au Capu Tafunatu après son défi à saint Martin."
+      },
+      "traduction": {
+        "nom": "Der Hammer des Teufels",
+        "histoireCourte": "Die Waffe des Dämons, am Capu Tafunatu zurückgelassen, nachdem er den heiligen Martin herausgefordert hatte.",
+        "histoireComplete": "Die Waffe des Dämons, am Capu Tafunatu zurückgelassen, nachdem er den heiligen Martin herausgefordert hatte."
+      }
+    },
+    "tresor_castagniccia": {
+      "statut": "traduit",
+      "hash_source": "352d10b1efe547b4",
+      "source_fr": {
+        "nom": "La Constitution de Pasquale Paoli",
+        "histoireCourte": "L'original signé en 1755 à Corte, mis à l'abri à Morosaglia avant l'exil du Babbu di a Patria.",
+        "histoireComplete": "L'original signé en 1755 à Corte, mis à l'abri à Morosaglia avant l'exil du Babbu di a Patria."
+      },
+      "traduction": {
+        "nom": "Die Verfassung von Pasquale Paoli",
+        "histoireCourte": "Das 1755 in Corte unterzeichnete Original, in Morosaglia in Sicherheit gebracht vor dem Exil des Babbu di a Patria.",
+        "histoireComplete": "Das 1755 in Corte unterzeichnete Original, in Morosaglia in Sicherheit gebracht vor dem Exil des Babbu di a Patria."
+      }
+    },
+    "tresor_centru_corsica": {
+      "statut": "traduit",
+      "hash_source": "a2e06cf6b5d64df0",
+      "source_fr": {
+        "nom": "L'épée de Gaffory",
+        "histoireCourte": "L'épée du Général Gaffory, prédécesseur de Pasquale Paoli, assassiné à Corte en 1753.",
+        "histoireComplete": "L'épée du Général Gaffory, prédécesseur de Pasquale Paoli, assassiné à Corte en 1753."
+      },
+      "traduction": {
+        "nom": "Das Schwert von Gaffory",
+        "histoireCourte": "Das Schwert von General Gaffory, dem Vorgänger Pasquale Paolis, 1753 in Corte ermordet.",
+        "histoireComplete": "Das Schwert von General Gaffory, dem Vorgänger Pasquale Paolis, 1753 in Corte ermordet."
+      }
+    },
+    "tresor_dui_sevi_sorru": {
+      "statut": "traduit",
+      "hash_source": "745131c343199d34",
+      "source_fr": {
+        "nom": "Le cœur perdu de Piana",
+        "histoireCourte": "Le cœur perdu de Piana, arraché autrefois à ses Calanche chéries.",
+        "histoireComplete": "Le cœur perdu de Piana, arraché autrefois à ses Calanche chéries."
+      },
+      "traduction": {
+        "nom": "Das verlorene Herz von Piana",
+        "histoireCourte": "Das verlorene Herz von Piana, einst seinen geliebten Calanche entrissen.",
+        "histoireComplete": "Das verlorene Herz von Piana, einst seinen geliebten Calanche entrissen."
+      }
+    },
+    "tresor_pieghja_urientale": {
+      "statut": "traduit",
+      "hash_source": "16758391aaedeb3b",
+      "source_fr": {
+        "nom": "La couronne du roi Théodore",
+        "histoireCourte": "La couronne improvisée du sacre d'Alesani, en 1736, ultime souvenir d'un règne de huit mois.",
+        "histoireComplete": "La couronne improvisée du sacre d'Alesani, en 1736, ultime souvenir d'un règne de huit mois."
+      },
+      "traduction": {
+        "nom": "Die Krone von König Theodor",
+        "histoireCourte": "Die improvisierte Krone der Salbung von Alesani im Jahr 1736, letzte Erinnerung an eine achtmonatige Herrschaft.",
+        "histoireComplete": "Die improvisierte Krone der Salbung von Alesani im Jahr 1736, letzte Erinnerung an eine achtmonatige Herrschaft."
+      }
+    },
+    "tresor_paese_aiaccinu": {
+      "statut": "traduit",
+      "hash_source": "9d0f3527e88fea94",
+      "source_fr": {
+        "nom": "Le trésor de Lava",
+        "histoireCourte": "L'or romain du IIIᵉ siècle, échappé du golfe d'Ajaccio en 1985 entre les mains de chasseurs clandestins.",
+        "histoireComplete": "L'or romain du IIIᵉ siècle, échappé du golfe d'Ajaccio en 1985 entre les mains de chasseurs clandestins."
+      },
+      "traduction": {
+        "nom": "Der Schatz von Lava",
+        "histoireCourte": "Das römische Gold des 3. Jahrhunderts, 1985 in den Händen heimlicher Schatzsucher dem Golf von Ajaccio entrissen.",
+        "histoireComplete": "Das römische Gold des 3. Jahrhunderts, 1985 in den Händen heimlicher Schatzsucher dem Golf von Ajaccio entrissen."
+      }
+    },
+    "tresor_taravu_valincu": {
+      "statut": "traduit",
+      "hash_source": "e529ca4883b1447b",
+      "source_fr": {
+        "nom": "La croix du premier Catenacciu",
+        "histoireCourte": "La croix du tout premier Pénitent de Sartène, transmise depuis le Moyen Âge dans le plus grand secret.",
+        "histoireComplete": "La croix du tout premier Pénitent de Sartène, transmise depuis le Moyen Âge dans le plus grand secret."
+      },
+      "traduction": {
+        "nom": "Das Kreuz des ersten Catenacciu",
+        "histoireCourte": "Das Kreuz des allerersten Büßers von Sartène, seit dem Mittelalter unter strenger Geheimhaltung weitergegeben.",
+        "histoireComplete": "Das Kreuz des allerersten Büßers von Sartène, seit dem Mittelalter unter strenger Geheimhaltung weitergegeben."
+      }
+    },
+    "tresor_avretu_alta_rocca": {
+      "statut": "traduit",
+      "hash_source": "a9ea7e2f11288cb3",
+      "source_fr": {
+        "nom": "Les outils des Aragonais",
+        "histoireCourte": "Les pics enchantés qui ont creusé en une nuit l'escalier de Bonifacio, en 1420.",
+        "histoireComplete": "Les pics enchantés qui ont creusé en une nuit l'escalier de Bonifacio, en 1420."
+      },
+      "traduction": {
+        "nom": "Die Werkzeuge der Aragonesen",
+        "histoireCourte": "Die verzauberten Spitzhacken, die 1420 in einer einzigen Nacht die Treppe von Bonifacio aus der Klippe gehauen haben sollen.",
+        "histoireComplete": "Die verzauberten Spitzhacken, die 1420 in einer einzigen Nacht die Treppe von Bonifacio aus der Klippe gehauen haben sollen."
+      }
+    },
+    "tresor_capi_corsu_capazza": {
+      "statut": "traduit",
+      "hash_source": "47f3063288e8a10b",
+      "source_fr": {
+        "nom": "Le ballon dirigeable de Louis Capazza",
+        "histoireCourte": "Le ballon dirigeable de Louis Capazza, aéronaute bastiais qui accomplit la première traversée Marseille-Corse en 1886, atterrissant près de Capraia.",
+        "histoireComplete": "Le ballon dirigeable de Louis Capazza, aéronaute bastiais qui accomplit la première traversée Marseille-Corse en 1886, atterrissant près de Capraia."
+      },
+      "traduction": {
+        "nom": "Der Luftschiffballon von Louis Capazza",
+        "histoireCourte": "Der Luftschiffballon von Louis Capazza, dem Bastier Aeronauten, der 1886 die erste Überquerung Marseille–Korsika vollbrachte und nahe Capraia landete.",
+        "histoireComplete": "Der Luftschiffballon von Louis Capazza, dem Bastier Aeronauten, der 1886 die erste Überquerung Marseille–Korsika vollbrachte und nahe Capraia landete."
+      }
+    },
+    "tresor_bastia_nebbiu_nelson": {
+      "statut": "traduit",
+      "hash_source": "fbd4e769ecdd1168",
+      "source_fr": {
+        "nom": "Le cache-œil de l'Amiral Nelson",
+        "histoireCourte": "Bandeau porté par Horatio Nelson après la perte de son œil droit lors du siège de Calvi en 1794, tombé pendant ses campagnes dans le golfe de Saint-Florent.",
+        "histoireComplete": "Bandeau porté par Horatio Nelson après la perte de son œil droit lors du siège de Calvi en 1794, tombé pendant ses campagnes dans le golfe de Saint-Florent."
+      },
+      "traduction": {
+        "nom": "Die Augenklappe von Admiral Nelson",
+        "histoireCourte": "Die Augenklappe, die Horatio Nelson nach dem Verlust seines rechten Auges bei der Belagerung von Calvi 1794 trug, während seiner Feldzüge im Golf von Saint-Florent verloren.",
+        "histoireComplete": "Die Augenklappe, die Horatio Nelson nach dem Verlust seines rechten Auges bei der Belagerung von Calvi 1794 trug, während seiner Feldzüge im Golf von Saint-Florent verloren."
+      }
+    },
+    "tresor_balagna_colomb": {
+      "statut": "traduit",
+      "hash_source": "f167f9d0bcaaef1d",
+      "source_fr": {
+        "nom": "Le compas de Christophe Colomb",
+        "histoireCourte": "Compas marin attribué à Christophe Colomb, dont la légende calvaise affirme la naissance à Calvi en 1451, sous l'inscription « Civitas Calvi semper fidelis ».",
+        "histoireComplete": "Compas marin attribué à Christophe Colomb, dont la légende calvaise affirme la naissance à Calvi en 1451, sous l'inscription « Civitas Calvi semper fidelis »."
+      },
+      "traduction": {
+        "nom": "Der Kompass von Christoph Kolumbus",
+        "histoireCourte": "Schiffskompass, der Christoph Kolumbus zugeschrieben wird, dessen Geburt 1451 in Calvi die örtliche Legende unter der Inschrift „Civitas Calvi semper fidelis“ behauptet.",
+        "histoireComplete": "Schiffskompass, der Christoph Kolumbus zugeschrieben wird, dessen Geburt 1451 in Calvi die örtliche Legende unter der Inschrift „Civitas Calvi semper fidelis“ behauptet."
+      }
+    },
+    "tresor_castagniccia_colomba": {
+      "statut": "traduit",
+      "hash_source": "e9ffc41816eb7040",
+      "source_fr": {
+        "nom": "Le manuscrit de Colomba",
+        "histoireCourte": "Brouillon manuscrit de « Colomba », la nouvelle de Prosper Mérimée publiée en 1840, qui révéla à toute l'Europe la culture corse de la vendetta et du chant funèbre.",
+        "histoireComplete": "Brouillon manuscrit de « Colomba », la nouvelle de Prosper Mérimée publiée en 1840, qui révéla à toute l'Europe la culture corse de la vendetta et du chant funèbre."
+      },
+      "traduction": {
+        "nom": "Das Manuskript von Colomba",
+        "histoireCourte": "Handschriftlicher Entwurf von „Colomba“, der 1840 veröffentlichten Novelle von Prosper Mérimée, die ganz Europa die korsische Kultur der Vendetta und des Trauergesangs offenbarte.",
+        "histoireComplete": "Handschriftlicher Entwurf von „Colomba“, der 1840 veröffentlichten Novelle von Prosper Mérimée, die ganz Europa die korsische Kultur der Vendetta und des Trauergesangs offenbarte."
+      }
+    },
+    "tresor_centru_corsica_diamants": {
+      "statut": "traduit",
+      "hash_source": "3b71a7d729617530",
+      "source_fr": {
+        "nom": "Les diamants de la fée du Cinto",
+        "histoireCourte": "Cristaux étincelants d'une grotte au sommet du Monte Cintu (2 706 m). La légende dit qu'une fée les transforma en eau pour donner au roi d'Albertacce le lac glaciaire qui sommeille à 1 km du sommet.",
+        "histoireComplete": "Cristaux étincelants d'une grotte au sommet du Monte Cintu (2 706 m). La légende dit qu'une fée les transforma en eau pour donner au roi d'Albertacce le lac glaciaire qui sommeille à 1 km du sommet."
+      },
+      "traduction": {
+        "nom": "Die Diamanten der Fee des Cinto",
+        "histoireCourte": "Funkelnde Kristalle aus einer Grotte am Gipfel des Monte Cintu (2 706 m). Die Sage erzählt, eine Fee habe sie in Wasser verwandelt, um dem König von Albertacce den Gletschersee zu schenken, der einen Kilometer unterhalb des Gipfels schlummert.",
+        "histoireComplete": "Funkelnde Kristalle aus einer Grotte am Gipfel des Monte Cintu (2 706 m). Die Sage erzählt, eine Fee habe sie in Wasser verwandelt, um dem König von Albertacce den Gletschersee zu schenken, der einen Kilometer unterhalb des Gipfels schlummert."
+      }
+    },
+    "tresor_dui_sevi_sorru_guagno": {
+      "statut": "traduit",
+      "hash_source": "5d004d0632e43643",
+      "source_fr": {
+        "nom": "L'eau magique de Guagno-les-Bains",
+        "histoireCourte": "Fiole d'eau thermale prélevée à la source de Guagno-les-Bains, station de la Pieve di u Sorru réputée pour guérir maux et fièvres depuis le XVIIIᵉ siècle.",
+        "histoireComplete": "Fiole d'eau thermale prélevée à la source de Guagno-les-Bains, station de la Pieve di u Sorru réputée pour guérir maux et fièvres depuis le XVIIIᵉ siècle."
+      },
+      "traduction": {
+        "nom": "Das magische Wasser von Guagno-les-Bains",
+        "histoireCourte": "Fläschchen mit Thermalwasser aus der Quelle von Guagno-les-Bains, einem Kurort der Pieve di u Sorru, der seit dem 18. Jahrhundert dafür bekannt ist, Leiden und Fieber zu heilen.",
+        "histoireComplete": "Fläschchen mit Thermalwasser aus der Quelle von Guagno-les-Bains, einem Kurort der Pieve di u Sorru, der seit dem 18. Jahrhundert dafür bekannt ist, Leiden und Fieber zu heilen."
+      }
+    },
+    "tresor_pieghja_urientale_coli": {
+      "statut": "traduit",
+      "hash_source": "a0ae95ef69a9545b",
+      "source_fr": {
+        "nom": "Le casque d'aviateur de François Coli",
+        "histoireCourte": "Casque de François Coli, aviateur d'origine bastiaise disparu en 1927 avec Nungesser à bord de « L'Oiseau Blanc » lors de la tentative de traversée Paris–New York.",
+        "histoireComplete": "Casque de François Coli, aviateur d'origine bastiaise disparu en 1927 avec Nungesser à bord de « L'Oiseau Blanc » lors de la tentative de traversée Paris–New York."
+      },
+      "traduction": {
+        "nom": "Der Fliegerhelm von François Coli",
+        "histoireCourte": "Helm von François Coli, dem aus Bastia stammenden Flieger, der 1927 zusammen mit Nungesser an Bord des „L’Oiseau Blanc“ beim Versuch der Überquerung Paris–New York verschwand.",
+        "histoireComplete": "Helm von François Coli, dem aus Bastia stammenden Flieger, der 1927 zusammen mit Nungesser an Bord des „L’Oiseau Blanc“ beim Versuch der Überquerung Paris–New York verschwand."
+      }
+    },
+    "tresor_paese_aiaccinu_bicorne": {
+      "statut": "traduit",
+      "hash_source": "160b81ef27b0cf72",
+      "source_fr": {
+        "nom": "Le bicorne de Napoléon",
+        "histoireCourte": "Chapeau bicorne de Napoléon Bonaparte, né à Ajaccio en 1769, devenu Empereur des Français en 1804. Pièce mythique de la légende impériale.",
+        "histoireComplete": "Chapeau bicorne de Napoléon Bonaparte, né à Ajaccio en 1769, devenu Empereur des Français en 1804. Pièce mythique de la légende impériale."
+      },
+      "traduction": {
+        "nom": "Der Zweispitz von Napoleon",
+        "histoireCourte": "Zweispitz-Hut Napoleon Bonapartes, geboren 1769 in Ajaccio, Kaiser der Franzosen ab 1804. Ein mythisches Stück der kaiserlichen Legende.",
+        "histoireComplete": "Zweispitz-Hut Napoleon Bonapartes, geboren 1769 in Ajaccio, Kaiser der Franzosen ab 1804. Ein mythisches Stück der kaiserlichen Legende."
+      }
+    },
+    "tresor_taravu_valincu_coty": {
+      "statut": "traduit",
+      "hash_source": "6b791995d541f08e",
+      "source_fr": {
+        "nom": "Le flacon de parfum de François Coty",
+        "histoireCourte": "Flacon original signé par François Coty (1874-1934), parfumeur ajaccien qui révolutionna l'industrie du parfum au début du XXᵉ siècle et amassa une fortune colossale.",
+        "histoireComplete": "Flacon original signé par François Coty (1874-1934), parfumeur ajaccien qui révolutionna l'industrie du parfum au début du XXᵉ siècle et amassa une fortune colossale."
+      },
+      "traduction": {
+        "nom": "Der Parfumflakon von François Coty",
+        "histoireCourte": "Originalflakon, signiert von François Coty (1874–1934), dem Ajaccioer Parfümeur, der zu Beginn des 20. Jahrhunderts die Parfümindustrie umkrempelte und ein gewaltiges Vermögen anhäufte.",
+        "histoireComplete": "Originalflakon, signiert von François Coty (1874–1934), dem Ajaccioer Parfümeur, der zu Beginn des 20. Jahrhunderts die Parfümindustrie umkrempelte und ein gewaltiges Vermögen anhäufte."
+      }
+    },
+    "tresor_avretu_alta_rocca_peigne": {
+      "statut": "traduit",
+      "hash_source": "54d9422d780e72d0",
+      "source_fr": {
+        "nom": "Le peigne en os de la Dame de Bonifacio",
+        "histoireCourte": "Le peigne de la Donna di Bunifaziu, la plus ancienne habitante connue de Corse.",
+        "histoireComplete": "Le peigne de la Donna di Bunifaziu, la plus ancienne habitante connue de Corse."
+      },
+      "traduction": {
+        "nom": "Der Knochenkamm der Dame von Bonifacio",
+        "histoireCourte": "Der Kamm der Donna di Bunifaziu, der ältesten bekannten Bewohnerin Korsikas.",
+        "histoireComplete": "Der Kamm der Donna di Bunifaziu, der ältesten bekannten Bewohnerin Korsikas."
+      }
+    }
+  }
+}

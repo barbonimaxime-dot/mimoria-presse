@@ -20,6 +20,19 @@
         }
         window.addEventListener('pointerdown', mimoriaDebloquerAudio, true);
         window.addEventListener('keydown', mimoriaDebloquerAudio, true);
+        // S49-1001 — Page cachée : on suspend tous les sons, repris au retour.
+        document.addEventListener('visibilitychange', function () {
+            const tous = window.__mimoriaAudios || new Set();
+            tous.forEach(function (a) {
+                if (document.hidden) {
+                    if (!a.paused && !a.ended) { a.__suspendu = true; a.pause(); }
+                } else if (a.__suspendu && !a.__arrete) {
+                    a.__suspendu = false;
+                    const p = a.play();
+                    if (p) p.catch(function () { (window.__mimoriaEnAttente = window.__mimoriaEnAttente || []).push(a); });
+                }
+            });
+        });
     </script>
     <script type="application/javascript" src="mimoria.js"></script>
 </head>

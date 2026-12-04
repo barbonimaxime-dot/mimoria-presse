@@ -116,6 +116,7 @@
   </div>
   <div class="mp-essai-outils">
     <button type="button" id="mp-essai-plein" data-t="essaiPleinEcran">Plein écran</button>
+    <button type="button" id="mp-essai-quitter" data-t="essaiQuitter" hidden>✕ Quitter l'essai</button>
     <a href="essai/" target="_blank" rel="noopener" data-t="essaiOnglet">Ouvrir dans un nouvel onglet</a>
   </div>
   <p class="mp-note" style="margin-top:8px" data-t="essaiNote">La partie d'essai n'est pas conservée et s'arrête à la fin de la Préhistoire. Premier chargement : environ 20 Mo.</p>
@@ -195,6 +196,19 @@
  * …/mimoria-presse/#essai (lien posé sur le site de Mimoria). */
 (function () {
   var cadre = document.getElementById("mp-essai");
+  var boutonLancer = document.getElementById("mp-essai-lancer");
+  var boutonQuitter = document.getElementById("mp-essai-quitter");
+  var fond = cadre.style.backgroundImage;
+  // Quitter : l'iframe est retirée, ce qui arrête tout (musique comprise).
+  function quitter() {
+    if (document.fullscreenElement) document.exitFullscreen();
+    cadre.innerHTML = "";
+    cadre.style.backgroundImage = fond;
+    cadre.appendChild(boutonLancer);
+    boutonQuitter.hidden = true;
+    if (location.hash === "#essai") history.replaceState(null, "", location.pathname + location.search);
+  }
+  boutonQuitter.addEventListener("click", quitter);
   function lancer() {
     if (cadre.querySelector("iframe")) return;
     var f = document.createElement("iframe");
@@ -205,9 +219,10 @@
     cadre.innerHTML = "";
     cadre.style.backgroundImage = "none";
     cadre.appendChild(f);
+    boutonQuitter.hidden = false;
     f.focus();
   }
-  document.getElementById("mp-essai-lancer").addEventListener("click", lancer);
+  boutonLancer.addEventListener("click", lancer);
   document.getElementById("mp-essai-plein").addEventListener("click", function () {
     lancer();
     var fs = cadre.requestFullscreen || cadre.webkitRequestFullscreen;

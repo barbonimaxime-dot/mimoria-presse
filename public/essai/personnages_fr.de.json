@@ -6,7 +6,7 @@
   "entrees": {
     "dame_bonifacio": {
       "statut": "traduit",
-      "hash_source": "996639077208e318",
+      "hash_source": "6f027da686cb0192",
       "source_fr": {
         "surnom": "L'antenata di i Corsi",
         "connu_pour": "L'une des plus anciennes sépultures de Corse, témoin du peuplement mésolithique de l'île",
@@ -17,7 +17,7 @@
         "biographie": "Personne ne connaît mon vrai nom. On m'appelle aujourd'hui la Dame de Bonifacio. Je suis née il y a plus de 8 500 ans, près de la mer.\n\nJe vais vous dire un secret : j'étais très malade. Mes épaules et mes os me faisaient souffrir. Je ne pouvais pas chasser toute seule. Pourtant, j'ai vécu jusqu'à 35 ans ! C'est mon groupe qui s'occupait de moi. Déjà, à cette époque, les humains s'entraidaient.\n\nEn 1972, deux archéologues ont retrouvé mon squelette dans une grotte. Aujourd'hui, vous pouvez me voir au musée de l'Alta Rocca, à Levie. C'est moi, l'ancêtre des Corses.",
         "anecdotes": [
           "La grotte où j'ai vécu a abrité des humains pendant 7 000 ans, sans interruption ! C'est plus long que toute votre histoire écrite.",
-          "Mon groupe savait déjà naviguer ! Nous échangions des objets avec la Sardaigne, l'île voisine, en traversant la mer.",
+          "Mon groupe savait déjà naviguer ! Ils échangeaient des objets avec la Sardaigne, l'île voisine, en traversant la mer.",
           "Si vous allez à Bonifacio, vous pouvez voir le lieu où l'on m'a trouvée. Un panneau vous attend là-bas pour vous raconter mon histoire."
         ],
         "quiz": [
@@ -63,7 +63,7 @@
         "biographie": "Niemand kennt meinen wahren Namen. Heute nennt man mich die Dame von Bonifacio. Ich wurde vor mehr als 8 500 Jahren geboren, in der Nähe des Meeres.\n\nIch werde dir ein Geheimnis verraten: Ich war sehr krank. Meine Schultern und meine Knochen taten mir weh. Ich konnte nicht allein jagen. Und doch habe ich bis zum Alter von 35 Jahren gelebt! Meine Gruppe hat sich um mich gekümmert. Schon damals haben sich die Menschen gegenseitig geholfen.\n\nIm Jahr 1972 fanden zwei Archäologen mein Skelett in einer Höhle. Heute kannst du mich im Museum der Alta Rocca in Levie sehen. Ich bin die Urahnin der Korsen.",
         "anecdotes": [
           "Die Höhle, in der ich gelebt habe, hat 7 000 Jahre lang ohne Unterbrechung Menschen beherbergt! Das ist länger als eure gesamte schriftliche Geschichte.",
-          "Meine Gruppe konnte schon segeln! Wir tauschten Gegenstände mit Sardinien, der Nachbarinsel, und überquerten dafür das Meer.",
+          "Meine Gruppe konnte schon segeln! Sie tauschten Gegenstände mit Sardinien, der Nachbarinsel, und überquerten dafür das Meer.",
           "Wenn du nach Bonifacio kommst, kannst du den Ort sehen, an dem man mich gefunden hat. Eine Tafel erwartet dich dort und erzählt dir meine Geschichte."
         ],
         "quiz": [
@@ -1158,7 +1158,7 @@
     },
     "casanova": {
       "statut": "traduit",
-      "hash_source": "b5dac568ba68f09a",
+      "hash_source": "3b5aba2b90e59bc7",
       "source_fr": {
         "surnom": "L'eroina di a Resistenza",
         "connu_pour": "Résistante française, dentiste, fondatrice de l'Union des Jeunes Filles de France",
@@ -1170,7 +1170,7 @@
         "anecdotes": [
           "Dès mon arrivée au camp d'Auschwitz, j'ai fait chanter La Marseillaise à mes camarades pour leur redonner du courage.",
           "Ma famille en Corse n'a appris ma mort que des mois plus tard, par une lettre secrète d'une autre déportée.",
-          "Dans le train qui m'a emmenée au camp, nous étions 230 femmes. Seules 49 sont rentrées vivantes après la guerre."
+          "Dans le train qui m'emmenait au camp, nous étions 230 femmes. Seules 49 sont rentrées vivantes après la guerre."
         ],
         "quiz": [
           {
